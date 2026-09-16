@@ -1,7 +1,13 @@
 import {
+  MODULE_ID,
   TRAITS_TABLE_NAME,
   WEAKNESSES_TABLE_NAME,
   RESISTANCE_ITEM_NAME,
+  RESISTANCE_ITEM_ID,
+  TRAITS_TABLE_ID,
+  WEAKNESSES_TABLE_ID,
+  findWorldItem,
+  findWorldTable,
   getResistanceDie,
   dieIconClass,
   getVampiricFlags,
@@ -31,9 +37,9 @@ async function drawUniqueItem(actor, table) {
 }
 
 async function applyResistance(actor, hpRoll) {
-  const owned = actor.items.find(i => i.name === RESISTANCE_ITEM_NAME);
+  const owned = actor.items.find(i => i.getFlag(MODULE_ID, "isResistanceGrant") || i.name === RESISTANCE_ITEM_NAME);
   if (!owned) {
-    const worldItem = game.items.find(i => i.name === RESISTANCE_ITEM_NAME);
+    const worldItem = await findWorldItem(RESISTANCE_ITEM_ID, RESISTANCE_ITEM_NAME);
     if (!worldItem) {
       ui.notifications?.error(`${RESISTANCE_ITEM_NAME} not found in world`);
       return;
@@ -45,6 +51,8 @@ async function applyResistance(actor, hpRoll) {
     if (effectChanges?.[0]) {
       effectChanges[0].value = String(hpRoll);
     }
+    // Flag the grant so future lookups work regardless of locale-translated item name
+    foundry.utils.setProperty(data, `flags.${MODULE_ID}.isResistanceGrant`, true);
     await actor.createEmbeddedDocuments("Item", [data]);
   } else {
     const eff = owned.effects.contents[0];
@@ -108,8 +116,8 @@ async function _postCurseCard(actor, trait, weakness, hpValue, rollObj = null) {
   await ChatMessage.create(msgData);
 }
 
-export async function getAllTableItems(tableName) {
-  const table = game.tables.find(t => t.name === tableName);
+export async function getAllTableItems(tableId, tableName) {
+  const table = await findWorldTable(tableId, tableName);
   if (!table) return [];
   const items = [];
   for (const result of table.results) {
@@ -120,8 +128,8 @@ export async function getAllTableItems(tableName) {
 }
 
 export async function applyVampiricCurse(actor) {
-  const traitsTable = game.tables.find(t => t.name === TRAITS_TABLE_NAME);
-  const weaknessesTable = game.tables.find(t => t.name === WEAKNESSES_TABLE_NAME);
+  const traitsTable = await findWorldTable(TRAITS_TABLE_ID, TRAITS_TABLE_NAME);
+  const weaknessesTable = await findWorldTable(WEAKNESSES_TABLE_ID, WEAKNESSES_TABLE_NAME);
   if (!traitsTable || !weaknessesTable) {
     ui.notifications?.error("Vampiric tables not found");
     return null;
@@ -186,13 +194,9 @@ export async function applyVampiricCurseManual(actor, traitItem, weaknessItem, v
 }
 
 export async function cureActor(actor) {
-  const removeIds = actor.items
-    .filter(i => i.name === RESISTANCE_ITEM_NAME
-      || i.flags?.core?.sourceId?.startsWith?.("Item.")
-      && false) // keep simple: only remove resistance + tagged vampiric items by name
+  const resistanceIds = actor.items
+    .filter(i => i.getFlag(MODULE_ID, "isResistanceGrant") || i.name === RESISTANCE_ITEM_NAME)
     .map(i => i.id);
-  // Remove resistance
-  const resistanceIds = actor.items.filter(i => i.name === RESISTANCE_ITEM_NAME).map(i => i.id);
   if (resistanceIds.length) {
     await actor.deleteEmbeddedDocuments("Item", resistanceIds);
   }

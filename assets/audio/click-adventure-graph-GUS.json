@@ -1,0 +1,1089 @@
+{
+  "_version": 1,
+  "_exportedAt": "2026-06-03T15:40:03.102Z",
+  "startNodeId": "0xEa5k0L73xdKBws",
+  "nodes": [
+    {
+      "id": "mJYGldIV4BFUvtEG",
+      "label": "Flooded Dungeon",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/00A.webp",
+          "label": "Flooded Dungeon"
+        },
+        {
+          "id": "geEJIgPvYVhXWlSf",
+          "src": "modules/ccc-vagabond/assets/scenes/00B.webp",
+          "label": "Flooded Dungeon"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1621,
+      "y": 2453,
+      "linkedScenes": [],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "C0jnQvUBYWh8UwGN",
+      "label": "Torture Chamber",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/01.webp",
+          "label": "Muffled torture sounds"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1378,
+      "y": 2455,
+      "linkedScenes": [],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "tkDRMJEuiLGnnuN9",
+      "label": "Catacombs",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/02.webp",
+          "label": "Catacombs"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1859,
+      "y": 2454,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "wqUkVHrLawoWqNQO",
+      "label": "Brother's Tomb",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/03.webp",
+          "label": "Suffering Ghost"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 2139,
+      "y": 2575,
+      "linkedScenes": [
+        {
+          "id": "6kuNBWqZqXKQK3nO",
+          "sceneId": null,
+          "label": "03 - Brothers Tomb",
+          "_sceneName": "03 - Brothers Tomb"
+        }
+      ],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "0A1Hbe8EWgX1LDPE",
+      "label": "Count's Tomb",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/04.webp",
+          "label": "Large stone  doors"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 2136,
+      "y": 2396,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "always",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "moQCFWY2vSRzXYLx",
+      "label": "Larders",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/05.webp",
+          "label": "Larders"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1376,
+      "y": 2109,
+      "linkedScenes": [
+        {
+          "id": "4KbjVIcyARYynrAR",
+          "sceneId": null,
+          "label": "Kitchen - Larders",
+          "_sceneName": "Kitchen - Larders"
+        }
+      ],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "xhaNsHEVNuVCLJk3",
+      "label": "Mess Hall",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/06A.webp",
+          "label": "Mess Hall"
+        },
+        {
+          "id": "WGTzhqPb1yFcETXP",
+          "src": "modules/ccc-vagabond/assets/scenes/06B.webp",
+          "label": "Image 2"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1609,
+      "y": 2109,
+      "linkedScenes": [],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "eECkVwU9S1QCr8eN",
+      "label": "Cauldron Room",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/07.webp",
+          "label": "Faint green light"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1115,
+      "y": 2108,
+      "linkedScenes": [],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "LvAKopgXq1olL64n",
+      "label": "Witch's Kitchen",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/08.webp",
+          "label": "Witch's Kitchen"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1816,
+      "y": 2107,
+      "linkedScenes": [
+        {
+          "id": "1k1IHeEGXKs7hlZp",
+          "sceneId": null,
+          "label": "08 - Witch's Kitchen",
+          "_sceneName": "08 - Witch's Kitchen"
+        }
+      ],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "1Z4CLb1NsxyEzUXE",
+      "label": "Foyer",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/09.webp",
+          "label": "Foyer"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1614,
+      "y": 1799,
+      "linkedScenes": [
+        {
+          "id": "vJUBy5IMcAvIAZ1D",
+          "sceneId": null,
+          "label": "09 - Foyer",
+          "_sceneName": "09 - Foyer"
+        }
+      ],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "f3ZRvL22fjNyYYVa",
+      "label": "Organ Room",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/10.webp",
+          "label": "Organ Room"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1393,
+      "y": 1870,
+      "linkedScenes": [],
+      "_macroName": null
+    },
+    {
+      "id": "3kel9Hq1leML5vv4",
+      "label": "Desecrated Chapel",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/11.webp",
+          "label": "Desecrated Chapel"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1823,
+      "y": 1798,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "BEUxS3KePSr7frEl",
+      "label": "Living Gate",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/12.webp",
+          "label": "Living Gate"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1394,
+      "y": 1700,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "LasFaYO5dbwdFs6W",
+      "label": "Audience Hall",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/13.webp",
+          "label": "Big glass doors"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1614,
+      "y": 1577,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "dmmGR2JpGT8rKNLr",
+      "label": "King's Balcony",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/14A.webp",
+          "label": "King's Balcony"
+        },
+        {
+          "id": "hQ5alTBzdu15bo5m",
+          "src": "modules/ccc-vagabond/assets/scenes/14B.webp",
+          "label": "King's Balcony"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1823,
+      "y": 1577,
+      "linkedScenes": [],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "ScNp4jYNVSWQMOL5",
+      "label": "Servant's Quarters",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/15.webp",
+          "label": "Servant's Quarters"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1376,
+      "y": 1383,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "JlcJvAmmF7C8cABU",
+      "label": "Reception Hall",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/16.webp",
+          "label": "Reception Hall"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1882,
+      "y": 1398,
+      "linkedScenes": [
+        {
+          "id": "yxAYPN1LDS11l3g4",
+          "sceneId": null,
+          "label": "16 - Reception Hall",
+          "_sceneName": "16 - Reception Hall"
+        }
+      ],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "z2NlXfkD2cdwenQ2",
+      "label": "King's Bedchamber",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/17.webp",
+          "label": "King's Bedchamber"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1616,
+      "y": 1252,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "bvFBIy8jMKI7fS1C",
+      "label": "Yesteryear's Study",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/18.webp",
+          "label": "Yesteryear's Study"
+        },
+        {
+          "id": "3F4rusCbZUibkvT2",
+          "src": "modules/ccc-vagabond/assets/scenes/19.webp",
+          "label": "The Study, Again"
+        },
+        {
+          "id": "U9IOc0QnCv2vpsvy",
+          "src": "modules/ccc-vagabond/assets/scenes/20.webp",
+          "label": "The Study, Once Again"
+        },
+        {
+          "id": "hr3Vs43YCUx2tr46",
+          "src": "modules/ccc-vagabond/assets/scenes/21.webp",
+          "label": "The  Study, One Last Time"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 2595,
+      "y": 1401,
+      "linkedScenes": [
+        {
+          "id": "8iIg69HcoBFSiUjI",
+          "sceneId": null,
+          "label": "18 - Studio",
+          "_sceneName": "18 - Studio"
+        }
+      ],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "hjkwedwLeFw7LSxX",
+      "label": "Hidden Belfry",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/22A.webp",
+          "label": "Hidden Belfry"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 2594,
+      "y": 1647,
+      "linkedScenes": [],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "v8sFC06w8ue1zFL6",
+      "label": "Hiden Belfry - The Bell",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/22B.webp",
+          "label": "The Bell"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 2813,
+      "y": 1646,
+      "linkedScenes": [],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "jc9ApIIIzm9dsEuu",
+      "label": "Hall of Heroes",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/23.webp",
+          "label": "Hall of Heroes"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 2355,
+      "y": 1325,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "always",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "kfnXgTcasNmXkLHr",
+      "label": "Tower Lounge",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/24.webp",
+          "label": "Tower Lounge"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1880,
+      "y": 1193,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "H0oIQl4mcLJ1w85m",
+      "label": "Rooftops",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/25.webp",
+          "label": "Rooftops"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1688,
+      "y": 1112,
+      "linkedScenes": [
+        {
+          "id": "btbVORP2XZosJxWG",
+          "sceneId": null,
+          "label": "25 - Rooftops",
+          "_sceneName": "25 - Rooftops"
+        }
+      ],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "kB330sZWpfZm4iJC",
+      "label": "Beating Heart",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/26.webp",
+          "label": "Beating Heart"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1881,
+      "y": 992,
+      "linkedScenes": [
+        {
+          "id": "nMInCUNhdUHUS2x3",
+          "sceneId": null,
+          "label": "26 - Beating Heart",
+          "_sceneName": "26 - Beating Heart"
+        }
+      ],
+      "macroId": null,
+      "macroTrigger": "always",
+      "_macroName": null
+    },
+    {
+      "id": "A60ufnRcImlrKOHZ",
+      "label": "Tower Peak",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/27.webp",
+          "label": "Tower Peak"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 2217,
+      "y": 977,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "0xEa5k0L73xdKBws",
+      "label": "The Castle",
+      "images": [
+        {
+          "src": "modules/ccc-vagabond/assets/scenes/Splash-the-Castle.webp",
+          "label": "The Castle"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1622,
+      "y": 2690,
+      "linkedScenes": [],
+      "_macroName": null
+    },
+    {
+      "id": "UXhyojlg4x5AjP4z",
+      "label": "Curved staircase",
+      "images": [
+        {
+          "id": "hiYG47gY0Ap58L90",
+          "src": "modules/ccc-vagabond/assets/scenes/02B.webp",
+          "label": "Massive curving stairway"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 2207,
+      "y": 1893,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "always",
+      "_macroName": "EE-ChangingRoom"
+    },
+    {
+      "id": "H2RWt6pAMWfR3f5z",
+      "label": "Servant's Corridors",
+      "images": [
+        {
+          "id": "N5UZkI4qEij4ozXP",
+          "src": "modules/ccc-vagabond/assets/scenes/ServantsCorridor.webp",
+          "label": "Servant's Corridors"
+        }
+      ],
+      "activeImageIndex": 0,
+      "sceneId": null,
+      "x": 1615,
+      "y": 1383,
+      "linkedScenes": [],
+      "macroId": "h1PGEruRo8rEZxqG",
+      "macroTrigger": "once",
+      "_macroName": "EE-ChangingRoom"
+    }
+  ],
+  "links": [
+    {
+      "sourceId": "mJYGldIV4BFUvtEG",
+      "sourceAnchor": "right",
+      "targetId": "tkDRMJEuiLGnnuN9",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "Gargoyle Statue Wall",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "sourceId": "C0jnQvUBYWh8UwGN",
+      "sourceAnchor": "right",
+      "targetId": "mJYGldIV4BFUvtEG",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "Torture sounds",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "sourceId": "tkDRMJEuiLGnnuN9",
+      "sourceAnchor": "right",
+      "targetId": "wqUkVHrLawoWqNQO",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "Faint wailing sounds",
+          "direction": "forward"
+        },
+        {
+          "label": "",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "tkDRMJEuiLGnnuN9",
+      "sourceAnchor": "right",
+      "targetId": "0A1Hbe8EWgX1LDPE",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "Great door to north",
+          "direction": "forward"
+        },
+        {
+          "label": "",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "C0jnQvUBYWh8UwGN",
+      "sourceAnchor": "top",
+      "targetId": "moQCFWY2vSRzXYLx",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "Stairs going down",
+          "direction": "backward"
+        },
+        {
+          "label": "Stair behind the curtain",
+          "direction": "forward"
+        }
+      ]
+    },
+    {
+      "sourceId": "moQCFWY2vSRzXYLx",
+      "sourceAnchor": "right",
+      "targetId": "xhaNsHEVNuVCLJk3",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "Small door in the back",
+          "direction": "backward"
+        },
+        {
+          "label": "Chatter and drinks...",
+          "direction": "forward"
+        }
+      ]
+    },
+    {
+      "sourceId": "moQCFWY2vSRzXYLx",
+      "sourceAnchor": "left",
+      "targetId": "eECkVwU9S1QCr8eN",
+      "targetAnchor": "right",
+      "passages": [
+        {
+          "label": "",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "sourceId": "LvAKopgXq1olL64n",
+      "sourceAnchor": "left",
+      "targetId": "xhaNsHEVNuVCLJk3",
+      "targetAnchor": "right",
+      "passages": [
+        {
+          "label": "Kitchen door",
+          "direction": "forward"
+        },
+        {
+          "label": "Back to Mess Hall",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "xhaNsHEVNuVCLJk3",
+      "sourceAnchor": "top",
+      "targetId": "1Z4CLb1NsxyEzUXE",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "Stairs going up",
+          "direction": "forward"
+        },
+        {
+          "label": "Stairs going down",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "0xEa5k0L73xdKBws",
+      "sourceAnchor": "top",
+      "targetId": "mJYGldIV4BFUvtEG",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "sourceId": "1Z4CLb1NsxyEzUXE",
+      "sourceAnchor": "left",
+      "targetId": "f3ZRvL22fjNyYYVa",
+      "targetAnchor": "right",
+      "passages": [
+        {
+          "label": "Muffled organ music",
+          "direction": "forward"
+        },
+        {
+          "label": "Back to Foyer",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "1Z4CLb1NsxyEzUXE",
+      "sourceAnchor": "left",
+      "targetId": "BEUxS3KePSr7frEl",
+      "targetAnchor": "right",
+      "passages": [
+        {
+          "label": "Main entrance",
+          "direction": "forward"
+        },
+        {
+          "label": "Back to Foyer",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "1Z4CLb1NsxyEzUXE",
+      "sourceAnchor": "top",
+      "targetId": "LasFaYO5dbwdFs6W",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "Stairs great glass doors",
+          "direction": "forward"
+        },
+        {
+          "label": "",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "1Z4CLb1NsxyEzUXE",
+      "sourceAnchor": "right",
+      "targetId": "3kel9Hq1leML5vv4",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "Corridor with vitrals",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "sourceId": "3kel9Hq1leML5vv4",
+      "sourceAnchor": "top",
+      "targetId": "dmmGR2JpGT8rKNLr",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "Small staircase down",
+          "direction": "backward"
+        },
+        {
+          "label": "Small stair case up",
+          "direction": "forward"
+        }
+      ]
+    },
+    {
+      "sourceId": "LasFaYO5dbwdFs6W",
+      "sourceAnchor": "right",
+      "targetId": "dmmGR2JpGT8rKNLr",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "External double doors",
+          "direction": "forward"
+        },
+        {
+          "label": "Back inside",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "JlcJvAmmF7C8cABU",
+      "sourceAnchor": "top",
+      "targetId": "kfnXgTcasNmXkLHr",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "Floating candle, stairs going up",
+          "direction": "forward"
+        },
+        {
+          "label": "Echoes of music",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "kfnXgTcasNmXkLHr",
+      "sourceAnchor": "left",
+      "targetId": "H0oIQl4mcLJ1w85m",
+      "targetAnchor": "right",
+      "passages": [
+        {
+          "label": "Giant nest  outside",
+          "direction": "forward"
+        },
+        {
+          "label": "",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "kfnXgTcasNmXkLHr",
+      "sourceAnchor": "top",
+      "targetId": "kB330sZWpfZm4iJC",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "Rhythmic pulse upstairs",
+          "direction": "forward"
+        },
+        {
+          "label": "",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "JlcJvAmmF7C8cABU",
+      "sourceAnchor": "right",
+      "targetId": "bvFBIy8jMKI7fS1C",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "Chained double doors at the end of corridor",
+          "direction": "locked",
+          "key": {
+            "type": "Item",
+            "id": "448nYHIVFvbz6aD5",
+            "name": "Key",
+            "behavior": "unlock"
+          },
+          "_keyName": "Key",
+          "_keyType": "Item",
+          "_keyBehavior": "unlock"
+        }
+      ]
+    },
+    {
+      "sourceId": "hjkwedwLeFw7LSxX",
+      "sourceAnchor": "right",
+      "targetId": "v8sFC06w8ue1zFL6",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "sourceId": "JlcJvAmmF7C8cABU",
+      "sourceAnchor": "left",
+      "targetId": "z2NlXfkD2cdwenQ2",
+      "targetAnchor": "right",
+      "passages": [
+        {
+          "label": "Smell of booze",
+          "direction": "forward"
+        },
+        {
+          "label": "",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "jc9ApIIIzm9dsEuu",
+      "sourceAnchor": "right",
+      "targetId": "bvFBIy8jMKI7fS1C",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "Bright sfternoon study",
+          "direction": "forward"
+        },
+        {
+          "label": "Torch lit gallery ",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "tkDRMJEuiLGnnuN9",
+      "sourceAnchor": "top",
+      "targetId": "UXhyojlg4x5AjP4z",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "sourceId": "H2RWt6pAMWfR3f5z",
+      "sourceAnchor": "right",
+      "targetId": "JlcJvAmmF7C8cABU",
+      "targetAnchor": "left",
+      "passages": [
+        {
+          "label": "Stairs leading up",
+          "direction": "forward"
+        },
+        {
+          "label": "Stairs leading down",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "H2RWt6pAMWfR3f5z",
+      "sourceAnchor": "bottom",
+      "targetId": "LasFaYO5dbwdFs6W",
+      "targetAnchor": "top",
+      "passages": [
+        {
+          "label": "Slender doorway",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "sourceId": "H2RWt6pAMWfR3f5z",
+      "sourceAnchor": "left",
+      "targetId": "ScNp4jYNVSWQMOL5",
+      "targetAnchor": "right",
+      "passages": [
+        {
+          "label": "Closed door",
+          "direction": "forward"
+        },
+        {
+          "label": "Abandoned corridor",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "UXhyojlg4x5AjP4z",
+      "sourceAnchor": "top",
+      "targetId": "jc9ApIIIzm9dsEuu",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "Dark hallway (1st) ",
+          "direction": "forward"
+        },
+        {
+          "label": "Curved iron staircase",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "UXhyojlg4x5AjP4z",
+      "sourceAnchor": "top",
+      "targetId": "kfnXgTcasNmXkLHr",
+      "targetAnchor": "right",
+      "passages": [
+        {
+          "label": "Stone bridge (2nd)",
+          "direction": "forward"
+        },
+        {
+          "label": "Stone bridge to Tower stairs",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "UXhyojlg4x5AjP4z",
+      "sourceAnchor": "top",
+      "targetId": "A60ufnRcImlrKOHZ",
+      "targetAnchor": "bottom",
+      "passages": [
+        {
+          "label": "Tower top (3rd)",
+          "direction": "forward"
+        },
+        {
+          "label": "Curved iron staircase",
+          "direction": "backward"
+        }
+      ]
+    },
+    {
+      "sourceId": "bvFBIy8jMKI7fS1C",
+      "sourceAnchor": "bottom",
+      "targetId": "hjkwedwLeFw7LSxX",
+      "targetAnchor": "top",
+      "passages": [
+        {
+          "label": "",
+          "direction": "both"
+        }
+      ]
+    }
+  ],
+  "macroFired": {
+    "tkDRMJEuiLGnnuN9": true,
+    "moQCFWY2vSRzXYLx": true,
+    "1Z4CLb1NsxyEzUXE": true,
+    "BEUxS3KePSr7frEl": true,
+    "LasFaYO5dbwdFs6W": true,
+    "H2RWt6pAMWfR3f5z": true,
+    "ScNp4jYNVSWQMOL5": true
+  }
+}

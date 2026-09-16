@@ -1,18 +1,10 @@
-import { MODULE_ID, TRINKET_ITEM_NAME, getTrinketDie, dieIconClass, getVampiricFlags, setVampiricFlags } from "./data.js";
+import { MODULE_ID, TRINKET_ITEM_NAME, findWorldItem, getTrinketDie, dieIconClass, getVampiricFlags, setVampiricFlags } from "./data.js";
 
 const TRINKET_ITEM_ID = "oW2PZPS5fisprdHt";
 const FLAG_KEY = "curseRequest";
 
-async function getWorldTrinket() {
-  let item = game.items.get(TRINKET_ITEM_ID);
-  if (item) return item;
-  item = await fromUuid(`Item.${TRINKET_ITEM_ID}`);
-  if (item) return item;
-  return game.items.find(i => i.name === TRINKET_ITEM_NAME) ?? null;
-}
-
 export async function applyTrinket(actor) {
-  const worldItem = await getWorldTrinket();
+  const worldItem = await findWorldItem(TRINKET_ITEM_ID, TRINKET_ITEM_NAME);
   if (!worldItem) {
     ui.notifications?.error(`${TRINKET_ITEM_NAME} (Item.${TRINKET_ITEM_ID}) not found in world`);
     return null;
@@ -29,6 +21,8 @@ export async function applyTrinket(actor) {
   if (effectChanges?.[0]) {
     effectChanges[0].value = String(hpRoll.total);
   }
+  // Flag the grant so getTrinketCount can identify it regardless of locale-translated item name
+  foundry.utils.setProperty(data, `flags.${MODULE_ID}.isTrinketGrant`, true);
   await actor.createEmbeddedDocuments("Item", [data]);
 
   const max = foundry.utils.getProperty(actor, "system.health.max");

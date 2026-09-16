@@ -24,7 +24,8 @@
     }
   ],
   "esmodules": [
-    "scripts/vampiric/index.js"
+    "scripts/vampiric/index.js",
+    "scripts/babele/register.js"
   ],
   "scripts": [
     "scripts/stress-tracker.js"
@@ -34,6 +35,12 @@
       "lang": "en",
       "name": "English",
       "path": "lang/en.json",
+      "flags": {}
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json",
       "flags": {}
     }
   ],
@@ -54,15 +61,69 @@
   ],
   "packs": [
     {
+      "name": "actors",
+      "label": "Actors",
+      "path": "packs/actors",
+      "type": "Actor",
+      "system": "vagabond",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_actors.webp",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
       "name": "adventure",
       "label": "Adventure",
       "path": "packs/adventure",
       "type": "Adventure",
       "system": "vagabond",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_adventure.webp",
       "ownership": {
-        "PLAYER": "OBSERVER",
+        "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "flags": {}
+    },
+    {
+      "name": "items",
+      "label": "Items",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "vagabond",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_items.webp",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "journals",
+      "label": "Journals",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "system": "vagabond",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_journals.webp",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "tables",
+      "label": "Tables",
+      "path": "packs/tables",
+      "type": "RollTable",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_tables.webp",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "vagabond",
+      "flags": {}
     }
   ],
   "relationships": {
@@ -73,24 +134,12 @@
         "compatibility": {}
       }
     ],
-    "requires": [
-      {
-        "id": "totm-manager",
-        "type": "module",
-        "compatibility": {}
-      },
-      {
-        "id": "macro-button",
-        "type": "module",
-        "compatibility": {}
-      },
-      {
-        "id": "escalating-encounters",
-        "type": "module",
-        "compatibility": {}
-      }
-    ],
     "recommends": [
+      {
+        "id": "babele",
+        "type": "module",
+        "compatibility": {}
+      },
       {
         "id": "item-piles",
         "type": "module",
@@ -108,6 +157,13 @@
       },
       {
         "id": "art-for-vagabond",
+        "type": "module",
+        "compatibility": {}
+      }
+    ],
+    "requires": [
+      {
+        "id": "click-adventure",
         "type": "module",
         "compatibility": {}
       }

@@ -65,6 +65,9 @@ export async function revealVerdict(actor) {
   const portrait = actor.img ?? "icons/svg/mystery-man.svg";
   const title = game.i18n?.localize?.("CCC.Vampiric.FinalVerdict") ?? "Final Verdict";
 
+  const tipStatBonus = game.i18n.localize("CCC.Vampiric.Endgame.TipStatBonus");
+  const tipTrinkets = game.i18n.localize("CCC.Vampiric.Col.Trinkets");
+  const tipVhd = game.i18n.localize("CCC.Vampiric.LblVHD");
   const rowsHtml = rolls.map((r, i) => {
     const cls = r.forfeit ? "forfeit" : "safe";
     const d20 = r.d20 ?? "?";
@@ -74,13 +77,13 @@ export async function revealVerdict(actor) {
         <span class="vals">
           <span class="part" title="d20"><i class="fas fa-dice-d20"></i> ${d20}</span>
           <span class="op">+</span>
-          <span class="part" title="(Reason + Awareness) / 2"><i class="fas fa-brain"></i> ${r.statBonus}</span>
+          <span class="part" title="${tipStatBonus}"><i class="fas fa-brain"></i> ${r.statBonus}</span>
           <span class="op">+</span>
-          <span class="part" title="Trinkets"><i class="fas fa-tag"></i> ${r.trinkets}</span>
+          <span class="part" title="${tipTrinkets}"><i class="fas fa-tag"></i> ${r.trinkets}</span>
           <span class="op">=</span>
           <span class="total"><strong>${r.pcRoll}</strong></span>
           <span class="op">vs</span>
-          <span class="part vhd" title="Vampiric Hit Dice"><i class="fas fa-tint"></i> <strong>${r.vhd}</strong></span>
+          <span class="part vhd" title="${tipVhd}"><i class="fas fa-tint"></i> <strong>${r.vhd}</strong></span>
         </span>
       </div>`;
   }).join("");
@@ -94,7 +97,7 @@ export async function revealVerdict(actor) {
           <div class="header-info">
             <h3 class="header-title">${title}</h3>
             <div class="metadata-tags-row">
-              <div class="meta-tag"><i class="fas fa-dice-d20"></i><span>${rolls.length} ${rolls.length === 1 ? "roll" : "rolls"}</span></div>
+              <div class="meta-tag"><i class="fas fa-dice-d20"></i><span>${rolls.length} ${game.i18n.localize(rolls.length === 1 ? "CCC.Vampiric.Endgame.Roll" : "CCC.Vampiric.Endgame.Rolls")}</span></div>
             </div>
           </div>
         </header>

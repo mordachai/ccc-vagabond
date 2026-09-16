@@ -1,0 +1,97 @@
+{
+  "label": "Tables (pt-BR)",
+  "mapping": {
+    "description": "description",
+    "results": {
+      "path": "results",
+      "converter": "document",
+      "documentType": "TableResult",
+      "cardinality": "many"
+    }
+  },
+  "entries": {
+    "Vampiric Traits": {
+      "name": "Traços Vampíricos",
+      "description": "<p>Os PJs foram acometidos por uma forma única de Vampirismo. Isso se manifesta como uma fome intrusiva no início, mas pode ser suprimida em seu estágio inicial. Ceder a tais vícios, porém, pode trazer benefícios únicos — mas a que custo?</p><hr><p>Quando os PJs veem sangue pela primeira vez, fresco ou velho, descreva como suas bocas começam a salivar. Se</p><p>um PJ decidir consumi-lo, esse PJ ganha o seguinte:</p><ul><li><p>@UUID[Compendium.ccc-vagabond.tables.RollTable.xUt7NXIHHlGB525z]{Traços Vampíricos}</p></li><li>@UUID[Compendium.ccc-vagabond.tables.RollTable.pWJuz5dFNRRimHrW]{Fraquezas Vampíricas}, ambos rolados aleatoriamente.</li><li>@UUID[Compendium.ccc-vagabond.items.Item.Vd128sVZFSxzQUGY]{Resistência Vampírica}, um extra rolado [[/r 1d8]] adicionado aos PV / PV Máximo.</li><li>Reduz o <strong>Nível de Estresse em 1.</strong></li></ul>",
+      "results": {
+        "Claws": {
+          "name": "Garras",
+          "description": "<p>Garras retráteis. 1d6 Cortante @UUID[Compendium.ccc-vagabond.items.Item.YgikESYZoFtJCl4d]{Garras}</p>"
+        },
+        "Charm": {
+          "name": "Encantar",
+          "description": "<p><strong>Encanta</strong> uma criatura que você possa ver. Role <strong>Vontade</strong>. Role novamente no turno seguinte para <strong>Comandar</strong> a criatura encantada a realizar uma ação inofensiva. @UUID[Compendium.ccc-vagabond.items.Item.fOZocDyt2VAMWG5L]{Encantar}</p>"
+        },
+        "Ultrasonic Scream": {
+          "name": "Grito Ultrassônico",
+          "description": "<p><span class=\"fontstyle0\">Grito ultrassônico (2d6 Físico). Role Performance. Faz <strong>barulho</strong>, não pode ferir outros vampiros</span>. @UUID[Compendium.ccc-vagabond.items.Item.2B4CzhIa7kO1hitn]{Grito Ultrassônico}<br style=\"font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:normal;orphans:2;text-align:-webkit-auto;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-size-adjust:auto;-webkit-text-stroke-width:0px\"></p>"
+        },
+        "Spider Walk": {
+          "name": "Andar de Aranha",
+          "description": "<p>Escale paredes e tetos como Escalada de Aranha @UUID[Compendium.ccc-vagabond.items.Item.7MyMaA5cmHhXadBX]{Andar de Aranha}</p>"
+        },
+        "Bat": {
+          "name": "Morcego",
+          "description": "<p><span class=\"fontstyle0\">Transforma-se em um morcego com 1 PV (uma vez por área)</span> @UUID[Compendium.ccc-vagabond.items.Item.5B4hGSmbwQ7H9oK2]{Morcego}<br style=\"font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:normal;orphans:2;text-align:-webkit-auto;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-size-adjust:auto;-webkit-text-stroke-width:0px\"></p>"
+        },
+        "Blood Power": {
+          "name": "Poder do Sangue",
+          "description": "<p><span class=\"fontstyle0\">Cause a si mesmo [[/r d4]] de dano para ganhar Favor no próximo Teste </span>@UUID[Compendium.ccc-vagabond.items.Item.MEBa9W00fAH2ZdJP]{Poder do Sangue}</p>"
+        }
+      }
+    },
+    "Vampiric Weaknesses": {
+      "name": "Fraquezas Vampíricas",
+      "results": {
+        "Vulnerable to Fire ☠️": {
+          "name": "Vulnerável ao Fogo ☠️",
+          "description": "<p>Vulnerável a dano de fogo e radiante</p>"
+        },
+        "☠️ Sunlight": {
+          "name": "☠️ Luz Solar",
+          "description": "<p>Impedido em todas as rolagens de d20 na presença de luz solar (Ícone da Mãe e Espada Solar)</p>"
+        },
+        "☠️ Shadow": {
+          "name": "☠️ Sombra",
+          "description": "<p>Sua <strong>Sombra</strong> (5 PV) se parece com o monstro que você pode se tornar. Participa de qualquer combate, atacando somente você. Se derrotada, reaparecerá à Meia-noite ou se mais sangue for consumido</p>"
+        },
+        "☠️ Binded": {
+          "name": "☠️ Amarrado",
+          "description": "<p>Não pode ferir diretamente uma criatura até que ela o fira primeiro</p>"
+        },
+        "☠️ Death Visage": {
+          "name": "☠️ Semblante Mortal",
+          "description": "<p>Pele pálida, olhos vermelhos e traços angulados fazem pessoas inocentes acreditarem que você é um monstro</p>"
+        },
+        "☠️ Loyal to the Master": {
+          "name": "☠️ Leal ao Mestre",
+          "description": "<p>Seus traços vampíricos são suprimidos na presença de vampiros verdadeiros (o Conde e suas Noivas)</p>"
+        }
+      }
+    },
+    "Escalating Encounters": {
+      "name": "Encontros Crescentes",
+      "description": "<p>Cada vez que uma nova sala é explorada, os Personagens fazem um barulho considerável, ou quando o cenário indicar, o Mestre rola [[/r 1d6]].<br><br>- Em um resultado de <strong>1 ou 2</strong>, um Encontro Crescente acontece na sala atual, ocorrendo junto com quaisquer outros eventos que estejam acontecendo na área. O Mestre rola a tabela abaixo para determinar qual Encontro Crescente ocorre.<br><br><span class=\"fontstyle0\">Cada criatura na tabela tem um evento definido que acontece cronologicamente. Depois que cada evento tiver sido usado ou se a criatura sorteada tiver sido morta/derrotada, use o próximo resultado mais alto. O resultado detalhado de todos os Encontros Crescentes está listado no final desta aventura para referência.</span> <br style=\"font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:normal;orphans:2;text-align:-webkit-auto;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-size-adjust:auto;-webkit-text-stroke-width:0px\"></p>",
+      "results": {
+        "The Other Witch": {
+          "name": "A Outra Bruxa"
+        },
+        "The Count's Animated Armor": {
+          "name": "Armadura Animada do Conde"
+        },
+        "Dorothy, The Spider Queen": {
+          "name": "Dorothy, a Rainha Aranha"
+        },
+        "Sister Geraldine, Fallen Nun": {
+          "name": "Irmã Geraldine, Freira Caída"
+        },
+        "Christina, the Seductress": {
+          "name": "Christina, a Sedutora"
+        },
+        "The Count": {
+          "name": "O Conde"
+        }
+      }
+    }
+  }
+}

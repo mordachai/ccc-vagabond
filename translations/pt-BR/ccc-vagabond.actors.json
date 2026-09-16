@@ -1,0 +1,426 @@
+{
+  "label": "Actors (pt-BR)",
+  "mapping": {
+    "biography": "system.biography",
+    "description": "system.description",
+    "appearing": "system.appearing",
+    "senses": "system.senses",
+    "armorDescription": "system.armorDescription",
+    "abilities": {
+      "path": "system.abilities",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "array",
+      "mapping": {
+        "name": "name",
+        "description": "description"
+      }
+    },
+    "actions": {
+      "path": "system.actions",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "array",
+      "mapping": {
+        "name": "name",
+        "note": "note",
+        "extraInfo": "extraInfo"
+      }
+    }
+  },
+  "entries": {
+    "Beating Heart": {
+      "name": "Coração Pulsante",
+      "description": "Coração gigante flutuando no meio da torre, longe demais para ataques corpo a corpo.",
+      "abilities": [
+        {
+          "name": "Protegido",
+          "description": "Quando atacado, role a tabela @UUID[RollTable.lQQYwrB2lechcm7L]{Guardiões do Coração}. Role novamente se o Coração for atacado após sobreviver a um combate."
+        }
+      ]
+    },
+    "Christina - The Seductress": {
+      "name": "Christina - A Sedutora",
+      "description": "Que rosto tão bonito. Só um toque. Só um beijo. Só uma mordidinha, querido.",
+      "armorDescription": "como Armadura Leve",
+      "abilities": [
+        {
+          "name": "Aura Encantadora",
+          "description": "Teste de Vontade ou fica incapaz de ferir Christina diretamente por um turno."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Mordida",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": "Absorve 1d6 PV."
+        },
+        {
+          "name": "Garras",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": ""
+        },
+        {
+          "name": "Alterar Forma",
+          "note": "Conjurar em Si Mesma",
+          "extraInfo": "Muda a aparência para se parecer com qualquer pessoa."
+        },
+        {
+          "name": "Sono",
+          "note": "Conjurar à Distância",
+          "extraInfo": "Adormece por Cd4 ou até ser sacudida por alguém gastando uma Ação para isso."
+        }
+      ]
+    },
+    "Count's Animated Armor": {
+      "name": "Armadura Animada do Conde",
+      "description": "Nenhuma palavra vem dessa armadura descascada, pintada de vermelho — apenas o ranger de aço contra aço.",
+      "abilities": [
+        {
+          "name": "Armadura Animada",
+          "description": "Peças individuais podem agir por vontade própria. Independente de quantas partes estejam separadas, a Armadura Animada do Conde só pode fazer dois ataques/agarrões por turno."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Espadão x2",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": ""
+        },
+        {
+          "name": "Fusão de Armadura x2",
+          "note": "Alvo Próximo | Reflexo",
+          "extraInfo": "Tenta se fundir com os personagens e quebrar seus ossos ou decapitá-los. Teste de Resistência para se libertar."
+        }
+      ]
+    },
+    "Dorothy - Spider Queen": {
+      "name": "Dorothy - Rainha Aranha",
+      "description": "O que foi, meus bebês? Sim, sim. Mamãe também sente.",
+      "armorDescription": "como Carapaça de Inseto",
+      "actions": [
+        {
+          "name": "Mordida",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": "Absorve 1d6 PV"
+        },
+        {
+          "name": "Mãe do Enxame",
+          "note": "",
+          "extraInfo": "Invoca um Enxame de Aranhas com centenas de aranhas comuns à sua disposição."
+        },
+        {
+          "name": "Teia",
+          "note": "Conjurar à Distância | Reflexo",
+          "extraInfo": "Atinge mais de um alvo se estiverem Próximos um do outro. Contido até se libertar com um Teste de Resistência."
+        }
+      ]
+    },
+    "Ghast Bride": {
+      "name": "Noiva Ghast",
+      "description": "DANCE COMIGO!",
+      "abilities": [
+        {
+          "name": "Fedor de Carniça",
+          "description": "Criaturas vivas: passam em um Teste de Vontade na primeira vez que ficam Próximas ou ficam Impedidas em ataques e conjurações por 3 rodadas."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Garra",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": "Causa Paralisia por C4D"
+        },
+        {
+          "name": "Mordida",
+          "note": "",
+          "extraInfo": ""
+        }
+      ]
+    },
+    "Sister Geraldine - Fallen Nun": {
+      "name": "Irmã Geraldine - Freira Caída",
+      "description": "Silêncio. Apenas órbitas vazias encarando através da sua alma.",
+      "armorDescription": "como Aura Sombria",
+      "abilities": [
+        {
+          "name": "Aura Terrível",
+          "description": "Clérigos e outros conjuradores divinos\nClérigos e outros conjuradores divinos devem fazer um Teste de Vontade antes de conjurar uma magia em sua presença."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Mordida",
+          "note": "Ataque Corpo a Corpo | Reflexo",
+          "extraInfo": "Absorve 1D6 PV"
+        },
+        {
+          "name": "Garra",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": ""
+        },
+        {
+          "name": "Paralisar Pessoa",
+          "note": "Conjurar à Distância | Vontade",
+          "extraInfo": "Paralisa o personagem, Adiciona +1 ao Nível de Estresse. Tentará morder no próximo turno."
+        }
+      ]
+    },
+    "Spider Swarm": {
+      "name": "Enxame de Aranhas",
+      "description": "Milhares de pernas, centenas de pinças, todas mordendo por Mamãe.",
+      "actions": [
+        {
+          "name": "Mordidas",
+          "note": "",
+          "extraInfo": "Causa Envenenado por Cd4."
+        }
+      ]
+    },
+    "The Count": {
+      "name": "O Conde",
+      "description": "(Metamorfo) Morto-vivo inteligente e sanguessuga que carrega a maldição do vampirismo.",
+      "senses": "Visão no Escuro, Telepatia",
+      "armorDescription": "como Placa (+1)",
+      "abilities": [
+        {
+          "name": "Proteção Mágica II",
+          "description": "Testes de Conjuração que o incluem como Alvo têm uma penalidade de d6."
+        },
+        {
+          "name": "Mudar de Forma",
+          "description": "Pode usar sua Ação para se transformar em morcego, coruja, rato ou lobo. Geralmente faz isso para recuar."
+        },
+        {
+          "name": "Hipersensibilidade à Luz Solar",
+          "description": "Está Queimando (d8) enquanto iluminado pelo Sol."
+        },
+        {
+          "name": "Vampírico",
+          "description": "Regenera 3 PV no início do seu Turno, a menos que esteja sob luz solar. Se for morto, se reforma em seu local de descanso após 1 Dia, a menos que: Uma estaca de madeira seja cravada em seu coração; Ele morra sob luz solar ou encharcado em água benta; Ele consuma alho."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Enfeitiçar",
+          "note": "Conjurar, todos os Seres que possam vê-lo | Vontade",
+          "extraInfo": "O Alvo fica Enfeitiçado (Cd6) e deve fazer tudo o que puder para defender este Ser. Um Alvo que passar no Teste fica imune a isso por 1 Dia."
+        },
+        {
+          "name": "Ataque Múltiplo",
+          "note": "",
+          "extraInfo": "2x Garras e 1x Mordida"
+        },
+        {
+          "name": "Mordida",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": "e este Ser é curado pelo dano causado. Um Ser que sofrer dano deste ataque deve passar em [Resistência] ou ser Amaldiçoado com Vampirismo."
+        },
+        {
+          "name": "Garra",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": ""
+        }
+      ]
+    },
+    "The Count (Copy)": {
+      "name": "O Conde (Cópia)",
+      "description": "(Metamorfo) Morto-vivo inteligente e sanguessuga que carrega a maldição do vampirismo.",
+      "senses": "Visão no Escuro, Telepatia",
+      "armorDescription": "como Placa (+1)",
+      "abilities": [
+        {
+          "name": "Proteção Mágica II",
+          "description": "Testes de Conjuração que o incluem como Alvo têm uma penalidade de d6."
+        },
+        {
+          "name": "Mudar de Forma",
+          "description": "Pode usar sua Ação para se transformar em morcego, coruja, rato ou lobo. Geralmente faz isso para recuar."
+        },
+        {
+          "name": "Hipersensibilidade à Luz Solar",
+          "description": "Está Queimando (d8) enquanto iluminado pelo Sol."
+        },
+        {
+          "name": "Vampírico",
+          "description": "Regenera 3 PV no início do seu Turno, a menos que esteja sob luz solar. Se for morto, se reforma em seu local de descanso após 1 Dia, a menos que: Uma estaca de madeira seja cravada em seu coração; Ele morra sob luz solar ou encharcado em água benta; Ele consuma alho."
+        }
+      ],
+      "actions": [
+        {
+          "name": "Enfeitiçar",
+          "note": "Conjurar, todos os Seres que possam vê-lo | Vontade",
+          "extraInfo": "O Alvo fica Enfeitiçado (Cd6) e deve fazer tudo o que puder para defender este Ser. Um Alvo que passar no Teste fica imune a isso por 1 Dia."
+        },
+        {
+          "name": "Ataque Múltiplo",
+          "note": "",
+          "extraInfo": "2x Garras e 1x Mordida"
+        },
+        {
+          "name": "Mordida",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": "e este Ser é curado pelo dano causado. Um Ser que sofrer dano deste ataque deve passar em [Resistência] ou ser Amaldiçoado com Vampirismo."
+        },
+        {
+          "name": "Garra",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": ""
+        }
+      ]
+    },
+    "The Other Witch Left Hand": {
+      "name": "Mão Esquerda da Outra Bruxa",
+      "senses": "Cega",
+      "armorDescription": "como Pele Resistente",
+      "actions": [
+        {
+          "name": "Agarrar",
+          "note": "Corpo a Corpo | Reflexo",
+          "extraInfo": "Role Resistência a cada turno para escapar. Amigos podem causar dor para ajudar a escapar."
+        }
+      ]
+    },
+    "The Other Witch": {
+      "name": "A Outra Bruxa",
+      "description": "Hehe! Terrivelmente tarde para andar por aí,\ncrianças.",
+      "abilities": [
+        {
+          "name": "Metamorfose",
+          "description": "Pode se transformar em um gato preto à vontade"
+        }
+      ],
+      "actions": [
+        {
+          "name": "Garra",
+          "note": "",
+          "extraInfo": ""
+        },
+        {
+          "name": "Gargalhada",
+          "note": "Todos que ouvirem | Vontade",
+          "extraInfo": "Todos os testes de habilidade baseados em Razão, Presença e Percepção ficam Impedidos"
+        },
+        {
+          "name": "Toque Gélido",
+          "note": "",
+          "extraInfo": ""
+        },
+        {
+          "name": "Praga",
+          "note": "Conjurar enquanto ataca | apenas Reflexo",
+          "extraInfo": "A Bruxa pode Impedir qualquer um teste na sequência"
+        },
+        {
+          "name": "Animar objeto",
+          "note": "",
+          "extraInfo": "Anima um único objeto inanimado para fazer sua vontade."
+        },
+        {
+          "name": "Ações da Cozinha",
+          "note": "Bruxa Gigante Colossal - Cega - não pode ser ferida - Nível de Estresse +2",
+          "extraInfo": "Role 1d4 ou escolha:"
+        },
+        {
+          "name": "1 - Golpe com uma concha",
+          "note": "Teste de Reflexo",
+          "extraInfo": ""
+        },
+        {
+          "name": "2 - Espalha pó de crescimento",
+          "note": "",
+          "extraInfo": "em um sapo ou aranha, dando à criatura um dado extra de dano e Impedindo Testes de Resistência contra ela pelo restante desta área. Pode ser enganada por coaxar imitado."
+        },
+        {
+          "name": "3 - Tateia em busca de um PJ",
+          "note": "",
+          "extraInfo": "Ataque ou esquive da mão ou seja jogado no caldeirão de cozinhar. Não consegue sentir a diferença entre uma pessoa e um sapo."
+        },
+        {
+          "name": "4 - Espalha pimenta por toda a bancada",
+          "note": "Teste de Resistência",
+          "extraInfo": "ou espirre, revelando exatamente onde você está."
+        }
+      ]
+    },
+    "The Other Witch Right Hand": {
+      "name": "Mão Direita da Outra Bruxa",
+      "senses": "Cega",
+      "armorDescription": "como Pele Resistente",
+      "actions": [
+        {
+          "name": "Concha",
+          "note": "Corpo a Corpo",
+          "extraInfo": ""
+        }
+      ]
+    },
+    "Father Krystopher": {
+      "name": "Padre Krystopher",
+      "description": "Covarde e indeciso, só quer sair daqui.",
+      "abilities": [
+        {
+          "name": "Bênção",
+          "description": "pode re-consagrar o Altar em 2d4 Turnos de oração ininterrupta. Se os PJs falharem em proteger: perde o Foco e precisa recomeçar, usando o mesmo Relógio de Progresso.\nPode criar Água Benta (uma poção) usando uma Ação, tem uma ação por turno."
+        }
+      ]
+    },
+    "Giant Raven": {
+      "name": "Corvo Gigante",
+      "description": "Dia terrível para chuva!",
+      "armorDescription": "como Penas",
+      "actions": [
+        {
+          "name": "Garra",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": ""
+        },
+        {
+          "name": "Bico",
+          "note": "Ataque Corpo a Corpo",
+          "extraInfo": ""
+        },
+        {
+          "name": "Agarrão",
+          "note": "Ataque Corpo a Corpo | Reflexo",
+          "extraInfo": "Teste de Resistência a cada turno para se libertar. O corvo atacará com o bico ou deixará o inimigo cair de grandes alturas após agarrá-lo."
+        }
+      ]
+    },
+    "Infant Raven": {
+      "name": "Corvo Infante",
+      "description": "Criança humanoide com cabeça e garras de corvo, coberta de muco amarelo, grasnando alto"
+    },
+    "Matilda": {
+      "name": "Matilda",
+      "description": "\"Vocês vieram —*hic*— me resgatar ou\nalgo assim?\"\n\nMeio adormecida e completamente bêbada. Bêbada demais para perceber o quão perigoso é este lugar. Insiste em ser carregada.",
+      "abilities": [
+        {
+          "name": "Gritar a Plenos Pulmões",
+          "description": ""
+        }
+      ],
+      "actions": [
+        {
+          "name": "Grito",
+          "note": "",
+          "extraInfo": "Ela vai chamar muita atenção indesejada dos captores."
+        }
+      ]
+    },
+    "The Baby": {
+      "name": "O Bebê",
+      "description": "Caso o bebê seja levado, ela começa a envelhecer rapidamente a cada sala inexplorada visitada. (Recém-nascida, Bebê, Criança pequena, Criança, Adolescente, Jovem adulta, Meia-idade, Idosa, Morta). O aumento ocorre quando os PJs percebem isso pela primeira vez. Ela chamará quem a pegou de \"Mamãe/Papai\" e quer receber um nome.",
+      "abilities": [
+        {
+          "name": "Envelhecimento Rápido",
+          "description": "Envelhece rapidamente a cada sala inexplorada\nvisitada. Recém-nascida > Bebê > Criança pequena > Criança >\nAdolescente > Jovem adulta > Meia-idade > Idosa >\nMorta"
+        }
+      ]
+    }
+  },
+  "folders": {
+    "Castle Citizens": "Cidadãos do Castelo",
+    "Innocents": "Inocentes"
+  }
+}

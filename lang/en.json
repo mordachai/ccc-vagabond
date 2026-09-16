@@ -66,5 +66,15 @@
   "CCC.Vampiric.Audit.Close": "Close",
 
   "CCC.Vampiric.FinalVerdict": "Curse Outcome",
-  "CCC.Vampiric.SoulSaveAttempted": "A soul save was attempted. The result is hidden until the final reckoning."
+  "CCC.Vampiric.SoulSaveAttempted": "A soul save was attempted. The result is hidden until the final reckoning.",
+
+  "CCC.Vampiric.Endgame.TipStatBonus": "(Reason + Awareness) / 2",
+  "CCC.Vampiric.Endgame.Roll": "roll",
+  "CCC.Vampiric.Endgame.Rolls": "rolls",
+
+  "CCC.Vampiric.ManualDialog.TitleSuffix": "Custom Curse",
+  "CCC.Vampiric.ManualDialog.None": "— None —",
+  "CCC.Vampiric.ManualDialog.ApplyBtn": "Apply Curse",
+  "CCC.Vampiric.CureDialog.Title": "Cure Vampirism",
+  "CCC.Vampiric.CureDialog.Content": "<p>Remove vampiric resistance and reset counters for <strong>{name}</strong>?</p><p>Trait/weakness items remain (remove manually if needed).</p>"
 }

@@ -2,6 +2,8 @@ import {
   MODULE_ID,
   TRAITS_TABLE_NAME,
   WEAKNESSES_TABLE_NAME,
+  TRAITS_TABLE_ID,
+  WEAKNESSES_TABLE_ID,
   TRINKET_ITEM_NAME,
   getVampiricFlags,
   getTrinketCount,
@@ -86,42 +88,43 @@ export class VampiricPanel extends HandlebarsApplicationMixin(ApplicationV2) {
     if (!actor) return;
 
     const [traits, weaknesses] = await Promise.all([
-      getAllTableItems(TRAITS_TABLE_NAME),
-      getAllTableItems(WEAKNESSES_TABLE_NAME)
+      getAllTableItems(TRAITS_TABLE_ID, TRAITS_TABLE_NAME),
+      getAllTableItems(WEAKNESSES_TABLE_ID, WEAKNESSES_TABLE_NAME)
     ]);
 
     const dieFormula = getResistanceDie();
     const vhdRoll = new Roll(dieFormula);
     await vhdRoll.evaluate();
 
-    const traitOpts = [`<option value="">— None —</option>`,
+    const noneLabel = game.i18n.localize("CCC.Vampiric.ManualDialog.None");
+    const traitOpts = [`<option value="">${noneLabel}</option>`,
       ...traits.map(t => `<option value="${t.name}">${t.name}</option>`)
     ].join("");
-    const weakOpts = [`<option value="">— None —</option>`,
+    const weakOpts = [`<option value="">${noneLabel}</option>`,
       ...weaknesses.map(w => `<option value="${w.name}">${w.name}</option>`)
     ].join("");
 
     const content = `
       <form class="ccc-vampiric-manual-form standard-form">
         <div class="form-group">
-          <label>Trait</label>
+          <label>${game.i18n.localize("CCC.Vampiric.LblTrait")}</label>
           <div class="form-fields"><select name="traitName">${traitOpts}</select></div>
         </div>
         <div class="form-group">
-          <label>Weakness</label>
+          <label>${game.i18n.localize("CCC.Vampiric.LblWeakness")}</label>
           <div class="form-fields"><select name="weaknessName">${weakOpts}</select></div>
         </div>
         <div class="form-group">
-          <label>VHD <span class="units">(${dieFormula} = ${vhdRoll.total})</span></label>
+          <label>${game.i18n.localize("CCC.Vampiric.Col.VHD")} <span class="units">(${dieFormula} = ${vhdRoll.total})</span></label>
           <div class="form-fields"><input type="number" name="vhd" value="${vhdRoll.total}" min="1" max="99" /></div>
         </div>
       </form>`;
 
     const chosen = await foundry.applications.api.DialogV2.prompt({
-      window: { title: `${actor.name} — Custom Curse` },
+      window: { title: `${actor.name} — ${game.i18n.localize("CCC.Vampiric.ManualDialog.TitleSuffix")}` },
       content,
       ok: {
-        label: "Apply Curse",
+        label: game.i18n.localize("CCC.Vampiric.ManualDialog.ApplyBtn"),
         icon: "fas fa-tint",
         callback: (_ev, _btn, dialog) => {
           const f = dialog.element.querySelector("form");
@@ -245,8 +248,8 @@ export class VampiricPanel extends HandlebarsApplicationMixin(ApplicationV2) {
     const actor = VampiricPanel._getActor(target);
     if (!actor) return;
     const ok = await foundry.applications.api.DialogV2.confirm({
-      window: { title: "Cure Vampirism" },
-      content: `<p>Remove vampiric resistance and reset counters for <strong>${actor.name}</strong>?</p><p>Trait/weakness items remain (remove manually if needed).</p>`
+      window: { title: game.i18n.localize("CCC.Vampiric.CureDialog.Title") },
+      content: game.i18n.format("CCC.Vampiric.CureDialog.Content", { name: actor.name })
     });
     if (!ok) return;
     await cureActor(actor);
@@ -284,14 +287,15 @@ export class VampiricPanel extends HandlebarsApplicationMixin(ApplicationV2) {
     Hooks.on("updateActor", (actor, changes) => {
       if (changes.flags?.[MODULE_ID]) rerender();
     });
+    const isTrinket = (item) => item?.getFlag(MODULE_ID, "isTrinketGrant") || item?.name === TRINKET_ITEM_NAME;
     const onItemChange = (item) => {
-      if (item?.parent?.documentName === "Actor" && item.name === TRINKET_ITEM_NAME) rerender();
+      if (item?.parent?.documentName === "Actor" && isTrinket(item)) rerender();
     };
     Hooks.on("createItem", onItemChange);
     Hooks.on("deleteItem", onItemChange);
     Hooks.on("updateItem", (item, changes) => {
       if (item?.parent?.documentName !== "Actor") return;
-      if (item.name === TRINKET_ITEM_NAME || changes.name === TRINKET_ITEM_NAME) rerender();
+      if (isTrinket(item) || changes.name === TRINKET_ITEM_NAME) rerender();
     });
   }
 }

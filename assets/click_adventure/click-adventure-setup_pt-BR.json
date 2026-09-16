@@ -1,0 +1,1786 @@
+{
+  "clickAdventureVersion": "1",
+  "exportDate": "2026-09-16T00:17:51.459Z",
+  "graphs": [
+    {
+      "id": "Qbuo7er6FrKZhuxd",
+      "name": "The Castle - pt",
+      "startNodeId": "gynRaKxGo31gPhqc",
+      "nodes": [
+        {
+          "id": "TZJ193UnwksFzRF4",
+          "label": "Masmorras Alagadas",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/00A.webp",
+              "macro": null
+            },
+            {
+              "id": "JdQnAAg088zjqxkV",
+              "src": "modules/ccc-vagabond/assets/scenes/00B.webp",
+              "label": "O velho sumiu",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1220,
+          "y": 2242,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "d4F6h8J0k2L4n6P8",
+            "pageName": "Masmorras Alagadas"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "I51JFzjdGqdb3rHj",
+            "soundName": "Dungeon Ambience"
+          }
+        },
+        {
+          "id": "4qaxwithEGXhYxha",
+          "label": "Câmara de Tortura",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/01.webp",
+              "label": "Sons de tortura e gritos",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 976,
+          "y": 2240,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "RkpnhygmJ5PHuGr0",
+            "pageName": "Câmara de Tortura"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "MW4DEGob4BMK1AJS",
+            "soundName": "Whips and Screams"
+          }
+        },
+        {
+          "id": "Y74gOUCZ1izDC7ae",
+          "label": "Catacumbas",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/02.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1429,
+          "y": 2238,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "uoTfJQxO1No3cQNY",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "once",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "k2N4p6Q8r0T1v3X5",
+            "pageName": "Catacumbas"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "NAOwdMOemf3fRVDG",
+            "soundName": "Arcane"
+          }
+        },
+        {
+          "id": "CSEFbOvRTzcaX9N1",
+          "label": "Escadaria em espiral",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/02B.webp",
+              "label": "Escadaria - descendo para a escuridão",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1444,
+          "y": 841,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "sKrpLrDjaHQBeOj2",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "always",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": null,
+            "pageName": null
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "pi039FQ7oEziRLrX",
+            "soundName": "Evil Lurks"
+          }
+        },
+        {
+          "id": "4mgXiyZEKZDsatBx",
+          "label": "Tumba do Irmão",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/03.webp",
+              "label": "Sons de lamentos",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1619,
+          "y": 2173,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "G7h8I9j0K1l2M3n4",
+            "pageName": "Tumba do Irmão"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "YClZK0qIZtGYeEZ1",
+            "soundName": "Tense Wailing"
+          }
+        },
+        {
+          "id": "lmeK1ooNsDxAx45p",
+          "label": "Tumba do Conde",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/04.webp",
+              "label": "Silêncio sinistro",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1618,
+          "y": 2343,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "Dv0FdGdE3dWjSzhr",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "always",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "y4M8k2P9o1L3n5Q7",
+            "pageName": "Tumba do Conde"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "92LBLybnvuAo9Gdu",
+            "soundName": "Detuned Celli"
+          }
+        },
+        {
+          "id": "0qHHRL9i8ZHcY5sM",
+          "label": "Despensas",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/05.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 975,
+          "y": 2046,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "2CS1FQZW4w10T3Dm",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "once",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "0cwxSafAsd4NvT1R",
+            "pageName": "Despensas (Intersecção)"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "3eu7zQ9sta4v0AiT",
+            "soundName": "Tension"
+          }
+        },
+        {
+          "id": "rLhdvEf0NmWpO1ZZ",
+          "label": "Refeitório",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/06A.webp",
+              "label": "Refeitório",
+              "macro": null
+            },
+            {
+              "id": "K5hGQH4MAvaEzwFE",
+              "src": "modules/ccc-vagabond/assets/scenes/06B.webp",
+              "label": "Refeitório macabro",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1116,
+          "y": 1914,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "Xy9z8A1b2C3d4E5f",
+            "pageName": "Refeitório"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "3eu7zQ9sta4v0AiT",
+            "soundName": "Tension"
+          }
+        },
+        {
+          "id": "6MUtu5qfeMeZLaMd",
+          "label": "Sala do Caldeirão",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/07.webp",
+              "label": "Sons borbulhantes",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 732,
+          "y": 2045,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "7H8i9J0k1L2m3N4o",
+            "pageName": "Sala do Caldeirão"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "YMvPQx54vBSJKA18",
+            "soundName": "Cauldron Boiling"
+          }
+        },
+        {
+          "id": "IOF7y8X8msv2XiNN",
+          "label": "Cozinha da Bruxa",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/08.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 870,
+          "y": 1915,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "M1n3P5o7R9t2W4q6",
+            "pageName": "Cozinha da Bruxa"
+          },
+          "music": {
+            "playlistId": "BLVLYYjSkqgW8VVn",
+            "playlistName": "Combat Music",
+            "soundId": null,
+            "soundName": null
+          }
+        },
+        {
+          "id": "94sxemfsLYTT1zHy",
+          "label": "Saguão",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/09.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1117,
+          "y": 1665,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "cqM22IcAtAPwhRzO",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "once",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "U4v5W6x7Y8z9A0b1",
+            "pageName": "Saguão (intersecção)"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "NAOwdMOemf3fRVDG",
+            "soundName": "Arcane"
+          }
+        },
+        {
+          "id": "r8OxFYZr1VQtHtlK",
+          "label": "Sala do Órgão",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/10.webp",
+              "label": "Música de órgão",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 866,
+          "y": 1552,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "8s9D0f1G2h3J4k5L",
+            "pageName": "Sala do Órgão"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "sirYZa1A8HxymY4S",
+            "soundName": "Organ Room (toccata In D Minor Bach)"
+          }
+        },
+        {
+          "id": "55onh0uR7hv2GITa",
+          "label": "Capela Profanada",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/11.webp",
+              "label": "Corredor com luzes de vitral",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1353,
+          "y": 1665,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "M6n7O8p9Q0r1S2t3",
+            "pageName": "Capela Profanada"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "pi039FQ7oEziRLrX",
+            "soundName": "Evil Lurks"
+          }
+        },
+        {
+          "id": "tEV4itsRMaoScdQY",
+          "label": "Portão Vivo",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/12.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 868,
+          "y": 1734,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "PuyYLy2qXcw6MNzp",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "once",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "C2d3E4f5G6h7I8j9",
+            "pageName": "Portão Vivo"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "Eyxl3TQXiXhBPn2p",
+            "soundName": "Running Out"
+          }
+        },
+        {
+          "id": "yi1pkKxcbUlGVYYB",
+          "label": "Salão de Audiências",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/13.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1117,
+          "y": 1417,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "Iei1E4b700WYPE5V",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "once",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "j9L2k4N6m8P0q1R3",
+            "pageName": "Salão de Audiência"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "eQlHC18WuD35ay7S",
+            "soundName": "Slow Burn B"
+          }
+        },
+        {
+          "id": "DcK3Q5Q9Kps3BU1M",
+          "label": "Sacada do Rei",
+          "images": [
+            {
+              "id": "UKgXmFgtpPhSHTcI",
+              "src": "modules/ccc-vagabond/assets/scenes/14A.webp",
+              "label": "Figura encapuzada, sentada",
+              "macro": null
+            },
+            {
+              "id": "F0jeFG5WiiBStQEv",
+              "src": "modules/ccc-vagabond/assets/scenes/14B.webp",
+              "label": "Manto escuro sobre a cadeira",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1353,
+          "y": 1417,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "j3k4L5m6N7o8P9q0",
+            "pageName": "Sacada do Rei"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "z6XzkahL50936MMf",
+            "soundName": "Rain And Thunder Outside"
+          }
+        },
+        {
+          "id": "PH3rZ5lR28mnwT9Y",
+          "label": "Aposentos dos Criados",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/15.webp",
+              "label": "Sons de trabalho",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1353,
+          "y": 1216,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "Z9a0B1c2D3e4F5g6",
+            "pageName": "Aposentos dos Criados"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "BWHYOhYOoywuzfdC",
+            "soundName": "Music Box Fx"
+          }
+        },
+        {
+          "id": "zTbjnOZuW2NjDRwE",
+          "label": "Salão de Recepções",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/16.webp",
+              "label": "Imagem",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1117,
+          "y": 1029,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "w8N2p4R6t0V1x3Z5",
+            "pageName": "Salão de Recepção"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "351oQcYsZoX9X6yN",
+            "soundName": "Reception Hall (old Gramphone)"
+          }
+        },
+        {
+          "id": "A2qTHfGOAq0P1Zt1",
+          "label": "Quarto do Rei",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/17.webp",
+              "label": "Ronco alto",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 776,
+          "y": 1029,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "qcwvJMlMQBPl06i2",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "once",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "R1s2T3u4V5w6X7y8",
+            "pageName": "Aposentos do Rei"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "hfAi8iHL7fNHzln2",
+            "soundName": "The Beginning"
+          }
+        },
+        {
+          "id": "MeJwqOvTEFbLyqod",
+          "label": "Estúdio de Outrora",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/18.webp",
+              "label": "Uma porta trancada",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1777,
+          "y": 1038,
+          "sceneId": null,
+          "linkedScenes": [
+            {
+              "id": "O95lRhVsq290cspR",
+              "sceneId": null,
+              "label": "Estúdio, de Novo: Amor",
+              "sceneName": "The Study, Again",
+              "macro": null
+            },
+            {
+              "id": "ywX8odjw5OfnXV4M",
+              "sceneId": null,
+              "label": "Mais uma Vez: Coração Partido",
+              "sceneName": "The Study, Once Again",
+              "macro": null
+            },
+            {
+              "id": "PTkkLdn6k8t4SoTR",
+              "sceneId": null,
+              "label": "Uma Última Vez: Final ruim",
+              "sceneName": "The Study, One Last Time",
+              "macro": null
+            }
+          ],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "StudyPage0000001",
+            "pageName": "Estúdio de Outrora"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "Ts5x4N6Q3sglXOU6",
+            "soundName": "Living Room"
+          }
+        },
+        {
+          "id": "4ouZYxHyk19rZ7fq",
+          "label": "O Escritório, de Novo",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/19.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1919,
+          "y": 918,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "StudyPage0000002",
+            "pageName": "O Estúdio, Novamente"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "Ts5x4N6Q3sglXOU6",
+            "soundName": "Living Room"
+          }
+        },
+        {
+          "id": "rCwBOZfMygvGBtAf",
+          "label": "O Estúdio, Mais uma Vez",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/20.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 2135,
+          "y": 919,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "StudyPage0000003",
+            "pageName": "Estúdio, Mais Uma Vez"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "ODNUBlaizHjFOrRH",
+            "soundName": "Living Room 2"
+          }
+        },
+        {
+          "id": "uIgox7SuXrwo9dyg",
+          "label": "O Estúdio, Uma Última Vez",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/21.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 2367,
+          "y": 921,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "StudyPage0000004",
+            "pageName": "O Estúdio, Uma Última Vez"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "oStqug8KcNTlZRUY",
+            "soundName": "Living Room 3"
+          }
+        },
+        {
+          "id": "wDf9BVpdRxtkMFP0",
+          "label": "Campanar Escondido",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/22A.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1996,
+          "y": 1037,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "GnLa6IdTzwKreC2G",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "once",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "PlHggferw348Io98",
+            "pageName": "Campanar Escondido"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "NAOwdMOemf3fRVDG",
+            "soundName": "Arcane"
+          }
+        },
+        {
+          "id": "h26F2Pri8sAjypa2",
+          "label": "O Sino",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/22B.webp",
+              "macro": null,
+              "label": "Sino sinistro"
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 2204,
+          "y": 1039,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "PlHggferw348Io98",
+            "pageName": "Campanar Escondido"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "NAOwdMOemf3fRVDG",
+            "soundName": "Arcane"
+          }
+        },
+        {
+          "id": "hB4H1uwIdmQTVkt6",
+          "label": "Salão dos Heróis",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/23.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1778,
+          "y": 845,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "a4xij0gZ4TfO426v",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "once",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "Y7utgbd409olkJ98",
+            "pageName": "Salão dos Heróis"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "Eyxl3TQXiXhBPn2p",
+            "soundName": "Running Out"
+          }
+        },
+        {
+          "id": "Ccxfd0PpxZ1LWnuS",
+          "label": "Salão da Torre",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/24.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1120,
+          "y": 837,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "h5J7k9L2n4P6r8T0",
+            "pageName": "Salão da Torre"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "hfAi8iHL7fNHzln2",
+            "soundName": "The Beginning"
+          }
+        },
+        {
+          "id": "laSOHl3269oBKGAF",
+          "label": "Telhados",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/25.webp",
+              "label": "Um ninho gigante ao longe",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 883,
+          "y": 839,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "p5R8zL3wK2mN1j9V",
+            "pageName": "Telhados"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "z6XzkahL50936MMf",
+            "soundName": "Rain And Thunder Outside"
+          }
+        },
+        {
+          "id": "98zUDfW5PgrUVdsm",
+          "label": "Coração Pulsante",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/26.webp",
+              "label": "Uma pulsação estrondosa",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1121,
+          "y": 630,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "a2B4c6D8e0F1g3H5",
+            "pageName": "Coração Pulsante"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "EUjbJYlZ12QHLYGe",
+            "soundName": "Beatingheartscene"
+          }
+        },
+        {
+          "id": "y7tToN5yK7N5umqj",
+          "label": "Topo da Torre",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/27.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1445,
+          "y": 609,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "12mHKSYT7CeIFHIG",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "always",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": {
+            "journalId": "5hxSdESonso8NMsW",
+            "journalName": "Salas do Castelo",
+            "pageId": "X7y9Z1w3V5u7T2s4",
+            "pageName": "Topo da Torre"
+          },
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "QhgDcWlhCfzjN5oL",
+            "soundName": "Rain And Thunder Inside"
+          }
+        },
+        {
+          "id": "MiEAEKsDZSiqdcru",
+          "label": "Corredor dos criados",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/ServantsCorridor.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1117,
+          "y": 1219,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [
+            {
+              "id": "g6VjuQhogioHLyJF",
+              "macroId": "h1PGEruRo8rEZxqG",
+              "trigger": "gm-activate",
+              "executeMode": "once",
+              "executedOnce": false,
+              "macroName": "EE-ChangingRoom"
+            }
+          ],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": null,
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "1qFTJlE1pONJjvoH",
+            "soundName": "Gathering"
+          }
+        },
+        {
+          "id": "gynRaKxGo31gPhqc",
+          "label": "O Castelo",
+          "images": [
+            {
+              "src": "modules/ccc-vagabond/assets/scenes/Splash-the-Castle.webp",
+              "macro": null
+            }
+          ],
+          "activeImageIndex": 0,
+          "x": 1219,
+          "y": 2554,
+          "sceneId": null,
+          "linkedScenes": [],
+          "nodeMacros": [],
+          "autolockMode": "inherit",
+          "isCameraRoom": false,
+          "cameraLabel": "",
+          "journalTrigger": "view",
+          "journal": null,
+          "music": {
+            "playlistId": "GL0GQojdoI9EMB2K",
+            "playlistName": "Ambient",
+            "soundId": "1qFTJlE1pONJjvoH",
+            "soundName": "Gathering"
+          }
+        }
+      ],
+      "links": [
+        {
+          "sourceId": "gynRaKxGo31gPhqc",
+          "sourceAnchor": "top",
+          "targetId": "TZJ193UnwksFzRF4",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "",
+              "direction": "both"
+            }
+          ]
+        },
+        {
+          "sourceId": "4qaxwithEGXhYxha",
+          "sourceAnchor": "right",
+          "targetId": "TZJ193UnwksFzRF4",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "Esquerda: Estalos de chicote e gritos distantes...",
+              "direction": "backward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para as Masmorras Alagadas",
+              "direction": "forward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "Y74gOUCZ1izDC7ae",
+          "sourceAnchor": "left",
+          "targetId": "TZJ193UnwksFzRF4",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Direita: Uma estátua de gárgula cabeçuda com a língua para fora",
+              "direction": "backward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para as Masmorras Alagadas",
+              "direction": "forward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "Y74gOUCZ1izDC7ae",
+          "sourceAnchor": "top",
+          "targetId": "CSEFbOvRTzcaX9N1",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "Escadaria imensa, clarões de relâmpago subindo",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Escadaria descendo para a escuridão",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "Y74gOUCZ1izDC7ae",
+          "sourceAnchor": "right",
+          "targetId": "4mgXiyZEKZDsatBx",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "Sons de choro fraco...",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para as Catacumbas",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "Y74gOUCZ1izDC7ae",
+          "sourceAnchor": "right",
+          "targetId": "lmeK1ooNsDxAx45p",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "Câmara grande e sinistra",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para as Catacumbas",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "4qaxwithEGXhYxha",
+          "sourceAnchor": "top",
+          "targetId": "0qHHRL9i8ZHcY5sM",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "Sacada de pedra com cortinas",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Estalos de chicote e gritos distantes...",
+              "direction": "backward"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "0qHHRL9i8ZHcY5sM",
+          "sourceAnchor": "right",
+          "targetId": "rLhdvEf0NmWpO1ZZ",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "Salão bem iluminado, cheiro de frango assado",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Cheiro de ervas e temperos",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "0qHHRL9i8ZHcY5sM",
+          "sourceAnchor": "left",
+          "targetId": "6MUtu5qfeMeZLaMd",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Luz verde fraca e sons borbulhantes",
+              "direction": "forward",
+              "displayMode": "full"
+            },
+            {
+              "label": "Voltar para as Despensas",
+              "direction": "backward"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "rLhdvEf0NmWpO1ZZ",
+          "sourceAnchor": "top",
+          "targetId": "94sxemfsLYTT1zHy",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "Escadaria íngreme que leva ao Castelo",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Escadaria íngreme descendo",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "rLhdvEf0NmWpO1ZZ",
+          "sourceAnchor": "left",
+          "targetId": "IOF7y8X8msv2XiNN",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Cheiro forte de caça sendo cozida",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para o Refeitório",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "94sxemfsLYTT1zHy",
+          "sourceAnchor": "left",
+          "targetId": "tEV4itsRMaoScdQY",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Corredor curto que leva ao portão da frente",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para o Saguão",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "94sxemfsLYTT1zHy",
+          "sourceAnchor": "left",
+          "targetId": "r8OxFYZr1VQtHtlK",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Esquerda: Música de órgão ao longe",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para o Saguão",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "94sxemfsLYTT1zHy",
+          "sourceAnchor": "right",
+          "targetId": "55onh0uR7hv2GITa",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "Direita: Longo corredor de vitrais",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Para o Saguão",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "94sxemfsLYTT1zHy",
+          "sourceAnchor": "top",
+          "targetId": "yi1pkKxcbUlGVYYB",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "Portas duplas de vidro que levam ao Saguão",
+              "direction": "backward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Escadaria grandiosa que leva a portas de vidro ornamentadas",
+              "direction": "forward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "55onh0uR7hv2GITa",
+          "sourceAnchor": "top",
+          "targetId": "DcK3Q5Q9Kps3BU1M",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "Pequena escada em espiral descendo",
+              "direction": "backward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Pequena escada em espiral subindo",
+              "direction": "forward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "yi1pkKxcbUlGVYYB",
+          "sourceAnchor": "top",
+          "targetId": "MiEAEKsDZSiqdcru",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "Corredor escuro e apertado",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Porta estreita no fim do corredor",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "PH3rZ5lR28mnwT9Y",
+          "sourceAnchor": "left",
+          "targetId": "MiEAEKsDZSiqdcru",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Passos rápidos e vozes atrás da porta",
+              "direction": "backward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Corredor apertado",
+              "direction": "forward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "zTbjnOZuW2NjDRwE",
+          "sourceAnchor": "bottom",
+          "targetId": "MiEAEKsDZSiqdcru",
+          "targetAnchor": "top",
+          "passages": [
+            {
+              "label": "Corredor pequeno",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Lá em cima: música como de gramofone antigo",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "zTbjnOZuW2NjDRwE",
+          "sourceAnchor": "right",
+          "targetId": "MeJwqOvTEFbLyqod",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "Corredor que termina em portas duplas trancadas",
+              "direction": "locked",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Música de gramofone de festa",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "CSEFbOvRTzcaX9N1",
+          "sourceAnchor": "top",
+          "targetId": "y7tToN5yK7N5umqj",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "O cômodo mais alto",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Escadaria descendo para a escuridão",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "Ccxfd0PpxZ1LWnuS",
+          "sourceAnchor": "bottom",
+          "targetId": "zTbjnOZuW2NjDRwE",
+          "targetAnchor": "top",
+          "passages": [
+            {
+              "label": "Barulho de festa e música, descendo",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Escada subindo",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "CSEFbOvRTzcaX9N1",
+          "sourceAnchor": "left",
+          "targetId": "Ccxfd0PpxZ1LWnuS",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Ponte de pedra chuvosa para a outra torre",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Ponte de pedra chuvosa para a torre principal",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "4ouZYxHyk19rZ7fq",
+          "sourceAnchor": "right",
+          "targetId": "rCwBOZfMygvGBtAf",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "",
+              "direction": "forward"
+            }
+          ]
+        },
+        {
+          "sourceId": "Ccxfd0PpxZ1LWnuS",
+          "sourceAnchor": "left",
+          "targetId": "laSOHl3269oBKGAF",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Ninho grande além das janelas",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para o Salão da Torre",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "yi1pkKxcbUlGVYYB",
+          "sourceAnchor": "right",
+          "targetId": "DcK3Q5Q9Kps3BU1M",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "Figura encapuzada deslizando por um corredor",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Para a Sala do Trono",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "MeJwqOvTEFbLyqod",
+          "sourceAnchor": "top",
+          "targetId": "hB4H1uwIdmQTVkt6",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "Portas duplas iluminadas por tochas",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Brilho de uma lareira",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "hB4H1uwIdmQTVkt6",
+          "sourceAnchor": "left",
+          "targetId": "CSEFbOvRTzcaX9N1",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Escadaria em espiral",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Passagem iluminada por tochas",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "wDf9BVpdRxtkMFP0",
+          "sourceAnchor": "right",
+          "targetId": "h26F2Pri8sAjypa2",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "",
+              "direction": "both"
+            }
+          ]
+        },
+        {
+          "sourceId": "zTbjnOZuW2NjDRwE",
+          "sourceAnchor": "left",
+          "targetId": "A2qTHfGOAq0P1Zt1",
+          "targetAnchor": "right",
+          "passages": [
+            {
+              "label": "Cheiro forte de álcool no fim do corredor",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para o Salão de Recepções",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "Ccxfd0PpxZ1LWnuS",
+          "sourceAnchor": "top",
+          "targetId": "98zUDfW5PgrUVdsm",
+          "targetAnchor": "bottom",
+          "passages": [
+            {
+              "label": "Som de batida de coração pulsante",
+              "direction": "forward",
+              "displayMode": "path-only"
+            },
+            {
+              "label": "Voltar para o Salão da Torre",
+              "direction": "backward",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "MeJwqOvTEFbLyqod",
+          "sourceAnchor": "right",
+          "targetId": "wDf9BVpdRxtkMFP0",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "Passagem rastejante pela lareira",
+              "direction": "blocked",
+              "displayMode": "path-only"
+            }
+          ],
+          "forceMulti": true
+        },
+        {
+          "sourceId": "rCwBOZfMygvGBtAf",
+          "sourceAnchor": "right",
+          "targetId": "uIgox7SuXrwo9dyg",
+          "targetAnchor": "left",
+          "passages": [
+            {
+              "label": "",
+              "direction": "forward"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

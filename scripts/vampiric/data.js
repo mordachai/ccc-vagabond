@@ -8,6 +8,35 @@ export const WEAKNESSES_TABLE_NAME = "Vampiric Weaknesses";
 export const RESISTANCE_ITEM_NAME = "Vampiric Resistance";
 export const TRINKET_ITEM_NAME = "Personal Trinket";
 
+// World-document IDs (mirrors the compendium source _id, preserved by Foundry's
+// "Import from Compendium"). Looked up by ID first so Babele-translated .name
+// getters (e.g. pt-BR) don't break the lookup; name is only a fallback for
+// worlds where the document was created without matching the source ID.
+export const RESISTANCE_ITEM_ID = "Vd128sVZFSxzQUGY";
+export const TRAITS_TABLE_ID = "xUt7NXIHHlGB525z";
+export const WEAKNESSES_TABLE_ID = "pWJuz5dFNRRimHrW";
+
+async function findInCompendiums(documentName, id, name) {
+  for (const pack of game.packs) {
+    if (pack.documentName !== documentName) continue;
+    const index = await pack.getIndex();
+    const entry = index.find(e => e._id === id) ?? index.find(e => e.name === name);
+    if (entry) return pack.getDocument(entry._id);
+  }
+  return null;
+}
+
+// Checks world documents first (by id, then name), then falls back to searching
+// every loaded compendium pack — needed when content is used straight from
+// compendiums/item piles instead of being imported into the world.
+export async function findWorldItem(id, name) {
+  return game.items.get(id) ?? game.items.find(i => i.name === name) ?? findInCompendiums("Item", id, name);
+}
+
+export async function findWorldTable(id, name) {
+  return game.tables.get(id) ?? game.tables.find(t => t.name === name) ?? findInCompendiums("RollTable", id, name);
+}
+
 export const SETTING_RESISTANCE_DIE = "vampiric-resistance-die";
 export const SETTING_TRINKET_DIE = "vampiric-trinket-die";
 
@@ -50,7 +79,7 @@ export function getActorAwareness(actor) {
 }
 
 export function getTrinketCount(actor) {
-  return actor.items.filter(i => i.name === TRINKET_ITEM_NAME).length;
+  return actor.items.filter(i => i.getFlag(MODULE_ID, "isTrinketGrant") || i.name === TRINKET_ITEM_NAME).length;
 }
 
 export function getVampiricFlags(actor) {
