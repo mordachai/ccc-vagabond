@@ -1,0 +1,129 @@
+{
+  "name": "Sun Sword",
+  "type": "equipment",
+  "_id": "N7td31JoFnXq564v",
+  "img": "icons/weapons/swords/sword-runed-glowing.webp",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Alights when either in the presence of the Count or when enveloped in complete darkness.</span></p>",
+    "equipmentType": "weapon",
+    "locked": true,
+    "equipped": false,
+    "quantity": 1,
+    "baseCost": {
+      "gold": 0,
+      "silver": 0,
+      "copper": 0
+    },
+    "baseSlots": 2,
+    "gridPosition": 0,
+    "containerId": null,
+    "metal": "silver",
+    "damageType": "magical",
+    "damageAmount": "",
+    "canExplode": true,
+    "explodeValues": "1,2",
+    "properties": [
+      "Vicious",
+      "Cleave",
+      "Keen"
+    ],
+    "weaponSkill": "melee",
+    "range": "close",
+    "grip": "2H",
+    "damageOneHand": "d10",
+    "damageTypeOneHand": "magical",
+    "damageTwoHands": "d10",
+    "damageTypeTwoHands": "magical",
+    "equipmentState": "twoHands",
+    "armorType": "light",
+    "immunities": [],
+    "gearCategory": "",
+    "isConsumable": false,
+    "linkedConsumable": "",
+    "alchemicalType": "concoction",
+    "lore": "",
+    "requiresBound": false,
+    "bound": false,
+    "isSupply": false,
+    "isBeverage": false,
+    "passiveCausedStatuses": [],
+    "causedStatuses": [],
+    "critCausedStatuses": [],
+    "blockedStatuses": [],
+    "resistedStatuses": [],
+    "coating": {
+      "sourceName": "",
+      "charges": 0,
+      "causedStatuses": []
+    },
+    "itemFx": {
+      "enabled": false,
+      "animType": "auto",
+      "hitFile": "",
+      "hitScale": 1,
+      "hitOffsetX": 0,
+      "hitDuration": 800,
+      "hitSound": "",
+      "missFile": "",
+      "missScale": 1,
+      "missDuration": 600,
+      "missSound": "",
+      "soundVolume": 0.6
+    },
+    "handsRequired": 0,
+    "isTrinket": false,
+    "uses": {
+      "max": 0,
+      "value": 0
+    },
+    "critThresholdMod": [],
+    "imbuedSpell": {
+      "active": false,
+      "sourceActorUuid": "",
+      "sourceActorName": "",
+      "spellUuid": "",
+      "spellName": "",
+      "spellImg": "",
+      "damageTypeKey": "",
+      "dieSize": 0,
+      "damageDice": 0,
+      "deferredMana": 0,
+      "deferredPayment": false,
+      "manaSkillKey": ""
+    },
+    "macro": {
+      "enabled": false,
+      "uuid": "",
+      "command": "",
+      "label": "",
+      "runAsGM": false
+    },
+    "hitMacro": {
+      "enabled": false,
+      "uuid": "",
+      "command": "",
+      "label": "",
+      "runAsGM": false
+    }
+  },
+  "effects": [],
+  "folder": "QJe9WztwmDZJpe04",
+  "sort": 106250,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556785943,
+    "modifiedTime": 1788556785943,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "_key": "!items!N7td31JoFnXq564v"
+}

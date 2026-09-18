@@ -1,0 +1,32 @@
+{
+  "name": "The Count, The Castle & The Curse",
+  "img": null,
+  "caption": "",
+  "description": "",
+  "sort": 0,
+  "actors": [],
+  "combats": [],
+  "items": [],
+  "journal": [],
+  "scenes": [],
+  "tables": [],
+  "macros": [],
+  "cards": [],
+  "playlists": [],
+  "folders": [],
+  "_id": "M4PE3oD8skyw2C2l",
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.367",
+    "systemId": "vagabond",
+    "systemVersion": "2.5.2",
+    "createdTime": 1767954887140,
+    "modifiedTime": 1788624773126,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43"
+  },
+  "_key": "!adventures!M4PE3oD8skyw2C2l"
+}

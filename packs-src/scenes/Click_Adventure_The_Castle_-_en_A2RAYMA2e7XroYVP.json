@@ -1,0 +1,27 @@
+{
+  "name": "Click Adventure — The Castle - en",
+  "type": "Scene",
+  "sorting": "a",
+  "flags": {
+    "click-adventure": {
+      "graphId": "Ff3vcYPu5i6uZEPl"
+    }
+  },
+  "_id": "A2RAYMA2e7XroYVP",
+  "description": "",
+  "folder": null,
+  "sort": 300000,
+  "color": null,
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736510640,
+    "modifiedTime": 1789736521291,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!A2RAYMA2e7XroYVP"
+}

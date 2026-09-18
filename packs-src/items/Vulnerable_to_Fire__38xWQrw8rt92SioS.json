@@ -1,0 +1,98 @@
+{
+  "folder": "jSm5lEZONzuT5Lh6",
+  "name": "Vulnerable to Fire ☠️",
+  "type": "perk",
+  "_id": "38xWQrw8rt92SioS",
+  "img": "icons/magic/fire/flame-burning-creature-skeleton.webp",
+  "system": {
+    "description": "<p>Vulnerable to fire &amp; radiant damage</p>",
+    "prerequisites": {
+      "stats": [],
+      "trainedSkills": [],
+      "spells": [],
+      "statOrGroups": [],
+      "trainedSkillOrGroups": [],
+      "spellOrGroups": [],
+      "hasAnySpell": false,
+      "resources": [],
+      "resourceOrGroups": []
+    },
+    "choiceConfig": {
+      "type": "none",
+      "selected": "",
+      "targetField": "",
+      "effectMode": 5,
+      "effectValue": "1"
+    }
+  },
+  "effects": [
+    {
+      "name": "Active Effect",
+      "origin": "Item.38xWQrw8rt92SioS",
+      "img": "icons/svg/aura.svg",
+      "_id": "8K6p5QdM6LGqOxno",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.weaknesses",
+            "value": "fire",
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "vagabond": {
+          "applicationMode": "permanent"
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788556795101,
+        "modifiedTime": 1788556795101
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!38xWQrw8rt92SioS.8K6p5QdM6LGqOxno"
+    }
+  ],
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556795101,
+    "modifiedTime": 1788556795101,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "_key": "!items!38xWQrw8rt92SioS"
+}

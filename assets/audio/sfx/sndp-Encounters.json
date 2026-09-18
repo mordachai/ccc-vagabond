@@ -1,0 +1,197 @@
+{
+  "id": "r96cGCJBBzdBGxi3",
+  "name": "Encounters",
+  "created": "2026-09-16T17:58:29.839Z",
+  "version": 1,
+  "color": 1,
+  "playlistId": "G1aWVJOKUgbZebGH",
+  "cells": [
+    {
+      "id": "OfjnihxgLLK8oy5i",
+      "position": 0,
+      "libraryId": "NjWvEUFBESB4gQF9",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/bats-flying.ogg",
+      "playlistSoundId": "jXTxbtiytbz2Lws1",
+      "name": "bats-flying",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "zagvUL7N54vKYy7Y",
+      "position": 1,
+      "libraryId": "bxWk6lxunuwKAFJe",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/flies.ogg",
+      "playlistSoundId": "H7esnsRzOt3Jd0Qa",
+      "name": "flies",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "ezRlzhYxdLYl2del",
+      "position": 2,
+      "libraryId": "b0lGgRYmtkzZ20AD",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/giant-lurking-monster.ogg",
+      "playlistSoundId": "14bzaAyfN25pMcPK",
+      "name": "giant-lurking-monster",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "35g0tLYkDPwJZxEN",
+      "position": 3,
+      "libraryId": "zZIUTD9ICk6KEwg9",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/giant-spider-walking.ogg",
+      "playlistSoundId": "BSvtFABUXzGRqwNl",
+      "name": "giant-spider-walking",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "QtF3zxBtAlaztTKW",
+      "position": 4,
+      "libraryId": "4h8aomCWBcTiMDcY",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/sweeping-01.ogg",
+      "playlistSoundId": "sp23YwHODQ6wb4FZ",
+      "name": "sweeping-01",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "aldRniuYMHvwsimA",
+      "position": 5,
+      "libraryId": "iwXFrJ10BDatB3Af",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/sweeping-long.ogg",
+      "playlistSoundId": "056c8UYStJU4uAhE",
+      "name": "sweeping-long",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "y9EMltps8IQsybb5",
+      "position": 6,
+      "libraryId": "5jXvHDUCxGZWTImj",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/sweeping-short.ogg",
+      "playlistSoundId": "1M0eSKRfWQZd9i5D",
+      "name": "sweeping-short",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "6QOSyEXQ6LDoEzO6",
+      "position": 7,
+      "libraryId": "wJHadRYB7pG73H36",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/girl-cutie-giggle.ogg",
+      "playlistSoundId": "ftya4yEokGdRMOGL",
+      "name": "girl-cutie-giggle",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "itu6cWNJl6UfaBjG",
+      "position": 8,
+      "libraryId": "P0apYPUSWe88y6CU",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/girl-giggle.ogg",
+      "playlistSoundId": "50mpfMB3rflxcXrf",
+      "name": "girl-giggle",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "6qCaKUKDmKL5JvvW",
+      "position": 9,
+      "libraryId": "lxPgr4q1AhEccB9t",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/girl-laughing.ogg",
+      "playlistSoundId": "zPYiMl07lEygQcj1",
+      "name": "girl-laughing",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    },
+    {
+      "id": "8CWVjwmKQeJwbcHq",
+      "position": 10,
+      "libraryId": "NTViTImaF7yUq0e3",
+      "path": "modules/ccc-vagabond/assets/audio/sfx/female-scare.ogg",
+      "playlistSoundId": "DA4FttgYxL7gcHTG",
+      "name": "female-scare",
+      "icon": "",
+      "volume": 0.8,
+      "volumeVariation": 0,
+      "loopMode": "once",
+      "random": {
+        "from": 0,
+        "to": 0
+      },
+      "interval": 0
+    }
+  ]
+}

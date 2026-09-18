@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Power Items",
+  "color": null,
+  "sorting": "a",
+  "_id": "QJe9WztwmDZJpe04",
+  "description": "",
+  "sort": 300000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Folder.QJe9WztwmDZJpe04",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556785933,
+    "modifiedTime": 1788556785951,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "_key": "!folders!QJe9WztwmDZJpe04"
+}

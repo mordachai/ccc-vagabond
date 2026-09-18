@@ -1,0 +1,47 @@
+{
+  "folder": "FGTpAVYqablI8lCj",
+  "name": "Blood Power",
+  "type": "perk",
+  "_id": "MEBa9W00fAH2ZdJP",
+  "img": "icons/skills/wounds/blood-cells-vessel-red-orange.webp",
+  "system": {
+    "description": "<p><span class=\"fontstyle0\">Give yourself [d4] damage to give yourself Favor on the next Check roll</span> </p>",
+    "prerequisites": {
+      "stats": [],
+      "trainedSkills": [],
+      "spells": [],
+      "statOrGroups": [],
+      "trainedSkillOrGroups": [],
+      "spellOrGroups": [],
+      "hasAnySpell": false,
+      "resources": [],
+      "resourceOrGroups": []
+    },
+    "choiceConfig": {
+      "type": "none",
+      "selected": "",
+      "targetField": "",
+      "effectMode": 5,
+      "effectValue": "1"
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556792233,
+    "modifiedTime": 1788556792233,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "_key": "!items!MEBa9W00fAH2ZdJP"
+}

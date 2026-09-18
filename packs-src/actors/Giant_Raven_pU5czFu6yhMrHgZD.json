@@ -1,0 +1,296 @@
+{
+  "folder": "MgLHWoIyHYjOLRck",
+  "name": "Giant Raven",
+  "type": "npc",
+  "_id": "pU5czFu6yhMrHgZD",
+  "img": "modules/ccc-vagabond/assets/tokens/Giant_Raven.webp",
+  "system": {
+    "health": {
+      "value": 40,
+      "max": 10,
+      "bonus": [
+        "0"
+      ]
+    },
+    "fatigue": 0,
+    "biography": "",
+    "threatLevel": 0,
+    "size": "giant",
+    "beingType": "Humanlike",
+    "speedTypes": [
+      "fly"
+    ],
+    "hd": 9,
+    "morale": 8,
+    "appearing": "",
+    "speed": 60,
+    "senses": "",
+    "armor": 2,
+    "armorDescription": "as Feathers",
+    "universalDamageBonus": [
+      "0"
+    ],
+    "universalDamageDice": [
+      ""
+    ],
+    "universalWeaponDamageBonus": [
+      "0"
+    ],
+    "universalWeaponDamageDice": [
+      ""
+    ],
+    "universalSpellDamageBonus": [
+      "0"
+    ],
+    "universalSpellDamageDice": [
+      ""
+    ],
+    "universalAlchemicalDamageBonus": [
+      "0"
+    ],
+    "universalAlchemicalDamageDice": [
+      ""
+    ],
+    "locked": true,
+    "immunities": [],
+    "weaknesses": [],
+    "statusImmunities": [],
+    "zone": "frontline",
+    "description": "Terrible day for rain!",
+    "actions": [
+      {
+        "name": "Claw",
+        "note": "Melee Attack",
+        "recharge": "",
+        "flatDamage": "3",
+        "rollDamage": "1d6",
+        "damageType": "-",
+        "attackType": "melee",
+        "extraInfo": "",
+        "rechargeCountdownId": null,
+        "weaponId": "",
+        "weaponPrevName": "",
+        "weaponPrevFlatDamage": "",
+        "weaponPrevRollDamage": "",
+        "causedStatuses": [],
+        "critCausedStatuses": [],
+        "macro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        },
+        "hitMacro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        }
+      },
+      {
+        "name": "Beak",
+        "note": "Melee Attack",
+        "recharge": "",
+        "flatDamage": "2",
+        "rollDamage": "1d8",
+        "damageType": "-",
+        "attackType": "melee",
+        "extraInfo": "",
+        "rechargeCountdownId": null,
+        "weaponId": "",
+        "weaponPrevName": "",
+        "weaponPrevFlatDamage": "",
+        "weaponPrevRollDamage": "",
+        "causedStatuses": [],
+        "critCausedStatuses": [],
+        "macro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        },
+        "hitMacro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        }
+      },
+      {
+        "name": "Grapple",
+        "note": "Melee Attack | Reflex",
+        "recharge": "",
+        "flatDamage": "",
+        "rollDamage": "",
+        "damageType": "-",
+        "attackType": "melee",
+        "extraInfo": "Endure Save each turn to break free. The raven will attack with his beak or drop the enemy from heights after grappling.",
+        "rechargeCountdownId": null,
+        "weaponId": "",
+        "weaponPrevName": "",
+        "weaponPrevFlatDamage": "",
+        "weaponPrevRollDamage": "",
+        "causedStatuses": [],
+        "critCausedStatuses": [],
+        "macro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        },
+        "hitMacro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        }
+      }
+    ],
+    "abilities": [],
+    "fatigueBonus": [],
+    "speedValues": {
+      "climb": 0,
+      "cling": 0,
+      "fly": 0,
+      "phase": 0,
+      "swim": 0
+    },
+    "reflexCritBonus": [],
+    "endureCritBonus": [],
+    "bonusPerDamageDieDoubleVsBeingTypes": [],
+    "saveVsStatusBonuses": [],
+    "bonusPerDamageDie": [],
+    "weaponBonusPerDamageDie": [],
+    "spellBonusPerDamageDie": [],
+    "alchemicalBonusPerDamageDie": [],
+    "willCritBonus": [],
+    "favorHinder": "none",
+    "incomingAttacksModifier": "none",
+    "outgoingSavesModifier": "none",
+    "incomingHealingModifier": 0,
+    "autoFailStats": [],
+    "autoFailAllRolls": false
+  },
+  "prototypeToken": {
+    "name": "Giant Raven",
+    "displayName": 0,
+    "actorLink": true,
+    "width": 3,
+    "height": 3,
+    "texture": {
+      "src": "modules/ccc-vagabond/assets/tokens/Giant_Raven_token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 0.85,
+      "scaleY": 0.85,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#292929",
+        "background": "#13162a"
+      },
+      "effects": 9,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "token-hud-wildcard": {
+        "default": ""
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 3
+  },
+  "items": [],
+  "effects": [],
+  "sort": 150000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556992733,
+    "modifiedTime": 1788556992735,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "_key": "!actors!pU5czFu6yhMrHgZD"
+}

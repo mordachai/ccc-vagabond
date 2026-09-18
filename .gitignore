@@ -1,0 +1,8 @@
+# Compiled LevelDB compendium packs — binary, not diffable.
+# Source of truth is packs-src/ (JSON). Run `npm run pack` to rebuild packs/
+# from packs-src/, and `npm run unpack` to refresh packs-src/ after editing
+# compendiums in the FoundryVTT UI.
+packs/
+
+# Dev tooling
+node_modules/

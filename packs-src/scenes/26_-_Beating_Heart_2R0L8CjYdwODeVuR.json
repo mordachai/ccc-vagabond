@@ -1,0 +1,306 @@
+{
+  "name": "26 - Beating Heart",
+  "_id": "2R0L8CjYdwODeVuR",
+  "navigation": false,
+  "navOrder": 0,
+  "thumb": "worlds/the-count-the-castle-and-the-curse/assets/scenes/2R0L8CjYdwODeVuR-thumb.webp",
+  "width": 2048,
+  "height": 2048,
+  "padding": 0.25,
+  "initial": {
+    "x": 1830,
+    "y": 1658,
+    "scale": 0.429
+  },
+  "grid": {
+    "type": 1,
+    "size": 75,
+    "style": "dottedLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.1,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 0
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "name": "Beating Heart",
+      "displayName": 0,
+      "actorLink": true,
+      "width": 6,
+      "height": 6,
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/tokens/Beating_Heart_token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1.3,
+        "scaleY": 1.3,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 0.4,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "token-hud-wildcard": {
+          "default": ""
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 3,
+              "y": 3,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        },
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "actorId": "H83uewnkWyPg1uNl",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "oZjNVIyqVL4kR7s8",
+      "delta": null,
+      "x": 1350,
+      "y": 1350,
+      "elevation": 0,
+      "locked": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 6,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!2R0L8CjYdwODeVuR.oZjNVIyqVL4kR7s8"
+    }
+  ],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [],
+  "playlist": "BLVLYYjSkqgW8VVn",
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "ut1PWKVNcWuz8Ky2",
+  "sort": 125000,
+  "flags": {
+    "background-volume": {
+      "volume": 1
+    },
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": true
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "avDock": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "autoInside",
+      "forceInitialView": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Scene.2R0L8CjYdwODeVuR",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736504852,
+    "modifiedTime": 1789736504886,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43"
+  },
+  "navName": "",
+  "ownership": {
+    "default": 0,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "active": false,
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "26 - Beating Heart",
+      "background": {
+        "color": "#000000",
+        "src": "modules/ccc-vagabond/assets/battlemaps/Beating%20Heart-map.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!2R0L8CjYdwODeVuR.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "_key": "!scenes!2R0L8CjYdwODeVuR",
+  "templates": []
+}

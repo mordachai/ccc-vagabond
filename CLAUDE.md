@@ -13,7 +13,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## No Build Step
 
-No `package.json`, no compiler, no bundler. All edits take effect immediately. Nothing to run.
+No compiler, no bundler. JS/CSS/template edits take effect immediately in FoundryVTT — nothing to run for those. `package.json` exists only for the compendium pack dev tooling below (`npm run pack` / `npm run unpack`); it is not a build step and FoundryVTT never sees it.
 
 ## JavaScript Entry Points
 
@@ -95,9 +95,21 @@ Handlebars templates live in `templates/`. Currently: `templates/vampiric/panel.
 - **`game.vagabond.api`** — `VagabondChatCard`, `VagabondDamageHelper`, `StatusHelper`, `VagabondRollBuilder`
 - **`game.vagabond.socket`** — `.emit(action, payload)` / `.register(action, handler)` for GM-delegated operations
 
-## Adventure Pack
+## Compendium Packs
 
-`packs/adventure/` is LevelDB binary format — do not edit manually. Modify adventure content through the FoundryVTT UI, then export. Pack type is `Adventure`; default ownership: players=OBSERVER, assistants=OWNER.
+`packs/` (`actors`, `adventure`, `items`, `journals`, `tables`) is LevelDB binary format — gitignored, never edit directly or commit it. `packs-src/` holds the same content unpacked to one JSON file per document; that's what's tracked in git and what gets reviewed/diffed.
+
+Workflow:
+
+1. Edit compendium content through the FoundryVTT UI (world must have this module active) as usual — this writes to `packs/`.
+2. Run `npm run unpack` to refresh `packs-src/*.json` from `packs/`. Requires FoundryVTT to be closed (LevelDB is single-writer; unpack fails with a `LEVEL_ITERATOR_NOT_OPEN`/`ModuleError` if the server still holds the lock).
+3. Commit the changed files under `packs-src/`.
+
+Going the other direction (e.g. after `git pull`, or hand-editing a `packs-src/*.json`): run `npm run pack` to rebuild `packs/` from `packs-src/`. Also requires FoundryVTT closed.
+
+Never hand-edit files under `packs/` — always go through `packs-src/` + `npm run pack`, or the FoundryVTT UI + `npm run unpack`.
+
+Adventure pack type is `Adventure`; default ownership across packs: players=NONE, assistants=OWNER (see `module.json`).
 
 ## Assets
 
@@ -115,4 +127,4 @@ Source of truth for version, dependencies, and file registration. Register new C
 
 ## Releases
 
-GitHub Actions workflow at `.github/workflows/release.yml` auto-releases when `module.json` version increases on push to `main`. Packages `styles/`, `assets/`, `packs/`, `scripts/`, `lang/`, `templates/` into `module.zip`.
+GitHub Actions workflow at `.github/workflows/release.yml` auto-releases when `module.json` version increases on push to `main`. It runs `npm ci && npm run pack` to rebuild `packs/` from `packs-src/` (since `packs/` isn't committed), then packages `styles/`, `assets/`, `packs/`, `scripts/`, `lang/`, `templates/` into `module.zip`.

@@ -1,0 +1,223 @@
+{
+  "name": "Handouts",
+  "_id": "yGY6toJEtKnlwhyv",
+  "pages": [
+    {
+      "sort": 300000,
+      "name": "The Old Man ’s Fortune",
+      "type": "text",
+      "_id": "3ZbDa7h8oBYnntNF",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/ccc-vagabond/assets/Prophecy.webp\"><p></p><p>I see a <strong>Beast</strong>. The most obvious route – the door in which you came in – but will you honor the doorman's request? His price may be too great on your conscience.</p><p>I see a <strong>Ghost</strong>. A shell of the man whose love led towards his demise. Could you restore what he lost once more?</p><p>I see a <strong>Priest</strong>. His life is in jeopardy as we speak. His prayers could restore an escape once forgotten.</p><p>I see a Raven whose wingspan eclipses the moon. She offers a lofty escape in exchange for gold &amp; silver.</p><p>I see an <strong>Enchanter</strong> who’s written a recipe for retreat. Find the ingredients, and you might find home.”</p><p>“There is but one more path to freedom, one that has led to the deaths of many before you, but should you prevail, the power might cease forever! I see before me three which may aid you.</p><p>I see a <strong>tome</strong> infused with the Count's power, resting on a throne fit for a king.</p><p>I see an ancient <strong>symbol</strong> of hope. Find the Mother—the last bastion of light.</p><p>I see a <strong>sword</strong>, a great weapon of vengance. Go to a place of great heights—where the stone itself beats with life.</p><p>These are your fortunes. Use them well, or perish like the rest of us. <strong>Midnight</strong> is coming. He will come for you… Prepare!</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313122487,
+        "modifiedTime": 1789313122487,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!yGY6toJEtKnlwhyv.3ZbDa7h8oBYnntNF"
+    },
+    {
+      "sort": 400000,
+      "name": "Cauldron Room Recipes",
+      "type": "image",
+      "_id": "66ZQm4EDrJ8QoY4o",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/ccc-vagabond/assets/docs/WitchCauldronRoom_en.webp",
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313122487,
+        "modifiedTime": 1789313122487,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!yGY6toJEtKnlwhyv.66ZQm4EDrJ8QoY4o"
+    },
+    {
+      "sort": 0,
+      "name": "Start Here",
+      "type": "text",
+      "_id": "hN0yJUJO7tPDpNPc",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2><span class=\"fontstyle0\">Yesterday</span><strong data-path-to-node=\"1\" data-index-in-node=\"0\">…</strong></h2><img src=\"modules/ccc-vagabond/assets/Yesterday.webp\"><p>An invitation—by a <strong>Count</strong> of a name you’ve never heard. From a <strong>Castle</strong> in a land unknown</p><p>around these parts. And a <strong>Curse</strong> which plagues him, pleading for each of your aid—by</p><p>name—in exchange for an offer too tempting to ignore.</p><p></p><p>By next morning a horse-drawn carriage awaited each of you. The dark horses stood</p><p>silent, their black eyes seeing everything and nothing. The sharp-collared driver shifted on</p><p>his bench, mumbling to himself. You climbed in anyway.</p><p></p><p>The carriage lurched forward the moment you clicked the door shut.</p><hr><h2><span class=\"fontstyle0\">This Evening</span> <strong data-path-to-node=\"2\" data-index-in-node=\"0\">…</strong></h2><img src=\"modules/ccc-vagabond/assets/Splash-the-Castle.webp\"><p data-path-to-node=\"2\">Through misty woods and grey fields you saw the tall spires of the in their slender</p><p>glory towering over this strange land. Your carriage joined a procession of others,</p><p>dropping each of you off before an empty courtyard like noble guests arriving too</p><p>early—or too late—for a gloomy ball. Your companions glanced at one another as the</p><p>great door hinges groaned as they swung open. It looks like it’s going to rain</p><p>tonight. You stepped inside.</p><p></p><p>Escorting yourselves through the empty halls, you found the . A pale corpse of a man,</p><p>standing tall, eyeing each of you as the starving man lusts for fallen crumbs. He</p><p>uttered something about a he could no longer bare alone…</p><p></p><p>Then he pounced.</p><hr><h2><span class=\"fontstyle0\">Moments Ago</span> <strong data-path-to-node=\"3\" data-index-in-node=\"0\">…</strong></h2><p data-path-to-node=\"3\">Darkness. A struggle. An icy pierce of your flesh. You grew cold and still like a rabbit</p><p>surrendering to the wolf’s jaws…</p><p></p><p>Yet now you wake. But something still sleeps within you. Hidden beneath that heart-racing</p><p>urge to flee the <strong>Count</strong>. Escape the <strong>Castle</strong>. Purge the <strong>Curse</strong> .</p><p></p><p>Or die trying.</p><p data-path-to-node=\"3\"></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313122487,
+        "modifiedTime": 1789313122487,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!yGY6toJEtKnlwhyv.hN0yJUJO7tPDpNPc"
+    },
+    {
+      "sort": 500000,
+      "name": "Altar note to Krystopher",
+      "type": "image",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/ccc-vagabond/assets/docs/Mysterious_Chapel_Note_1.webp",
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313122487,
+        "modifiedTime": 1789313122487,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "2Qok29n5QKVvQEYs",
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!yGY6toJEtKnlwhyv.2Qok29n5QKVvQEYs"
+    },
+    {
+      "sort": 600000,
+      "name": "Hidden Belfry note",
+      "type": "image",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "modules/ccc-vagabond/assets/docs/Nota_no_Campanar.webp",
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313122487,
+        "modifiedTime": 1789415863114,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "wA1uVjLlRJrYbItn",
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!yGY6toJEtKnlwhyv.wA1uVjLlRJrYbItn"
+    }
+  ],
+  "folder": null,
+  "categories": [],
+  "ownership": {
+    "default": 0,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "flags": {
+    "core": {
+      "locked": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.4",
+    "createdTime": 1789313122487,
+    "modifiedTime": 1789313122487,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0,
+  "_key": "!journal!yGY6toJEtKnlwhyv"
+}

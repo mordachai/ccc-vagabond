@@ -1,0 +1,127 @@
+{
+  "name": "Rope (15 feet)",
+  "type": "equipment",
+  "img": "icons/sundries/survival/rope-coiled-tan.webp",
+  "system": {
+    "description": "",
+    "equipmentType": "gear",
+    "locked": true,
+    "equipped": false,
+    "quantity": 1,
+    "baseCost": {
+      "gold": 0,
+      "silver": 10,
+      "copper": 0
+    },
+    "baseSlots": 1,
+    "metal": "none",
+    "damageType": "-",
+    "damageAmount": "",
+    "canExplode": false,
+    "explodeValues": "",
+    "properties": [],
+    "weaponSkill": "melee",
+    "range": "close",
+    "grip": "1H",
+    "damageOneHand": "d6",
+    "damageTwoHands": "d8",
+    "equipmentState": "unequipped",
+    "armorType": "light",
+    "immunities": [],
+    "gearCategory": "Outdoors",
+    "alchemicalType": "concoction",
+    "lore": "",
+    "gridPosition": 0,
+    "containerId": null,
+    "damageTypeOneHand": "-",
+    "damageTypeTwoHands": "-",
+    "isConsumable": false,
+    "linkedConsumable": "",
+    "requiresBound": false,
+    "bound": false,
+    "isSupply": false,
+    "isBeverage": false,
+    "passiveCausedStatuses": [],
+    "causedStatuses": [],
+    "critCausedStatuses": [],
+    "blockedStatuses": [],
+    "resistedStatuses": [],
+    "coating": {
+      "sourceName": "",
+      "charges": 0,
+      "causedStatuses": []
+    },
+    "itemFx": {
+      "enabled": false,
+      "animType": "auto",
+      "hitFile": "",
+      "hitScale": 1,
+      "hitOffsetX": 0,
+      "hitDuration": 800,
+      "hitSound": "",
+      "missFile": "",
+      "missScale": 1,
+      "missDuration": 600,
+      "missSound": "",
+      "soundVolume": 0.6
+    },
+    "handsRequired": 0,
+    "isTrinket": false,
+    "uses": {
+      "max": 0,
+      "value": 0
+    },
+    "critThresholdMod": [],
+    "imbuedSpell": {
+      "active": false,
+      "sourceActorUuid": "",
+      "sourceActorName": "",
+      "spellUuid": "",
+      "spellName": "",
+      "spellImg": "",
+      "damageTypeKey": "",
+      "dieSize": 0,
+      "damageDice": 0,
+      "deferredMana": 0,
+      "deferredPayment": false,
+      "manaSkillKey": ""
+    },
+    "macro": {
+      "enabled": false,
+      "uuid": "",
+      "command": "",
+      "label": "",
+      "runAsGM": false
+    },
+    "hitMacro": {
+      "enabled": false,
+      "uuid": "",
+      "command": "",
+      "label": "",
+      "runAsGM": false
+    }
+  },
+  "effects": [],
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "compendiumSource": "Compendium.vagabond.gear.Item.b3nK7gDPNtEv5TNC",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556788902,
+    "modifiedTime": 1788556788902,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "folder": "Vb6vzOADy0j4yqJF",
+  "_id": "WeZGjCcNlqAmXeeM",
+  "sort": 50000,
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "_key": "!items!WeZGjCcNlqAmXeeM"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ccc-vagabond",
+  "private": true,
+  "description": "Dev tooling for ccc-vagabond. Not used at runtime by FoundryVTT.",
+  "scripts": {
+    "unpack": "node scripts/dev/unpack-packs.mjs",
+    "pack": "node scripts/dev/pack-packs.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.4"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Scene",
+  "folder": null,
+  "name": "Battle Maps",
+  "color": null,
+  "sorting": "a",
+  "_id": "ut1PWKVNcWuz8Ky2",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Folder.ut1PWKVNcWuz8Ky2",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736504702,
+    "modifiedTime": 1789736505041,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43"
+  },
+  "_key": "!folders!ut1PWKVNcWuz8Ky2"
+}

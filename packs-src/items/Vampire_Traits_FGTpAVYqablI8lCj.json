@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Vampire Traits",
+  "color": null,
+  "sorting": "a",
+  "_id": "FGTpAVYqablI8lCj",
+  "description": "",
+  "sort": 500000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Folder.FGTpAVYqablI8lCj",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556792225,
+    "modifiedTime": 1788556792241,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "_key": "!folders!FGTpAVYqablI8lCj"
+}

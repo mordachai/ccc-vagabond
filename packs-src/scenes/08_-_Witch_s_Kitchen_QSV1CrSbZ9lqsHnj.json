@@ -1,0 +1,1507 @@
+{
+  "name": "08 - Witch's Kitchen",
+  "_id": "QSV1CrSbZ9lqsHnj",
+  "navigation": false,
+  "navOrder": 0,
+  "thumb": "worlds/the-count-the-castle-and-the-curse/assets/scenes/QSV1CrSbZ9lqsHnj-thumb.webp",
+  "width": 2816,
+  "height": 1536,
+  "padding": 0.25,
+  "initial": {
+    "x": 2448,
+    "y": 1180,
+    "scale": 0.5
+  },
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "dashedLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 0
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "name": "Other Witch Left Hand",
+      "displayName": 0,
+      "actorLink": true,
+      "width": 5,
+      "height": 8,
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/tokens/OtherWitchLeftHand_token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "token-hud-wildcard": {
+          "default": ""
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 2.5,
+              "y": 4,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "DBVva9YC4Vw6Zufc",
+      "hidden": false,
+      "sort": 15,
+      "shape": 4,
+      "_id": "HVFDzGha3Fknt8ql",
+      "delta": null,
+      "x": 1300,
+      "y": 1400,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 5,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.HVFDzGha3Fknt8ql"
+    },
+    {
+      "name": "The Other Witch",
+      "displayName": 0,
+      "actorLink": true,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/tokens/OtherWitch_token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "token-hud-wildcard": {
+          "default": ""
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "QKyAjYavO2Fg6vY0",
+      "hidden": true,
+      "sort": 1,
+      "shape": 4,
+      "_id": "pYWykvIpLGem7yRY",
+      "delta": null,
+      "x": 2100,
+      "y": 2000,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.pYWykvIpLGem7yRY"
+    },
+    {
+      "name": "Other Witch Right Hand",
+      "displayName": 0,
+      "actorLink": true,
+      "width": 4,
+      "height": 8,
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/tokens/OtherWitchRightHand_token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "token-hud-wildcard": {
+          "default": ""
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 2,
+              "y": 4,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "NXLRjXjbl5pptApu",
+      "hidden": false,
+      "sort": 10,
+      "shape": 4,
+      "_id": "WPklSuODfmHVbtvk",
+      "delta": null,
+      "x": 2600,
+      "y": 1200,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 4,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.WPklSuODfmHVbtvk"
+    },
+    {
+      "name": "Frog/Toad, Giant",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Frog/GiantFrog%20(14).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "AC9SrW0ulQUdJOOv",
+      "hidden": false,
+      "sort": 3,
+      "shape": 4,
+      "_id": "DtXrB2jZW8z5UsAV",
+      "delta": {
+        "_id": "4YOLP6xCWM4kYLcB",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!QSV1CrSbZ9lqsHnj.DtXrB2jZW8z5UsAV.4YOLP6xCWM4kYLcB"
+      },
+      "x": 2800,
+      "y": 1000,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.DtXrB2jZW8z5UsAV"
+    },
+    {
+      "name": "Spider, Giant",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Spider/GiantSpiderUnderdark%20(2).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 1,
+              "y": 1,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "qzSlGbKi6bodqHKb",
+      "hidden": false,
+      "sort": 7,
+      "shape": 4,
+      "_id": "7QRPaCSPuBg2m61s",
+      "delta": {
+        "_id": "Sogv0W8RyuJFvdmM",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!QSV1CrSbZ9lqsHnj.7QRPaCSPuBg2m61s.Sogv0W8RyuJFvdmM"
+      },
+      "x": 3300,
+      "y": 1300,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 2,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.7QRPaCSPuBg2m61s"
+    },
+    {
+      "name": "Spider, Giant",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Spider/GiantSpiderSwamp%20(10).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 1,
+              "y": 1,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "qzSlGbKi6bodqHKb",
+      "hidden": false,
+      "sort": 8,
+      "shape": 4,
+      "_id": "qRJryTDnPapKep8C",
+      "delta": {
+        "_id": "dUbLMSRszTv18cZp",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!QSV1CrSbZ9lqsHnj.qRJryTDnPapKep8C.dUbLMSRszTv18cZp"
+      },
+      "x": 3300,
+      "y": 600,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 2,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.qRJryTDnPapKep8C"
+    },
+    {
+      "name": "Father Krystopher",
+      "displayName": 20,
+      "actorLink": true,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/tokens/Father_Krystopher_token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "token-hud-wildcard": {
+          "default": ""
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "9erfKsKGnnDGRBCW",
+      "hidden": false,
+      "sort": 9,
+      "shape": 4,
+      "_id": "kvuGXIi2eH4ka9VG",
+      "delta": null,
+      "x": 2200,
+      "y": 800,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.kvuGXIi2eH4ka9VG"
+    },
+    {
+      "name": "Frog/Toad, Giant",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Frog/GiantFrog%20(14).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "AC9SrW0ulQUdJOOv",
+      "hidden": false,
+      "sort": 3,
+      "shape": 4,
+      "delta": {
+        "_id": "4YOLP6xCWM4kYLcB",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!QSV1CrSbZ9lqsHnj.FWLL5tyro0e8mutf.4YOLP6xCWM4kYLcB"
+      },
+      "x": 2900,
+      "y": 800,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_id": "FWLL5tyro0e8mutf",
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.FWLL5tyro0e8mutf"
+    },
+    {
+      "name": "Spider, Giant Black Widow",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Spider/GiantSpiderUnderdark%20(1).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "nRtacHYmJFlJrR6x",
+      "hidden": false,
+      "sort": 16,
+      "shape": 4,
+      "_id": "L0PdfGrl8X6rfWKA",
+      "delta": {
+        "_id": "teFVkl7DW2gNLiWq",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!QSV1CrSbZ9lqsHnj.L0PdfGrl8X6rfWKA.teFVkl7DW2gNLiWq"
+      },
+      "x": 3000,
+      "y": 600,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.L0PdfGrl8X6rfWKA"
+    },
+    {
+      "name": "Frog/Toad, Giant",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Frog/GiantFrog%20(14).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "AC9SrW0ulQUdJOOv",
+      "hidden": false,
+      "sort": 3,
+      "shape": 4,
+      "delta": {
+        "_id": "4YOLP6xCWM4kYLcB",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!QSV1CrSbZ9lqsHnj.HdX52YFfGl16Diwr.4YOLP6xCWM4kYLcB"
+      },
+      "x": 3200,
+      "y": 1000,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_id": "HdX52YFfGl16Diwr",
+      "_key": "!scenes.tokens!QSV1CrSbZ9lqsHnj.HdX52YFfGl16Diwr"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "hK9tMvOyVhWJ4Hck",
+      "x": 2950,
+      "y": 1000,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 20,
+        "color": "#63f979",
+        "coloration": 1,
+        "dim": 40.01,
+        "attenuation": 0.65,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0.1,
+        "animation": {
+          "type": "torch",
+          "speed": 8,
+          "intensity": 7,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "tagger": {}
+      },
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!QSV1CrSbZ9lqsHnj.hK9tMvOyVhWJ4Hck"
+    },
+    {
+      "_id": "DwTeEaHke6tFLKdr",
+      "x": 2250,
+      "y": 1450,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.85,
+        "angle": 360,
+        "bright": 21.99,
+        "color": "#e89754",
+        "coloration": 1,
+        "dim": 43.99,
+        "attenuation": 1,
+        "luminosity": 0.65,
+        "saturation": -0.1,
+        "contrast": 0.5,
+        "shadows": 0.4,
+        "animation": {
+          "type": "torch",
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!QSV1CrSbZ9lqsHnj.DwTeEaHke6tFLKdr"
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [],
+  "playlist": "BLVLYYjSkqgW8VVn",
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "ut1PWKVNcWuz8Ky2",
+  "sort": 100000,
+  "flags": {
+    "background-volume": {
+      "volume": 1
+    },
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": true
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "avDock": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "autoInside",
+      "forceInitialView": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Scene.QSV1CrSbZ9lqsHnj",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736504820,
+    "modifiedTime": 1789736504873,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43"
+  },
+  "navName": "Witch's Kitchen",
+  "ownership": {
+    "default": 0,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "active": false,
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "08 - Witch's Kitchen",
+      "background": {
+        "color": "#000000",
+        "src": "modules/ccc-vagabond/assets/scenes/08.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!QSV1CrSbZ9lqsHnj.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "_key": "!scenes!QSV1CrSbZ9lqsHnj",
+  "templates": []
+}

@@ -1,0 +1,226 @@
+{
+  "name": "Forest Outside",
+  "_id": "CTrxC17UbXR83Elm",
+  "navigation": false,
+  "navOrder": 0,
+  "thumb": "worlds/the-count-the-castle-and-the-curse/assets/scenes/CTrxC17UbXR83Elm-thumb.webp",
+  "width": 4000,
+  "height": 3000,
+  "padding": 0.25,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "grid": {
+    "type": 1,
+    "size": 75,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 0
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": true,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [
+    {
+      "_id": "7UMczkkX1xFpkeYE",
+      "x": 1800,
+      "y": 1400,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": false,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.2,
+        "angle": 359,
+        "bright": 30,
+        "color": "#e1acec",
+        "coloration": 1,
+        "dim": 200,
+        "attenuation": 0.8,
+        "luminosity": 0.55,
+        "saturation": 0.25,
+        "contrast": -0.3,
+        "shadows": 0.05,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "tagger": {}
+      },
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!CTrxC17UbXR83Elm.7UMczkkX1xFpkeYE"
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [],
+  "playlist": "rbH1ROqE0Q5ZBCSd",
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "ut1PWKVNcWuz8Ky2",
+  "sort": 106250,
+  "flags": {
+    "background-volume": {
+      "volume": 1
+    },
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": true
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false,
+        "forceInitialView": true
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "avDock": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "autoInside",
+      "forceInitialView": false
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Scene.CTrxC17UbXR83Elm",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736504868,
+    "modifiedTime": 1789736504896,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43"
+  },
+  "navName": "",
+  "ownership": {
+    "default": 0,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "active": false,
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Forest Outside",
+      "background": {
+        "color": "#000000",
+        "src": "modules/ccc-vagabond/assets/battlemaps/Gloomy%20Forest%20Road.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!CTrxC17UbXR83Elm.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "_key": "!scenes!CTrxC17UbXR83Elm",
+  "templates": []
+}

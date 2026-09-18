@@ -1,0 +1,196 @@
+{
+  "name": "Escalating Encounters",
+  "_id": "MvoOpzm7SXwx5XLS",
+  "img": "modules/ccc-vagabond/assets/ui/Castle%20Rooms2.webp",
+  "description": "<p>Each time a new room is explored, the Player Characters make considerable noise, or when the scenario directs, the Gamemaster rolls a [[/r 1d6]]. <br><br>- On a result of a <strong>1 or 2</strong>, an Escalating Encounter happens in the current room, taking place alongside any other events happening within the area. The GM rolls the table below to determine which Escalating Encounter takes place.<br><br><span class=\"fontstyle0\">Each creature on the table has a set event which happens chronologically. Once each event has been used or if the creature rolled has been killed/defeated, use the next highest result. The detailed result of all Escalating Encounters is listed in the back of this adventure for ease of reference.</span> <br style=\"font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:normal;orphans:2;text-align:-webkit-auto;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-size-adjust:auto;-webkit-text-stroke-width:0px\"></p>",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "name": "The Other Witch",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": "Compendium.ccc-vagabond.actors.Actor.QKyAjYavO2Fg6vY0",
+      "_id": "YlaL9EBVQaQ7Ol1p",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618188647,
+        "modifiedTime": 1788618188647,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!MvoOpzm7SXwx5XLS.YlaL9EBVQaQ7Ol1p"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "name": "The Count's Animated Armor",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": "Compendium.ccc-vagabond.actors.Actor.3qFNa5TGwK3Oj313",
+      "_id": "F6HP1oDF1NaB2pf6",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618188647,
+        "modifiedTime": 1788618188647,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!MvoOpzm7SXwx5XLS.F6HP1oDF1NaB2pf6"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "name": "Dorothy, The Spider Queen",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": "Compendium.ccc-vagabond.actors.Actor.HgNzvHjeUNAIFOeo",
+      "_id": "0Kz0xr90v8SzgqDX",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618188647,
+        "modifiedTime": 1788618188647,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!MvoOpzm7SXwx5XLS.0Kz0xr90v8SzgqDX"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "name": "Sister Geraldine, Fallen Nun",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": "Compendium.ccc-vagabond.actors.Actor.DqMKib6BuoxcVEHU",
+      "_id": "MjaKl5FvF6946vrm",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618188647,
+        "modifiedTime": 1788618188647,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!MvoOpzm7SXwx5XLS.MjaKl5FvF6946vrm"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "name": "Christina, the Seductress",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": "Compendium.ccc-vagabond.actors.Actor.gND0vJkWrZhDWnx4",
+      "_id": "v1uTbvKrXg3BBLvV",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618188647,
+        "modifiedTime": 1788618188647,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!MvoOpzm7SXwx5XLS.v1uTbvKrXg3BBLvV"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "name": "The Count",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": "Compendium.ccc-vagabond.actors.Actor.ktK31zX5tpdontdV",
+      "_id": "0Wvo2qSskMSM8Uct",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618188647,
+        "modifiedTime": 1788618188647,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!MvoOpzm7SXwx5XLS.0Wvo2qSskMSM8Uct"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {
+    "gm-only-tables": {
+      "gmOnly": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788618188647,
+    "modifiedTime": 1788618194323,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d6",
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "sort": 100000,
+  "_key": "!tables!MvoOpzm7SXwx5XLS"
+}

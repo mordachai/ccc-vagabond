@@ -1,0 +1,1504 @@
+{
+  "name": "16 - Reception Hall",
+  "_id": "KStKJl9ICkatCono",
+  "navigation": false,
+  "navOrder": 0,
+  "thumb": "worlds/the-count-the-castle-and-the-curse/assets/scenes/KStKJl9ICkatCono-thumb.webp",
+  "width": 2250,
+  "height": 3000,
+  "padding": 0.25,
+  "initial": {
+    "x": 1766,
+    "y": 2489,
+    "scale": 0.387
+  },
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "dashedLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 0
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "name": "Ghoul",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Ghoul/GhoulFemale%20(24).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "WXQtJflRQnn2i60U",
+      "hidden": false,
+      "sort": 1,
+      "shape": 4,
+      "_id": "gpkPKQlIe5Q7vbZZ",
+      "delta": {
+        "_id": "50iG00mmshzaoO08",
+        "system": {
+          "health": {
+            "value": 3
+          }
+        },
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!KStKJl9ICkatCono.gpkPKQlIe5Q7vbZZ.50iG00mmshzaoO08"
+      },
+      "x": 2200,
+      "y": 1900,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!KStKJl9ICkatCono.gpkPKQlIe5Q7vbZZ"
+    },
+    {
+      "name": "Ghoul",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Ghoul/GhoulFemale%20(9).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "WXQtJflRQnn2i60U",
+      "hidden": false,
+      "sort": 3,
+      "shape": 4,
+      "_id": "rc96vBiyyoEK20MI",
+      "delta": {
+        "_id": "JJePt6SGsMT60KyF",
+        "system": {
+          "health": {
+            "value": 6
+          }
+        },
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!KStKJl9ICkatCono.rc96vBiyyoEK20MI.JJePt6SGsMT60KyF"
+      },
+      "x": 2200,
+      "y": 2000,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!KStKJl9ICkatCono.rc96vBiyyoEK20MI"
+    },
+    {
+      "name": "Crossbow",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/weapons/crossbows/crossbow-purple.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.2.32",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "IksQ3HlaOqx70sEN",
+      "x": 2400,
+      "y": 2300,
+      "elevation": 0,
+      "delta": {
+        "_id": "txHX8mez8OjxcGGc",
+        "name": "Crossbow",
+        "system": {},
+        "items": [
+          {
+            "name": "Crossbow",
+            "type": "equipment",
+            "img": "icons/weapons/crossbows/crossbow-purple.webp",
+            "system": {
+              "description": "",
+              "equipmentType": "weapon",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 80,
+                "copper": 0
+              },
+              "baseSlots": 2,
+              "metal": "none",
+              "damageType": "-",
+              "damageAmount": "",
+              "properties": [],
+              "weaponSkill": "ranged",
+              "range": "far",
+              "grip": "2H",
+              "damageOneHand": "d6",
+              "damageTwoHands": "d6",
+              "equipmentState": "twoHands",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "itemFx": {
+                "enabled": true,
+                "hitFile": "modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Ranged/Bolt01_01_Regular_Orange_Physical_15ft_1000x400.webm",
+                "hitDuration": 1000,
+                "animType": "auto",
+                "hitScale": 1,
+                "hitOffsetX": 0,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "damageTypeOneHand": "piercing",
+              "damageTypeTwoHands": "piercing",
+              "requiresBound": false,
+              "bound": false,
+              "gridPosition": 0,
+              "containerId": null,
+              "canExplode": false,
+              "explodeValues": "",
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "handsRequired": 0,
+              "isTrinket": false,
+              "altSkills": [],
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "critThresholdMod": [],
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              }
+            },
+            "effects": [],
+            "folder": null,
+            "flags": {},
+            "_stats": {
+              "compendiumSource": "Compendium.vagabond.weapons.Item.hlrQAclnJuNQI0vO",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736504839,
+              "modifiedTime": 1789736504839,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "ownership": {
+              "default": 0,
+              "vJkLjvlErdx6ZHoC": 3,
+              "SCvf5oKTLP13uXbE": 3
+            },
+            "_id": "RhvRAvlHO0KyZkLq",
+            "sort": 3100000,
+            "_key": "!scenes.tokens.delta.items!KStKJl9ICkatCono.txHX8mez8OjxcGGc.txHX8mez8OjxcGGc.RhvRAvlHO0KyZkLq"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!KStKJl9ICkatCono.txHX8mez8OjxcGGc.txHX8mez8OjxcGGc"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "txHX8mez8OjxcGGc",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!KStKJl9ICkatCono.txHX8mez8OjxcGGc"
+    },
+    {
+      "name": "Flail",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/weapons/maces/flail-spiked-grey.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.2.32",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "IksQ3HlaOqx70sEN",
+      "x": 1000,
+      "y": 2900,
+      "elevation": 0,
+      "delta": {
+        "_id": "VJ4OvkGoSxzyczcy",
+        "name": "Flail",
+        "system": {},
+        "items": [
+          {
+            "name": "Flail",
+            "type": "equipment",
+            "img": "icons/weapons/maces/flail-spiked-grey.webp",
+            "system": {
+              "description": "",
+              "equipmentType": "weapon",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 20,
+                "copper": 0
+              },
+              "baseSlots": 1,
+              "metal": "none",
+              "damageType": "-",
+              "damageAmount": "",
+              "properties": [
+                "Vicious"
+              ],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d8",
+              "damageTwoHands": "d8",
+              "equipmentState": "oneHand",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "itemFx": {
+                "enabled": true,
+                "hitFile": "modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/Group01/TrailAttack01*",
+                "hitOffsetX": -100,
+                "hitDuration": 1000,
+                "animType": "auto",
+                "hitScale": 1,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "damageTypeOneHand": "blunt",
+              "requiresBound": false,
+              "bound": false,
+              "gridPosition": 0,
+              "containerId": null,
+              "canExplode": false,
+              "explodeValues": "",
+              "damageTypeTwoHands": "-",
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "handsRequired": 0,
+              "isTrinket": false,
+              "altSkills": [],
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "critThresholdMod": [],
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              }
+            },
+            "effects": [],
+            "folder": null,
+            "flags": {},
+            "_stats": {
+              "compendiumSource": "Compendium.vagabond.weapons.Item.8aStQlbcUpqosSSs",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736504839,
+              "modifiedTime": 1789736504839,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "ownership": {
+              "default": 0,
+              "vJkLjvlErdx6ZHoC": 3,
+              "SCvf5oKTLP13uXbE": 3
+            },
+            "_id": "2xOyAotoCrCz2TDc",
+            "sort": 500000,
+            "_key": "!scenes.tokens.delta.items!KStKJl9ICkatCono.VJ4OvkGoSxzyczcy.VJ4OvkGoSxzyczcy.2xOyAotoCrCz2TDc"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!KStKJl9ICkatCono.VJ4OvkGoSxzyczcy.VJ4OvkGoSxzyczcy"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "VJ4OvkGoSxzyczcy",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!KStKJl9ICkatCono.VJ4OvkGoSxzyczcy"
+    },
+    {
+      "name": "Ghoul",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Ghoul/GhoulFemale%20(9).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "WXQtJflRQnn2i60U",
+      "hidden": false,
+      "sort": 4,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "eoxxGVMpEwEQlWPo",
+      "delta": null,
+      "x": 2100,
+      "y": 1800,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!KStKJl9ICkatCono.eoxxGVMpEwEQlWPo"
+    },
+    {
+      "name": "Ghoul",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Ghoul/GhoulFemale%20(12).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "WXQtJflRQnn2i60U",
+      "hidden": false,
+      "sort": 5,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "kSjGS8x17nt3aLWh",
+      "delta": null,
+      "x": 2100,
+      "y": 2000,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!KStKJl9ICkatCono.kSjGS8x17nt3aLWh"
+    },
+    {
+      "name": "Ghoul",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Ghoul/GhoulFemale%20(3).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "WXQtJflRQnn2i60U",
+      "hidden": false,
+      "sort": 6,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "vvUv0n2JfiqNLyCy",
+      "delta": null,
+      "x": 1400,
+      "y": 2200,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [
+        "rVkoXws6WNZpEWaW"
+      ],
+      "_key": "!scenes.tokens!KStKJl9ICkatCono.vvUv0n2JfiqNLyCy"
+    },
+    {
+      "name": "Ghast Bride",
+      "displayName": 0,
+      "actorLink": true,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/tokens/Ghast_Bride_token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1.15,
+        "scaleY": 1.15,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": "#5ac492",
+          "background": "#146709"
+        },
+        "effects": 7,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "token-hud-wildcard": {
+          "default": ""
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "2pFeDv0kSxIS8vKa",
+      "hidden": false,
+      "sort": 7,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "4Z8SrASq745n1pF8",
+      "delta": null,
+      "x": 1800,
+      "y": 1300,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!KStKJl9ICkatCono.4Z8SrASq745n1pF8"
+    }
+  ],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [
+    {
+      "_id": "rVkoXws6WNZpEWaW",
+      "name": "Circle Template",
+      "color": "#400000",
+      "shapes": [
+        {
+          "type": "circle",
+          "x": 1450,
+          "y": 2200,
+          "radius": 70.71067811865476,
+          "gridBased": false,
+          "hole": false
+        }
+      ],
+      "elevation": {
+        "bottom": 0,
+        "top": null,
+        "topInclusive": false
+      },
+      "levels": [],
+      "restriction": {
+        "enabled": false,
+        "type": "move",
+        "priority": 0
+      },
+      "attachment": {
+        "token": null
+      },
+      "behaviors": [],
+      "visibility": 2,
+      "highlightMode": "coverage",
+      "displayMeasurements": true,
+      "hidden": false,
+      "locked": false,
+      "ownership": {
+        "default": 0,
+        "ab54hmDjaouNlXld": 3
+      },
+      "flags": {
+        "tokenmagic": {
+          "templateData": {
+            "opacity": 1,
+            "tint": null
+          },
+          "filters": null,
+          "options": null
+        },
+        "core": {
+          "MeasuredTemplate": true
+        }
+      },
+      "_shapeConstraints": null,
+      "_key": "!scenes.regions!KStKJl9ICkatCono.rVkoXws6WNZpEWaW"
+    }
+  ],
+  "tiles": [],
+  "walls": [],
+  "playlist": "BLVLYYjSkqgW8VVn",
+  "playlistSound": "7d3mXylTBxA4zwM3",
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "ut1PWKVNcWuz8Ky2",
+  "sort": 200000,
+  "flags": {
+    "background-volume": {
+      "volume": 1
+    },
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": true
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "avDock": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "autoInside",
+      "forceInitialView": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Scene.KStKJl9ICkatCono",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736504839,
+    "modifiedTime": 1789736504881,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43"
+  },
+  "navName": "Reception Hall",
+  "ownership": {
+    "default": 0,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "active": false,
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "16 - Reception Hall",
+      "background": {
+        "color": "#000000",
+        "src": "modules/ccc-vagabond/assets/battlemaps/Daggermane%20Banquet%20Hall_5K_18x24_No%20Service_Unlit_Gridless%20%5BDining%2C%20Room%2C%20Banquet%5D.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!KStKJl9ICkatCono.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "_key": "!scenes!KStKJl9ICkatCono",
+  "templates": []
+}

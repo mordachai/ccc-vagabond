@@ -63,10 +63,10 @@
     {
       "name": "actors",
       "label": "Actors",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_actors.webp",
       "path": "packs/actors",
       "type": "Actor",
       "system": "vagabond",
-      "banner": "modules/ccc-vagabond/assets/art/banners/banner_actors.webp",
       "ownership": {
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
@@ -76,10 +76,10 @@
     {
       "name": "adventure",
       "label": "Adventure",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_adventure.webp",
       "path": "packs/adventure",
       "type": "Adventure",
       "system": "vagabond",
-      "banner": "modules/ccc-vagabond/assets/art/banners/banner_adventure.webp",
       "ownership": {
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
@@ -89,10 +89,10 @@
     {
       "name": "items",
       "label": "Items",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_items.webp",
       "path": "packs/items",
       "type": "Item",
       "system": "vagabond",
-      "banner": "modules/ccc-vagabond/assets/art/banners/banner_items.webp",
       "ownership": {
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
@@ -102,10 +102,10 @@
     {
       "name": "journals",
       "label": "Journals",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_journals.webp",
       "path": "packs/journals",
       "type": "JournalEntry",
       "system": "vagabond",
-      "banner": "modules/ccc-vagabond/assets/art/banners/banner_journals.webp",
       "ownership": {
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
@@ -115,11 +115,23 @@
     {
       "name": "tables",
       "label": "Tables",
+      "banner": "modules/ccc-vagabond/assets/art/banners/banner_tables.webp",
       "path": "packs/tables",
       "type": "RollTable",
-      "banner": "modules/ccc-vagabond/assets/art/banners/banner_tables.webp",
+      "system": "vagabond",
       "ownership": {
         "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "scenes",
+      "label": "Scenes",
+      "path": "packs/scenes",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       },
       "system": "vagabond",

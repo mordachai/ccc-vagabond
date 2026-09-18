@@ -1,0 +1,1175 @@
+{
+  "name": "Cozinha da Bruxa",
+  "navigation": false,
+  "navOrder": 0,
+  "width": 1920,
+  "height": 1080,
+  "padding": 0,
+  "shiftX": 0,
+  "shiftY": 0,
+  "initial": {
+    "x": 1141,
+    "y": 546,
+    "scale": 0.796
+  },
+  "initialLevel": "defaultLevel0000",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 1,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "transition": {
+    "type": "wind",
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "name": "Padre Krystopher",
+      "displayName": 20,
+      "actorLink": true,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/tokens/Father_Krystopher_token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": "#933006",
+          "background": "#5c2e2e"
+        },
+        "effects": 9,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "token-hud-wildcard": {
+          "default": ""
+        },
+        "proximity-voice-chat": {
+          "userlist": "",
+          "radius": null,
+          "radius_type": 0
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "9erfKsKGnnDGRBCW",
+      "hidden": true,
+      "sort": 0,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "35Pu0DTrhImGiEnI",
+      "delta": null,
+      "x": 900,
+      "y": 300,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!IvEFZMgFtrzixmhP.35Pu0DTrhImGiEnI"
+    },
+    {
+      "name": "Frog/Toad, Giant",
+      "displayName": 20,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Frog/GiantFrog%20(17).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "AC9SrW0ulQUdJOOv",
+      "hidden": false,
+      "sort": 1,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "M9HX60h3GeFqUWy2",
+      "delta": null,
+      "x": 1400,
+      "y": 300,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!IvEFZMgFtrzixmhP.M9HX60h3GeFqUWy2"
+    },
+    {
+      "name": "Frog/Toad, Giant",
+      "displayName": 20,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Frog/GiantFrog%20(3).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "AC9SrW0ulQUdJOOv",
+      "hidden": false,
+      "sort": 2,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "zd0Vf2lBxgDRzHRQ",
+      "delta": null,
+      "x": 1600,
+      "y": 400,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!IvEFZMgFtrzixmhP.zd0Vf2lBxgDRzHRQ"
+    },
+    {
+      "name": "Frog/Toad, Giant",
+      "displayName": 20,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Frog/GiantFrog%20(8).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "AC9SrW0ulQUdJOOv",
+      "hidden": false,
+      "sort": 3,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "Hl9Y0Eobr4NTLviG",
+      "delta": null,
+      "x": 1600,
+      "y": 600,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!IvEFZMgFtrzixmhP.Hl9Y0Eobr4NTLviG"
+    },
+    {
+      "name": "Spider, Giant",
+      "displayName": 20,
+      "actorLink": false,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Spider/GiantSpiderUnderdark%20(1).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 1,
+              "y": 1,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 2,
+      "actorId": "qzSlGbKi6bodqHKb",
+      "hidden": false,
+      "sort": 4,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "gQAU89q9DAmyCMP0",
+      "delta": null,
+      "x": 1700,
+      "y": 400,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!IvEFZMgFtrzixmhP.gQAU89q9DAmyCMP0"
+    },
+    {
+      "name": "Spider, Giant",
+      "displayName": 20,
+      "actorLink": false,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Giant%20Spider/GiantSpiderUrban%20(7).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 1,
+              "y": 1,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 2,
+      "actorId": "qzSlGbKi6bodqHKb",
+      "hidden": false,
+      "sort": 5,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "BwHkJjRmW9dEDtNV",
+      "delta": null,
+      "x": 1500,
+      "y": 0,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!IvEFZMgFtrzixmhP.BwHkJjRmW9dEDtNV"
+    }
+  ],
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!IvEFZMgFtrzixmhP.defaultLevel0000"
+    }
+  ],
+  "lights": [
+    {
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "color": "#3cd33e",
+        "coloration": 1,
+        "attenuation": 1,
+        "luminosity": 0.65,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0.15,
+        "animation": {
+          "type": "torch",
+          "speed": 7,
+          "intensity": 6,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "bright": 16.25,
+        "dim": 32.5
+      },
+      "name": "Luz Ambiente",
+      "_id": "BBIBFUDQkQ1bBa2J",
+      "x": 482,
+      "y": 457,
+      "rotation": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!IvEFZMgFtrzixmhP.BBIBFUDQkQ1bBa2J"
+    },
+    {
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "color": "#3cd33e",
+        "coloration": 1,
+        "attenuation": 1,
+        "luminosity": 0.65,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0.15,
+        "animation": {
+          "type": "torch",
+          "speed": 8,
+          "intensity": 7,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "bright": 16.25,
+        "dim": 32.5
+      },
+      "name": "Luz Ambiente",
+      "x": 1450,
+      "y": 450,
+      "rotation": 0,
+      "locked": false,
+      "flags": {},
+      "_id": "oZB5vqm3WsNeKaBh",
+      "_key": "!scenes.lights!IvEFZMgFtrzixmhP.oZB5vqm3WsNeKaBh"
+    },
+    {
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "color": "#ffc64d",
+        "coloration": 1,
+        "attenuation": 1,
+        "luminosity": 0.65,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0.2,
+        "animation": {
+          "type": "torch",
+          "speed": 7,
+          "intensity": 6,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "bright": 13.75,
+        "dim": 27.5
+      },
+      "name": "Caldeirao",
+      "_id": "bmnCMr1XhlPbv27Z",
+      "x": 900,
+      "y": 750,
+      "rotation": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!IvEFZMgFtrzixmhP.bmnCMr1XhlPbv27Z"
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [
+    {
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/scenes/08.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "x": 960,
+      "y": 540,
+      "width": 1920,
+      "height": 1080,
+      "sort": 0,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "alpha": 1,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "click-adventure": {
+          "managed": true
+        }
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": true,
+      "name": "",
+      "_id": "3dnZBKod2WdPKhoE",
+      "_key": "!scenes.tiles!IvEFZMgFtrzixmhP.3dnZBKod2WdPKhoE"
+    },
+    {
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/candleFlame_green.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "x": 1462,
+      "y": 409,
+      "width": 36,
+      "height": 100,
+      "sort": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "alpha": 0.75,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "tile-scroll": {
+          "enableScroll": false,
+          "scrollDirection": 0,
+          "enableRotate": false,
+          "scrollSpeed": 1,
+          "repeatx": 1,
+          "repeaty": 1,
+          "pivotx": 0.5,
+          "pivoty": 0.5,
+          "offsetx": 0,
+          "offsety": 0,
+          "parallax": 0
+        }
+      },
+      "_id": "fNzntCJwIFvgPtz7",
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "name": "Chama Verde - Dir",
+      "_key": "!scenes.tiles!IvEFZMgFtrzixmhP.fNzntCJwIFvgPtz7"
+    },
+    {
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/candleFlame_green.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "x": 469,
+      "y": 414,
+      "width": 36,
+      "height": 100,
+      "sort": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "alpha": 0.8,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "tile-scroll": {
+          "enableScroll": false,
+          "scrollDirection": 0,
+          "enableRotate": false,
+          "scrollSpeed": 1,
+          "repeatx": 1,
+          "repeaty": 1,
+          "pivotx": 0.5,
+          "pivoty": 0.5,
+          "offsetx": 0,
+          "offsety": 0,
+          "parallax": 0
+        }
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "_id": "o5CjKAZvCOkGB6E3",
+      "name": "Chama Verde - Esq",
+      "_key": "!scenes.tiles!IvEFZMgFtrzixmhP.o5CjKAZvCOkGB6E3"
+    }
+  ],
+  "walls": [],
+  "playlist": "BLVLYYjSkqgW8VVn",
+  "playlistSound": null,
+  "journal": "5hxSdESonso8NMsW",
+  "journalEntryPage": "M1n3P5o7R9t2W4q6",
+  "weather": "",
+  "flags": {
+    "click-adventure": {
+      "isAdventureScene": true
+    },
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": true
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false,
+        "forceInitialView": true
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "avDock": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "autoInside",
+      "forceInitialView": false
+    }
+  },
+  "navName": "",
+  "folder": "dJ0CoOw4VmJYuaRx",
+  "_id": "IvEFZMgFtrzixmhP",
+  "active": false,
+  "thumb": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736507914,
+    "modifiedTime": 1789736507914,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!scenes!IvEFZMgFtrzixmhP",
+  "templates": []
+}

@@ -1,0 +1,1094 @@
+{
+  "name": "Castle Rooms",
+  "_id": "5hxSdESonso8NMsW",
+  "pages": [
+    {
+      "_id": "d4F6h8J0k2L4n6P8",
+      "name": "Flooded Dungeon",
+      "sort": 100000,
+      "type": "text",
+      "text": {
+        "content": "<div class=\"ccc-adventure\"><p>You wake to sloshing water and clinking chains. Smells of decay &amp; stagnant water. Darkness surrounds you, save for a single candlelight floating between your broken cells.</p><p class=\"feature\">▶ <strong>You’re dangling above the water from a single fetter</strong> → slipping out of the chains will make you fall into the water. <em>2 in 6 chance</em> of your splashing to douse the candle, putting the room in complete darkness (+2 to SL).</p><p class=\"feature\">▶ <strong>Single candle nub floating on a brass plate in waist high brackish water</strong> → It bobs up and down with the water’s movements, and will go out if not careful.</p><p class=\"feature\">▶ <strong>Soft snoring from a stranger inside a hanging cage</strong> → Scraggly old man, limbs dangling from between the bars. Wakes if called. → Refuses to be saved. Urges to tell you your fortune for tonight’s event with his water-damaged tarot deck (see @UUID[Compendium.ccc-vagabond.journals.JournalEntry.dOnuT2GWm9IuTsc5.JournalEntryPage.3ZbDa7h8oBYnntNF]{The Old Man’s Fortune}) → Gives away @UUID[Compendium.vagabond.alchemical-items.Item.CN2akZ0Nzc1xN6dr]{candle} with six matches &amp; a <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (your mother’s favorite perfume) → If visited again, a mouldy skeleton sits inside, arm stretched through the bars holding a smouldering tarot card.</p><p class=\"feature\">▶ <strong>T-intersection leading to darkness beyond the cells and cages</strong> → To the left, faint echoes of screams and the sharp crack of bullwhips → Leads to <strong>@UUID[.RkpnhygmJ5PHuGr0]{Torture Chamber}</strong>(p.11).</p><p class=\"sub\">To the right, a squatting gargolye statue at a dead end → Large stone head at eye level. Mouth agape. Tongue covered in a flaky rust color → Dried <strong>blood</strong>. Spreading fresh <strong>blood</strong> on the tongue opens a secret door into the <strong>@UUID[.k2N4p6Q8r0T1v3X5]{Catacombs}</strong> (p.12).</p><p></p><img src=\"modules/ccc-vagabond/assets/Gargoyle.webp\"></div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.d4F6h8J0k2L4n6P8"
+    },
+    {
+      "sort": 250000,
+      "name": "Torture Chamber",
+      "type": "text",
+      "_id": "RkpnhygmJ5PHuGr0",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p class=\"feature\">▶ <strong>Cloaked figure looking at you from a 10ft (3m) high stone balcony</strong> → A tall iron candlestick illuminates the balcony as the figure stands from a chair and calmly glides around a red curtain behind it. The candlesticks snuff out.</p><p class=\"feature\">▶ All manner of medieval torture devices partially submerged→Yellowed bones and</p><p>skeletal remains still strapped to the devices→A @UUID[Compendium.vagabond.weapons.Item.HwX2SFNKg7DPXSma]{dagger} is buried in a skull’s eye socket. A <strong>@UUID[Compendium.vagabond.weapons.Item.06MiqNq5OgMBPrDO]{light hammer}</strong> rests inside a shattered skull. A @UUID[Compendium.vagabond.gear.Item.5tcLQhdAdANKrBvD]{trinket} for spells is stuffed inside another skull’s mouth. → Various pieces of torture could be used as makeshift equipment. At least 20 feet of @UUID[Compendium.vagabond.gear.Item.VLMM13nAuEhFY962]{rope } is here. Torture hooks could be used as @UUID[Compendium.vagabond.gear.Item.8ZXlmCn52DvUTgGV]{grapple hooks}, etc.</p><p class=\"feature\">▶ Concentrated area of bubbling→ upper torso of a corpse wearing @UUID[Compendium.vagabond.armor.Item.K6gCgMFAMIPLJO0L]{light armor} surfaces if searched. Another area of bubbling appears nearby→ Event repeats, wearing @UUID[Compendium.vagabond.armor.Item.K6gCgMFAMIPLJO0L]{light armor} + a <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (your favorite bedtime storybook, waterlogged) a third area of bubbling → a @UUID[Compendium.vagabond.bestiary.Actor.wNK06vFyHkFkvgLO]{Zombie } bursts from the water and attacks increasing the <strong>Stress level by 1</strong>.</p><p class=\"feature\">▶<strong>Stone balcony</strong> 10ft. (3m) high.→ Corpses chained to wall below have ample handholds. → using a corpse to climb has a 3 in 6 chance of detaching, causing you to fall into the water as they clutch at you, adding <strong>1 Stress</strong>. → 2 wood chairs overlook chamber in front of a red curtain. → stairs behind curtain lead up to @UUID[.0cwxSafAsd4NvT1R]{The Larders (Intersection)} (p.15).</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "modifiedTime": 1789313124871,
+        "createdTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.RkpnhygmJ5PHuGr0"
+    },
+    {
+      "sort": 275000,
+      "name": "The Larders (Intersection)",
+      "type": "text",
+      "_id": "0cwxSafAsd4NvT1R",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Three paths lie before you here, but a fourth choice presents itself as well…</p><p class=\"feature\">▶ <strong>A bloodied man slumped against the wall</strong> →Appears to have recently took the coward’s way out. Wears light armor and possesses a @UUID[Compendium.vagabond.weapons.Item.OxqGnjXxt9vRGVeZ]{shortsword}, a bloody @UUID[Compendium.vagabond.weapons.Item.HwX2SFNKg7DPXSma]{dagger }, a (damage as club) and a @UUID[Compendium.vagabond.gear.Item.shA042xZYBComf7B]{crowbar} and snubbed out @UUID[Compendium.vagabond.gear.Item.sbHg7jCRQY8lIzY7]{torch} with @UUID[Compendium.vagabond.gear.Item.eDmPzN1SuIAFPNKP]{flint &amp; steel}. → Your mouths begin to salivate. There’s just enough fresh blood left for a taste  If a PC willingly gives in, see (p.5).</p><p class=\"feature\">▶ <strong>Brightly lit great hall ahead. Sounds of brash revelry and scents of roasted chicken and earthy herbs</strong> →Leads to the @UUID[.Xy9z8A1b2C3d4E5f]{Mess Hall} (p. 15)</p><p class=\"feature\">▶ Dim greenish glow around a far corner → To @UUID[.7H8i9J0k1L2m3N4o]{Cauldron Room} (p.16).</p><p class=\"feature\">▶ Long flight of stairs leading down → <strong>@UUID[.RkpnhygmJ5PHuGr0]{Torture Chamber}</strong>  Stone Balcony (p.11)</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "modifiedTime": 1789313124871,
+        "createdTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.0cwxSafAsd4NvT1R"
+    },
+    {
+      "sort": 300000,
+      "name": "Mess Hall",
+      "type": "text",
+      "_id": "Xy9z8A1b2C3d4E5f",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Clinking mugs and slurred songs bounce off the high ceiling within this mess hall.</p><p class=\"feature\">▶ <strong>8 @UUID[Compendium.vagabond.humanlike.Actor.K45kmnZ6IcAREhIa]{Castle guards} sitting around a long table</strong> → Young men in their 20s. Half drunk. (10 HP each, -2 to ATK rolls), jokingly ask the PCs if they’re escaped prisoners. Offer to sit and drink with them as they wait for what’s cooking down the hall. → Shares a bottle of <strong>brandy</strong> (lowers the <strong>SL</strong> by <strong>1</strong> if drunk). Asks the PCs for a story, whether about themselves or of other tales they’ve heard. If bored, they harass the PCs to check on what’s cooking in the <strong>@UUID[.M1n3P5o7R9t2W4q6]{Witch's Kitchen}</strong>  (p.17).</p><p class=\"feature\">▶ <strong>Beautiful gold candelabra as the table’s centerpiece</strong> → A <strong>@UUID[Compendium.ccc-vagabond.items.Item.9jDKwVEVB09Xi0Rm]{Treasure}</strong> if taken. A single black candle burns quickly. → Every turn here ages the guards by a decade, causing them to react slower and become forgetful. If the flame is doused or burns out, all other light sources are quenched and a sharp silence blankets the darkness. → Shedding new light reveals the <strong>Mess Hall</strong> to be completely built of stacked bones with skulls embedded into the walls floor to ceiling. The bony chairs are fused with the twisted remains of the long-dead guards, adding <strong>1</strong> to the <strong>Stress Level</strong>.</p><p class=\"feature\">▶ <strong>Gamey smell of something cooking down the hall</strong> → Leads to @UUID[.M1n3P5o7R9t2W4q6]{Witch's Kitchen} (p.16).</p><p class=\"feature\">▶ <strong>Steep stairway leading to the Castle proper</strong> → Leads to @UUID[.U4v5W6x7Y8z9A0b1]{Foyer (Intersection)} (p.18).</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "modifiedTime": 1789313124871,
+        "createdTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.Xy9z8A1b2C3d4E5f"
+    },
+    {
+      "sort": 268750,
+      "name": "The Brother's Tomb",
+      "type": "text",
+      "_id": "G7h8I9j0K1l2M3n4",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Larger chamber surrounded by thick wrought iron windowpanes. Rain patters on the opaque glass. A pitiful cry comes from nowhere.</p><p class=\"feature\">▶ <strong>A lone coffin in the center</strong> → If approached, the sound of weeping grows as a ghostly image appears of a young handsome nobleman. His wealthy attire looks disheveled as he floats around his coffin with his face in his hands → If approached further or spoken to, he looks up and asks, “Who are you? Who am I? Where is my love?”</p><p>“Who are you? You’re not her. Go away! GO AWAY!”</p><p class=\"sub\">Continuing to approach causes the <strong>ghost to wail</strong> ( <strong>Charisma Save</strong> or take 3d6 psychic damage, half on success), raising the <strong>Stress Level by 1</strong> with each turn wailing.</p><p class=\"sub\">If attacked, treat as a <strong>Ghost</strong> in your rule set of choice with 30 HP with the addition to continuously <strong>wail</strong> each round.</p><p class=\"sub\">If defeated, the <strong>Ghost</strong> dissipates, shattering the windows with a final <strong>wail</strong>. Check for <strong>Escalating Encounter</strong>. → Searching through the windows reveals a secret balcony outside with a possible avenue for escape should the players be able to survive a 50ft drop to the nearest rocky ledge.</p><p class=\"feature\">▶ <strong>If the Ghost’s name is spoken aloud</strong> (Sergei), it begins to recall his former life. His spirit cannot rest until his love is buried with him. He cannot recall her by name. → If the <strong>Countess’s</strong> (p.33) corpse is brought to him, he urges the PCs to lay her beside his corpse within his coffin. → With his lover reunited, his spirit is sent to the heavens, shattering the windows surrounding his coffin and revealing the hidden balcony outside.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.G7h8I9j0K1l2M3n4"
+    },
+    {
+      "sort": 500000,
+      "name": "Organ Room",
+      "type": "text",
+      "_id": "8s9D0f1G2h3J4k5L",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Oppulent marbled walls. Glass chandeliers reverberating to the moaning organ tones.</p><p class=\"feature\">▶ <strong>Ornate dining table in the center of the room</strong> → Satin cloth. Lavish spread of fine dining. Roasted goat as centerpiece. Goblets of red liquid. Enough seats for each of you. → Eating the food heals you to max HP. The goblets are filled with fresh <strong>blood</strong>, but an unopened <strong>wine bottle</strong> is shoved in the roasted goat’s mouth.</p><p class=\"feature\">▶ <strong>Massive organ moaning a gothic melody at the end of the room</strong> → The <strong>Count</strong> finishes his musical lament with gusto before rising to greet you. The <strong>Stress Level</strong> rises by <strong>2</strong> in his prescence. The wound in your neck feels like ice as he speaks. → Offers you to dine, and will sit down to eat with you. Urges you to try a drink from your goblet. Asks if you found a method of escape, about any <strong>Trinkets</strong> you’ve found and how they relate to you. Generally tries to waste your precious time.</p><p class=\"sub\">If attacked, the <strong>Count</strong> retaliates, dropping PCs to 0 HP if need be but will retreat if able. He will no longer be found here on repeat visits after such an offence.</p><p class=\"sub\">If the Player Characters leave peacefully regardless of partaking in the meal provided, the <strong>Count</strong> makes a final remark that he’s surprised you haven’t figured out which one is the traitor among you yet. Oh well. Guess you’ll find out come <strong>Midnight</strong>...</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.8s9D0f1G2h3J4k5L"
+    },
+    {
+      "sort": 600000,
+      "name": "Desecrated Chapel",
+      "type": "text",
+      "_id": "M6n7O8p9Q0r1S2t3",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Lightening flashes through boarded-up stained glass windows. High domed ceiling. Rotting pews.</p><p class=\"feature\">▶ <strong>Blackened desecrated alter</strong> → Corpse of a priest slumped over, strangled by a <strong>@UUID[Compendium.ccc-vagabond.items.Item.9jDKwVEVB09Xi0Rm]{Treasure}</strong> (a gold incense censer). Writing on the alter’s surface written in blood → KRYSTOPHER. PURIFY. RING THE BELL. → The <strong>priest</strong> (p.17) or a PC with a religious background can purify the alter using the censer. A PC must roll a <strong>Wisdom check</strong> agasint the current <strong>Stress Level</strong>. If failed, the darkness surrounding the alter lashes out as a <strong>@UUID[Compendium.vagabond.bestiary.Actor.zJTSUTgRHCA1233u]{Shadow}</strong> (20 HP). The <strong>priest</strong> does not need to roll to purify the alter. → Once cleansed, the bell in the <strong>Hidden Belfry</strong> (p.28) must be rung, which opens the secret exit beneath the alter, taking the PCs away from the <strong>Castle</strong> through long forgotten tunnels.</p><p class=\"feature\">▶ <strong>Tall balcony overlooking Chapel</strong> → an iron sprial stair leads up from the corner of the <strong>Desecrated Chapel</strong>. → Leads to <strong>@UUID[.j3k4L5m6N7o8P9q0]{King’s Balcony}</strong> (p.23)</p><p class=\"feature\">▶ <strong>Double door exit down a stained glass hallway</strong> → Leads to <strong>@UUID[.U4v5W6x7Y8z9A0b1]{Foyer}</strong> (p.16).</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.M6n7O8p9Q0r1S2t3"
+    },
+    {
+      "sort": 475000,
+      "name": "Foyer (Intersection)",
+      "type": "text",
+      "_id": "U4v5W6x7Y8z9A0b1",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Great dusty hall lit by torches in sconces. Vaulted ceiling held aloft by four stone columns. Many directions to go from here.</p><p class=\"feature\">▶ <strong>To the North, a @UUID[Compendium.vagabond.bestiary.Actor.0PP2iH12NZJB7VoH]{suit of plate armor} stands at attention beside a grand stairway</strong> → Carries a <strong>@UUID[Compendium.vagabond.weapons.Item.s7T80rfKt90tymAD]{Greatsword}</strong>, @UUID[Compendium.vagabond.armor.Item.yvHynLJxGSilvLwM]{armor} as plate. A <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (a family member’s iconic smoking pipe) plugs one of the breathing holes in helmet. → Kicks you if armor or items are taken (8 HP). Tries to run up the stairway. → Leads to <strong>@UUID[.j9L2k4N6m8P0q1R3]{Audience Hall}</strong> (p.22).</p><p class=\"feature\">▶ <strong>Distant organ music to the South</strong> → Leads to <strong>@UUID[.8s9D0f1G2h3J4k5L]{Organ Room}</strong> (p.19).</p><p class=\"feature\">▶ <strong>Long, stained glass hallway to the East</strong> → Whispered prayers and incantations as you approach. Leads to <strong>@UUID[.M6n7O8p9Q0r1S2t3]{Desecrated Chapel}</strong> (p.20).</p><p class=\"feature\">▶ <strong>A short hall to the West leads to the front gate where you first entered</strong> → Leads to <strong>@UUID[.C2d3E4f5G6h7I8j9]{Living Gate}</strong> (p.21).</p><p class=\"feature\">▶ <strong>Small stairway down</strong> → Leads to <strong>@UUID[.Xy9z8A1b2C3d4E5f]{Mess Hall}</strong> (p.15).</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.U4v5W6x7Y8z9A0b1"
+    },
+    {
+      "sort": 800000,
+      "name": "Living Gate",
+      "type": "text",
+      "_id": "C2d3E4f5G6h7I8j9",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Low, gutteral breaths from the massive double doors . Metallic red veins weave from the doors into the surrounding stone.</p><p class=\"feature\">▶ <strong>Closed front doors</strong> → Toothy mouth eminates as you approach. “<em>None may leave until the <strong>Count</strong> has had his fill. But I may look the other way should you offer me the taste of fair maiden’s blood. Within my walls there is a <strong>damsel</strong> whom I desire. Bring her to me—alive—and I shall open for you.</em>”</p><p class=\"sub\">If the <strong>damsel</strong> (p.26) is fed to the <strong>Living Gate</strong>, the door will smile and say, “Come back at <strong>Midnight</strong>.” → At <strong>Midnight</strong>, the door will be open, allowing you to escape the way you came in (<em>Should the PCs be waiting at the <strong>Living Gate</strong> until the stroke of Midnight, the <strong>Count</strong> will be standing on the other side as it opens</em>).</p><p class=\"sub\">If the <strong>Living Gate</strong> is attacked, it will scream every round, causing an automatic roll of an Escalating Encounter. The <strong>Living Gate</strong> cannot be harmed directly. Only destroying the <strong>Beating Heart</strong> (p.32) will cause the <strong>Living Gate</strong> to open.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.C2d3E4f5G6h7I8j9"
+    },
+    {
+      "sort": 900000,
+      "name": "King's Balcony",
+      "type": "text",
+      "_id": "j3k4L5m6N7o8P9q0",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>A high balcony overlooking the <strong>Desecrated Chapel</strong> (p.20) 50ft below. The storm outside pounds on the domed ceiling. An intrusive thought to jump whispers as you glance over the ledge.</p><p class=\"feature\">▶ <strong>Cloaked figure sitting in one of two wooden thrones</strong> → Cloaked figure from <strong>Torture Room</strong> (p.11)/<strong>Audience Hall</strong> (p.22). Collapses if touched/attacked. Only a @UUID[Compendium.ccc-vagabond.items.Item.yaWUtf7YmSDruI3A]{dark cloak} left behind → Wearing the cloak allows one to cast a version of <strong>Misty Step</strong>, rolling an <strong>Intelligence check</strong> or <strong>Spellcasting check</strong> against the current <strong>Stress Level</strong> to cast.</p><p class=\"sub\">After <strong>Midnight</strong>, the cloak (8 HP) comes alive in the presence of the <strong>Count</strong>, attempting to choke the wearer or teleporting them into danger.</p><p class=\"feature\">▶ <strong>The second wood throne</strong> → Polished, unmarred by time. Intricate carvings of clocks, hourglasses, and a depiction of Father Time/the Grim Reaper along the back → sitting in this throne reveals the <strong>Desecrated Chapel</strong> below to go back in time when it was pristine &amp; new. The sound of a church bell begins to echo somewhere above you, and the whitewashed altar slides open, revealing a secret stairway. Standing from the throne stops the illusion.</p><p class=\"feature\">▶ <strong>Small spiral stairway down</strong> → Leads to <strong>@UUID[.M6n7O8p9Q0r1S2t3]{Desecrated Chapel}</strong> (p.20).</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.j3k4L5m6N7o8P9q0"
+    },
+    {
+      "sort": 1000000,
+      "name": "King's Bedchamber",
+      "type": "text",
+      "_id": "R1s2T3u4V5w6X7y8",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Light snoring can be heard in this royal bedroom full of dark drapes and chipped gold filigree.</p><p class=\"feature\">▶ <strong>A fair damsel asleep on a chaise lounge</strong> → Source of the snoring. Half a dozen empty wine bottles litter the floor around her. Another <strong>wine bottle</strong> rests on her lap. → Her name is <strong>@UUID[Compendium.ccc-vagabond.actors.Actor.umZu1HdbwXyx3uNF]{Matilda}</strong>. Her memory of how she got here is a bit fuzzy at the moment. → Sobers up quickly if offered to the <strong>Living Door</strong> (p.21).</p><p class=\"feature\">▶ <strong>A kingly bed</strong> → Untouched, lavish crimson bedspread. Makes you sleepy just looking at it. A book rests on one of the pillows. → <em>The Most Boring Story Ever Told</em> → If read, you fall asleep &amp; your spirit drifts like an astral projection. A silver cord from your back links you to your physical body. You float around like a ghost, but you cannot directly interact with physical objects or creatures. Only your silver cord can be broken by the physical realm, snapping you back into your body &amp; taking 4d6 psychic damage. You remain in this state for the next 2 unexplored rooms. All encounters during this time seem to always have a pair of scissors...</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.R1s2T3u4V5w6X7y8"
+    },
+    {
+      "sort": 950000,
+      "name": "Servant Quarters",
+      "type": "text",
+      "_id": "Z9a0B1c2D3e4F5g6",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Cramped corridor of various small rooms dedicated to the castle servants. All doors are opened or kicked down, save for one.</p><p class=\"feature\">▶ <strong>Rapid footsteps and muttered voices behind the door</strong> → “Bring more towels” “She’s crowning—push! Push!” as you approach the door, followed by a painful groan only a new mother in labor could utter → A piercing cry of a newborn as the door is opened. Inside, the room is silent. Old bedframes and sheet covered furniture have been pushed up against the walls. A <strong>baby bassinet</strong> rocks gently in the center, covered in old and fresh <strong>blood</strong>. → A newborn child still covered in <strong>blood</strong> and fluids, swaddled in a <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (your sibling’s favorite blanket when they were a baby).</p><p class=\"sub\">The <strong>infant</strong> cries if the <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> is taken. She wants to be held. If allowed to cry, an Escalating Encounter is rolled. If the child is abandoned her cries echo down as far as the next room. Should the PCs return, they will find one of the <strong>brides</strong> (p.34) hunched over the bassinet, crunching on <strong>bloody flesh</strong>, adding <strong>1</strong> to the <strong>Stress Level</strong>.</p><p class=\"sub\">Should the infant be taken, she begins to age rapidly for every unexplored room entered. (Newborn, Infant, Toddler, Child, Teen, Young Adult, Middle age, Elderly, Dead). The <strong>Stress Level</strong> raises by <strong>1</strong> when the PCs first notice this. She will call the one who picked her up “Momma/Daddy” &amp; wants to be named.</p><p class=\"feature\">▶ <strong>Narrow flight of stairs leading up</strong> → Sounds of sharp, static music like an old record player → Leads to <strong>@UUID[.w8N2p4R6t0V1x3Z5]{Reception Hall}</strong> (p.25)</p><p class=\"feature\">▶ <strong>Slender doorway at other end of hall</strong> → Leads to <strong>@UUID[.j9L2k4N6m8P0q1R3]{Audience Hall}</strong> (p.22)</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.Z9a0B1c2D3e4F5g6"
+    },
+    {
+      "sort": 400000,
+      "name": "Cauldron Room",
+      "type": "text",
+      "_id": "7H8i9J0k1L2m3N4o",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Uma luz verde fraca ilumina esta sala apertada cheia de prateleiras com ingredientes estranhos armazenados ordenadamente em frascos de vidro.</p><p class=\"feature\">▶ <strong>Grande caldeirão preto fervendo no centro</strong> → borbulhando uma poção verde brilhante → prová-la deixa você doente, mas qualquer coisa mergulhada nessa poção brilha tão intensamente quanto uma vela pelas próximas duas salas.</p><p class=\"feature\">▶ <strong>Tomos espesso aberto pendurado em ganchos suspensos</strong> <strong>@UUID[JournalEntry.zDNzG4HCdjCozPn9.JournalEntryPage.66ZQm4EDrJ8QoY4o]{Livro de Receitas}</strong> → grandes argolas presas às capas do livro mantêm-no aberto em uma receita específica:</p><blockquote><p><em>Misture tudo na poção,<br>Língua de ghoul para a Tumba do Mestre (p.14),<br>Verruga de sapo para o Saguão do Castelo (p.18),<br>Pata de macaco para os Aposentos do Servo (p.24),<br>Olho de salamandra para ver a Torre (p.33),<br>Mas não é de graça usar meu poder,<br>Não será muito—um pequeno custo,<br>Só não me culpe se você se perder.</em></p></blockquote><p>Os ingredientes listados podem ser facilmente encontrados nas prateleiras, incluindo <strong>sangue</strong> de várias criaturas. Misturar certos ingredientes no caldeirão faz a poção mudar de cor. → Beber causa 1d6 de dano de veneno &amp; teletransporta o bebedor para aquele local.</p><p class=\"feature\">▶ <strong>Um @UUID[Item.8FMxoxKn4PhAhimY]{chapéu preto pontudo} repousando sobre um crânio</strong> → Uma bolsa de componentes de magia está ao lado. Usar o chapéu faz você parecer uma bruxa (outras bruxas assumem inicialmente que você é uma bruxa). → Uma receita amassada está enfiada dentro &amp; diz o seguinte:</p><blockquote><p>Se você deseja fugir do Castelo,<br>Talvez minha oferta valha o esforço,<br>Para sair deste jogo, primeiro faça um ensopado,<br>Com arruda rosada da poção da minha irmã<br>O segundo de muitos dos meus pedidos,<br>Adicione ovo manchado do ninho da mãe,<br>Outro ingrediente para o poder da minha poção,<br>A Rainha que vive na torre de glacê,<br>O próximo componente, se você ousar,<br>A corda que enforcou a donzela bela,<br>Agora adicione isto, se puder cumprir,<br>O anel de sinete do caixão do Lorde Sombrio<br>Uma última coisa, um pedaço de você,<br>Mas sangue ou cabelo não servirão,<br>Um olho, um dente, um ou dois dedos,<br>Deve ser o suficiente para levá-lo adiante.</p></blockquote><p>Caso os PCs coletem uma amostra da <strong>Arruda Rosa </strong>da <strong>Cozinha da Bruxa</strong> (p.17), um <strong>Ovo Manchado</strong> dos <strong>Telhados</strong> (p.31), o <strong>Enfeite de Bolo da Noiva</strong> do <strong>Salão de Recepção</strong> (p.25), a <strong>Corda de Enforcamento</strong> do <strong>@UUID[.StudyPage0000001]{Estúdio de Outrora} </strong>(p.27), e o <strong>Anel de Sinete</strong> da <strong>Tumba do Conde</strong> (p.14) &amp; misturem tudo neste caldeirão, eles podem adicionar o ingrediente final—um pedaço de si mesmos como um olho, um dente ou um dedo para se teletransportarem para muito, muito longe do <strong>Castelo</strong> &amp; do <strong>jogo do Conde</strong>. Mas onde eles irão parar?</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789417879537,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.7H8i9J0k1L2m3N4o"
+    },
+    {
+      "sort": 1500000,
+      "name": "Yesteryear's Study",
+      "type": "text",
+      "_id": "StudyPage0000001",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Large fireplace illuminating a cozy study that feels out of place from the rest of the <strong>Castle</strong>. Floor-to-ceiling bookshelves. Plush reading chairs.</p><p class=\"feature\">▶ <strong>Strikingly beautiful noblewoman reading by the fire</strong> → introduces herself as the <strong>Countess</strong>, wife of the <strong>Count</strong>. She is bored to tears in this <strong>Castle</strong> while her husband is away at war, but his brother <strong>Sergei</strong> (p.13) has provided her access to this private study.</p><p class=\"sub\">The <strong>Countess</strong> will converse with the PCs casually, but she cannot physically leave the study, as she is just a faint memory haunting this room.</p><p class=\"feature\">▶ <strong>Sounds of muffled laughter and kissing beyond the door opposite of where you entered</strong> → Entering the door brings you to through the opposite door of the <strong>Study</strong>, but a new scene lies before you.</p><p class=\"sub\">PCs going back through the door they came in reverses time, while entering the door opposite of them advances time.</p><p></p><p>@UUID[.StudyPage0000002]{The Study, Again}</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.StudyPage0000001"
+    },
+    {
+      "sort": 1600000,
+      "name": "The Study, Again",
+      "type": "text",
+      "_id": "StudyPage0000002",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>The same study as before, only the furniture has been pushed to the sides of the room.</p><p class=\"feature\">▶ <strong>Heavy blankets &amp; pillows lying before the fireplace, two people entangled beneath the covers</strong> → Two heads appear from the covers—the <strong>Countess</strong> &amp; a nobleman who looks similar to the <strong>Count</strong>, possibly related (or the <strong>Ghost</strong> (p.13) if previously met). → Both scream and yell for you to get out while covering themselves in the blankets.</p><p></p><p>@UUID[.StudyPage0000003]{The Study, Once Again}</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.StudyPage0000002"
+    },
+    {
+      "sort": 1700000,
+      "name": "The Study, Once Again",
+      "type": "text",
+      "_id": "StudyPage0000003",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p class=\"feature\">▶ <strong>The Countess, sitting too close to the fireplace</strong> → Distant gaze into the flames. A glass of wine trembles in one hand. → She tells the PCs her husband, the <strong>Count</strong>, has discovered her affair with his brother. In a fit of rage, the <strong>Count</strong> slew his brother, and it is all her fault. All her fault. All her fault.</p><p class=\"feature\">▶ <strong>Dead silence beyond the door opposite</strong> → Leads to...</p><p></p><p>@UUID[.StudyPage0000004]{The Study, One Last Time}</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.StudyPage0000003"
+    },
+    {
+      "sort": 1800000,
+      "name": "The Study, One Last Time",
+      "type": "text",
+      "_id": "StudyPage0000004",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>The fireplace is empty, save for a single lit candle inside.</p><p class=\"feature\">▶ <strong>A long shadow stretches in the candlelight</strong> → Her feet sway above the floor. Her body is still. Her neck is turned too far against the @UUID[Compendium.ccc-vagabond.items.Item.w6VcTvc9ymOZ9pMg]{noose} (p.16) hanging from the ceiling. The <strong>Countess</strong> is dead. Her grief too much to bear. → Taking down the body or further examining her reveals her nails to be chipped. Scratch marks are along her arms and hands as if there was a struggle. Maybe, just <em>maybe</em>, she didn’t do this terrible act of her own will.</p><p class=\"feature\">▶ <strong>The single candle burns low in the fireplace</strong> → There is no back wall on the inside of the fireplace—just a crawlspace. → Leads to <strong>@UUID[.PlHggferw348Io98]{Hidden Belfry}</strong> (p.28)</p><p class=\"feature\">▶ <strong>The doors opposite</strong> → leads back to the present, either to the <strong>@UUID[.w8N2p4R6t0V1x3Z5]{Reception Hall}</strong> (p.25, possibly locked on the other side) or to the <strong>@UUID[.Y7utgbd409olkJ98]{Hall of Heroes}</strong> (p.29), depending on route entered.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.StudyPage0000004"
+    },
+    {
+      "sort": 1900000,
+      "name": "Hidden Belfry",
+      "type": "text",
+      "_id": "PlHggferw348Io98",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Wood boards creak underfoot. A circular dead end illuminated by a windowpane high above.</p><p class=\"feature\">▶ <strong>A thick corded rope dangles from above</strong> → The rope vanishes into the dark void high above you. There is a @UUID[Compendium.ccc-vagabond.journals.JournalEntry.dOnuT2GWm9IuTsc5.JournalEntryPage.wA1uVjLlRJrYbItn]{note attached} at eye level → <em>Do not ring this bell. Misfortune may be an act of virtue, but the demons of this world are drawn to its tones. The master of the <strong>Castle</strong> knows where you are, but to toll this bell would be folly. Do not ring this bell.</em></p><p class=\"sub\">Pulling the rope sounds the church bell high above. The altar in the <strong>Desecrated Chapel</strong> (p.20)—if purified—slides to reveal a secret exit. If the altar remains desecrated, the <strong>shadow</strong> holds the altar in place until purified or defeated.</p><p class=\"sub\">The bell’s <strong>noise</strong> can be heard all throughout the <strong>Castle</strong>, and will continue to ring for the remainder of the adventure. So long as the bell tolls, an Escalating Encounter takes place on a result of a <strong>1-5 on a d6</strong>, and is checked for every area entered—even previously explored rooms.</p><p class=\"feature\">▶ A<strong> @UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong>  (a child-sized musical instrument your parents forced you to learn) leans in a corner collecting dust.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.PlHggferw348Io98"
+    },
+    {
+      "sort": 2000000,
+      "name": "Hall of Heroes",
+      "type": "text",
+      "_id": "Y7utgbd409olkJ98",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"ccc-adventure\"><p>Long, dark hallway with a row of windows on one side. Flashes of lightening from the storm outside light the alcoves along the wall opposite.</p><p class=\"feature\">▶ <strong>A stone bust on a marbled stand rests in each alcove</strong> → 5 in total. They are:</p><p class=\"sub\"><strong>A young, kind-faced nobleman</strong> → Coils of <strong>rope</strong> (50ft.) are draped around the shoulders. The name “Seregei” listed on a plaque below (If previously met, this bust looks like the <strong>ghost</strong> in the <strong>Brother’s Tomb</strong> (p.13)). → The bust animates and says, “Bring me my love—set my soul to rest!” before freezing again.</p><p class=\"sub\"><strong>A strikingly beautiful noblewoman</strong> → “The <strong>Countess</strong>” listed on the plaque. Wears a <strong>Treasure</strong> (a gold necklace with a ruby gem) → a whisper on her lips should you take the <strong>Treasure</strong>: “The tower…the tower…”</p><p class=\"sub\"><strong>An elderly woman wearing a habit</strong> → “Mother Raven” listed on the plaque. Her mouth smiles &amp; says, “Beneath the <strong>Castle</strong>, find my resting place. My power can help you!”</p><p class=\"sub\"><strong>A bust covered by a black cloth</strong> → The name of the Player Character examining it is listed on the plaque. → If the cloth is removed, you see a bust of you (the Player, not the Character). The face is twisted in pain &amp; the eyes are melted in its sockets. The bust cries out, “Look at me! LOOK AT ME!” → The <strong>Stress Level</strong> increases by <strong>1</strong>, and the PC must make a <strong>Charisma Save</strong> or take <strong>3d6</strong> fire damage as their eyes begin to burn.</p><p class=\"sub\"><strong>A bust of the Count</strong> → This bust looks the most lifelike. Its eyes flicker towards you &amp; says, “There you are…” → A flash of lightening, &amp; the <strong>Count</strong> appears behind you &amp; attempts a single bite attack before disappearing in another flash of lightening. → If bitten, the PC progresses towards <strong>Vampirism</strong> (p.5)</p><p class=\"feature\">▶ <strong>Massive Spiral Stairway at the end of the hall</strong> → Leads down to the <strong>Catacombs</strong> (p.12), up towards a bridge to the <strong>Tower Lounge</strong> (p.30), or all the way up the stairway to the <strong>@UUID[.X7y9Z1w3V5u7T2s4]{Tower Peak}</strong> (p.33)</p><p class=\"feature\">▶ <strong>A glow from a fireplace at the other end of the hall</strong> → silhouette of a woman reading in a high-backed chair → Leads to <strong>@UUID[.StudyPage0000001]{Yesteryear’s Study}</strong> (p.27)</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.Y7utgbd409olkJ98"
+    },
+    {
+      "_id": "p5R8zL3wK2mN1j9V",
+      "name": "Rooftops",
+      "sort": 23000001,
+      "type": "text",
+      "text": {
+        "content": "<div class=\"ccc-adventure\"><p>Cold rain slaps the slick tiles. A deathly drop below into the misty unknown. The thunder shakes your very soul.</p><p class=\"feature\">▶ <strong>Massive orb-shaped nest</strong> → A giant <strong>Raven</strong> the size of a carriage pokes its head out and croaks, “Terrible day for rain.” → Offers PCs to come inside. → Cozy. Several shiny objects, various coins, a suit of <strong>@UUID[Compendium.vagabond.armor.Item.T5aaqoo4V8KZIVCZ]{chainmail}</strong>, a <strong>@UUID[Compendium.vagabond.weapons.Item.Nxohe9qqbv8Pc2rf]{scimitar}</strong>, &amp; a <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (your childhood diary with all the pages torn out, save one—it details your one secret too dangerous to risk writing inside) surrounding a speckled blue @UUID[Compendium.ccc-vagabond.items.Item.N5aRT6ReHJ8IKJyD]{egg} (p.16) the size of a pumpkin. → The Raven (40 HP) will attack if the egg is stolen. The egg has a <strong>1 in 6 chance</strong> of hatching each room. → Crawling out is a humanoid (6 HP) @UUID[Compendium.ccc-vagabond.actors.Actor.seBd8WCKSOE3kyLx]{infant} with a raven head and claws, covered in yellow mucus, cawing <strong>loudly</strong>.</p><p class=\"sub\">The Raven offers to fly you away from the <strong>Castle</strong>, in exchange for one <strong>Treasure</strong> per Player Character &amp; friendly NPC. She feels it too cruel to leave anyone behind. Either everyone leaves with her, or no one.</p><p class=\"feature\">▶ <strong>Edge of the rooftops surrounded by mist</strong> → Nothing but mist below. Jumping, falling, or climbing down the <strong>Rooftops</strong> teleports the PC to the inside of a coffin in one of the many <strong>@UUID[.k2N4p6Q8r0T1v3X5]{Catacombs}</strong> (p.12), raising the <strong>Stress Level by 1</strong>.</p><p class=\"feature\">▶ <strong>Opened window of a nearby turret</strong> → Leads to <strong>@UUID[.h5J7k9L2n4P6r8T0]{Tower Lounge}</strong> (p.30).</p></div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.p5R8zL3wK2mN1j9V"
+    },
+    {
+      "_id": "a2B4c6D8e0F1g3H5",
+      "name": "Beating Heart",
+      "sort": 23000002,
+      "type": "text",
+      "text": {
+        "content": "<div class=\"ccc-adventure\"><p>A deep beat pulses as you walk the spiral stairway along this tower. Vein-like trails snake between the stones. <em>Lub-dub... Lub-dub...</em></p><p class=\"feature\">▶ <strong>Giant, anatomical heart floating in the center of the tower</strong> → It pulsates and glows a dim red. Too far away to be hit by melee attacks → If struck (50 HP), a groan and a <strong>loud</strong> shirek reverberates the <strong>Castle</strong>, as if alive. <strong>Blood</strong> sprays endlessly each time the <strong>Heart</strong> is hit, raising the <strong>Stress Level</strong> by <strong>1</strong> every round until the <strong>Heart</strong> is destroyed. The <strong>Count</strong> &amp; his <strong>Brides</strong> will not allow such an offence to go uncontested.</p><p class=\"sub\">If the <strong>Heart</strong> is destroyed, the <strong>Living Gate</strong> (p.21) opens.</p></div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.a2B4c6D8e0F1g3H5"
+    },
+    {
+      "_id": "X7y9Z1w3V5u7T2s4",
+      "name": "Tower Peak",
+      "sort": 23000003,
+      "type": "text",
+      "text": {
+        "content": "<div class=\"ccc-adventure\"><p>The uppermost room in the uppermost tower of the <strong>Castle</strong>. A single window looks out over the misty forests of this strange land.</p><p class=\"feature\">▶ <strong>A glass coffin on a stone slab</strong> → A strikingly beautiful maiden lies inside as if asleep (recognizible as the <strong>Countess</strong> if previously met in <strong>Yesteryear’s Study</strong> (p.27) or the <strong>Hall of Heroes</strong> (p.29)). → Purple bruises around her neck. She holds a <strong>Treasure</strong> (a rose with a gold stem &amp; ruby petals). The glass will make <strong>noise</strong> if shattered. → If released, a whisper comes from between her unmoving lips, “Take me to him.” → If brought to the <strong>Count</strong> in the <strong>Organ Room</strong> (p.19) or if they encounter him throughout the <strong>Castle</strong>, he will pounce on the PC carrying her—dropping them to 0 HP if needed in order to take her and return her here. If brought to the <strong>ghost</strong> in the <strong>Brother’s Tomb</strong> (p.13) the <strong>ghost</strong> will recognize her as his love.</p><p class=\"feature\">▶ <strong>Thrice-locked iron chest</strong> → <strong>Strength</strong> check to break a lock. Makes <strong>noise</strong>. Each lock can be opened by a <strong>key</strong> possessed by each of the <strong>Brides</strong>. → Inside is a silver sword hilt with a ruby set in the pommel: <strong>@UUID[Compendium.ccc-vagabond.items.Item.N7td31JoFnXq564v]{The Sun Sword}</strong>.</p><p class=\"feature\">▶ <strong>Spiral stairs downwards</strong> → Leads to <strong>@UUID[.h5J7k9L2n4P6r8T0]{Tower Lounge}</strong> (p.30) or further down to the <strong>@UUID[.Y7utgbd409olkJ98]{Hall of Heroes}</strong> (p.29) or all the way to the <strong>@UUID[.k2N4p6Q8r0T1v3X5]{Catacombs}</strong> (p.12).</p><blockquote><p><strong>@UUID[Compendium.ccc-vagabond.items.Item.N7td31JoFnXq564v]{The Sun Sword}:</strong> Alights when either in the presence of the <strong>Count</strong> or when enveloped in complete darkness.</p><p class=\"sub\">Acts as a +2 longsword that deals +1d8 radiant damage to undead creatures. Its light overcomes even magical darkness and <strong>lowers</strong> the <strong>Stress Level</strong> by <strong>1</strong> while alight.</p><p class=\"sub\">Creatures within the <strong>Castle</strong> other than the <strong>Count</strong> must attempt to flee if struck by the <strong>Sun Sword</strong>.</p><p class=\"sub\">Those who have succumbed to <strong>Vampirism</strong> after Midnight using the <strong>Sun Sword</strong> also take 1d8 radiant damage for every successful attack.</p></blockquote></div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.X7y9Z1w3V5u7T2s4"
+    },
+    {
+      "_id": "M1n3P5o7R9t2W4q6",
+      "name": "Witch's Kitchen",
+      "sort": 450000,
+      "type": "text",
+      "text": {
+        "content": "<div class=\"ccc-adventure\"><p class=\"feature\">▶ <strong>Muffled cries for help beyond the Kitchen door</strong> → should the PC’s open the door, a giant crooked hand reaches through to try to grab them (<strong>Dexterity Save</strong> or be grabbed by the hand and pulled inside).</p><p>Through the door is a large mouse hole leading into a <strong>giant-sized kitchen countertop</strong>.</p><p class=\"feature\">▶ <strong>A colossal, hunch-backed witch peers over you</strong> → raises the <strong>Stress Level</strong> by <strong>2</strong>. A stained blindfold covers her eyes. “Com’ere, you pesky mice!” → Too large to damage. Takes <strong>2 actions</strong> on her turn (1d4):</p><table border=\"1\" style=\"width:100%\"><thead><tr><th><p>d4</p></th><th><p>Giant Witch’s Actions</p></th></tr></thead><tbody><tr><td><p>1</p></td><td><p><strong>Smack with a ladel.</strong> Dex Save if close to the blow or take 3d6 damage. Drawn to loud noises.</p></td></tr><tr><td><p>2</p></td><td><p><strong>Sprinkles enlarging powder</strong> on one toad or spider, giving the creature an extra die of damage and advantage on Str Checks for the remainder of this area. Could be fooled by mimicked croaking.</p></td></tr><tr><td><p>3</p></td><td><p><strong>Feel around for one PC.</strong> Attack or dodge the hand or be tossed into the cooking pot. Can’t feel the difference between a person and a toad.</p></td></tr><tr><td><p>4</p></td><td><p><strong>Douse the whole countertop with pepper.</strong> Constitution Save or sneeze, knowing right where you are.</p></td></tr></tbody></table><p class=\"feature\">▶ <strong>Large pot boiling on the stovetop</strong> → <strong>1d6</strong> fire damage if submerged in the @UUID[Compendium.ccc-vagabond.items.Item.6vhJS9C2lww2Sqn4]{pink rue} (p.16). Cries of help from within → A man in priestly garb (12 HP) holds onto a bobbing potato. “<em>The candles! The green flames give her power!</em>”</p><p class=\"feature\">▶ [[/r <strong>1d4]] @UUID[Compendium.vagabond.bestiary.Actor.KYnkN1KyQ0P1HXgJ]{Spider, Giant} and [[/r 1d4]] @UUID[Compendium.vagabond.bestiary.Actor.j9pfmlTLheG41ABq]{Frog/Toad, Giant} crawl and hop around, looking for food</strong> → <strong>10</strong> HP each. Will attack each other &amp; PCs equally. Toads croak loudly when approached.</p><p class=\"feature\">▶ <strong>Green-flamed candles illuminating the Kitchen</strong> → <strong>1</strong> on each side of the simmering pot. The size of a 10ft tall column of wax compared to the PCs.</p><p class=\"sub\">One candle rests on top of a stack of recipe books surrounded by dunes of spilled flour that makes you cough if crossed → <strong>Constitution Save</strong> vs current <strong>Stress Level (SL)</strong> or cough loudly, making your location known to the witch.</p><p class=\"sub\">The other candle is draped in webs beside a <strong>bloody</strong> cutting board → <strong>Dexterity Save</strong> vs. the current <strong>Stress Level (SL)</strong> or slip in the <strong>blood</strong> and juices.</p><p class=\"feature\">▶ Should both flames be doused, the room goes pitch black. Lighting a new light reveals a <strong>Kitchen</strong> of normal proportions. The @UUID[Compendium.ccc-vagabond.actors.Actor.QKyAjYavO2Fg6vY0]{feeble witch} (6 HP) attempts to flee to hide in the <strong>@UUID[.7H8i9J0k1L2m3N4o]{Cauldron Room} </strong>(p.16).</p><p>If the <strong>priest</strong> is saved he will join the party. He knows of a possible escape within the <strong>@UUID[.M6n7O8p9Q0r1S2t3]{Desecrated Chapel}</strong>(p.20) but doesn’t know the specifics.</p><h3>Father Krystopher @UUID[Compendium.ccc-vagabond.actors.Actor.9erfKsKGnnDGRBCW]{Father Krystopher}</h3><p>“By all that is holy, this place is a madhouse!”</p><p><strong>HP</strong> 12, <strong>AC</strong> 10, Noncombatant/Commoner, <strong>MV</strong> near, <strong>AL</strong> L</p><p class=\"feature\">▶ <strong>Personality:</strong> Cowardly, indecisive, stutters when scared.</p><p class=\"feature\">▶ <strong>Wants:</strong> To get out of here!</p></div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "modifiedTime": 1789313124871,
+        "createdTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.M1n3P5o7R9t2W4q6"
+    },
+    {
+      "_id": "k2N4p6Q8r0T1v3X5",
+      "name": "Catacombs",
+      "sort": 262500,
+      "type": "text",
+      "text": {
+        "content": "<p></p>\n<div class=\"ccc-adventure\">\n    <p>Squat ceiling. Thick square columns which double as crypts. Too many corners and places to hide.</p>\n    <p>▶ <strong>Stone Crypts</strong> → most illegible or crumbling. Several remain sealed and would be noisy to open, requiring either the proper tools or a <strong>Strength check vs. the Stress Level</strong> (roll 1d4, no repeats):</p>\n    <table border=\"1\" style=\"width:100%\">\n        <thead>\n            <tr>\n                <th>\n                    <p>d4</p>\n                </th>\n                <th>\n                    <p>Crypt Contents</p>\n                </th>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>\n                    <p>1</p>\n                </td>\n                <td>\n                    <p>The name is scrawled out. “Still Wandering” → A lone wood armor stand. A vial of oil and a rag.</p>\n                </td>\n            </tr>\n            <tr>\n                <td>\n                    <p>2</p>\n                </td>\n                <td>\n                    <p>(Your PC’s name). “Alas, (s)he was too late!” → An empty coffin with a <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (a drawing of your imaginary friend) inside as well as a <strong>mundane weapon, armor, or shield of the named PC’s choice</strong>.</p>\n                </td>\n            </tr>\n            <tr>\n                <td>\n                    <p>3</p>\n                </td>\n                <td>\n                    <p>Baron von Bobber. “Still drowning in his riches.” → Thousands of copper coins pour out if opened. <strong>Strength Save</strong> or become buried &amp; helpless until dug out. Corpse inside wears a <strong>@UUID[Compendium.ccc-vagabond.items.Item.9jDKwVEVB09Xi0Rm]{Treasure}</strong> (bent golden crown).</p>\n                </td>\n            </tr>\n            <tr>\n                <td>\n                    <p>4</p>\n                </td>\n                <td>\n                    <p>Mother Raven. “Until We Meet in the Heavens” → <strong>@UUID[Compendium.ccc-vagabond.items.Item.XKmZf1jaZru7j02w]{The Mother’s Icon}</strong> around neck. Corpse turns to ash when removed.</p>\n                </td>\n            </tr>\n        </tbody>\n    </table>\n    <hr>\n    <p>▶ <strong>Faint weeping from the north</strong> → leads to <strong>@UUID[.G7h8I9j0K1l2M3n4]{The Brother’s Tomb}</strong> (p.13).</p>\n    <hr>\n    <p>▶ <strong>Large chamber to the south</strong> → leads to <strong>@UUID[.y4M8k2P9o1L3n5Q7]{The Count’s Tomb}</strong> (p.14).</p>\n    <hr>\n    <p>▶ <strong>Massive curving stairway</strong> → Leads to the <strong>@UUID[.Y7utgbd409olkJ98]{Hall of Heroes} </strong>(p.29), <strong>@UUID[.h5J7k9L2n4P6r8T0]{Tower Lounge}</strong> (p.30), &amp; <strong>@UUID[.X7y9Z1w3V5u7T2s4]{Tower Peak}</strong> (p.33).</p>\n    <hr>\n    <blockquote>\n        <p><strong>The Mother’s Icon:</strong> A silver holy symbol of a forgotten sun. Shines light like a torch. Roll <strong>Will Favored</strong> to shine at any undead, causing them to retreat. The <strong>Count</strong> does not retreat but cannot directly harm the weilder so long as the light stays upon him.</p>\n    </blockquote>\n</div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "modifiedTime": 1789313124871,
+        "createdTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.k2N4p6Q8r0T1v3X5"
+    },
+    {
+      "_id": "y4M8k2P9o1L3n5Q7",
+      "name": "The Count's Tomb",
+      "sort": 271875,
+      "type": "text",
+      "text": {
+        "content": "<div class=\"ccc-adventure\"><p>A large underground chamber illuminated by wall mounted candles. The air is heavy and thick with dust.</p><p class=\"feature\">▶ <strong>A subtle dread of feeling watched</strong> → check for an @UUID[Compendium.ccc-vagabond.tables.RollTable.MvoOpzm7SXwx5XLS]{Escalating Encounter} each time the PCs enter this room.</p><p class=\"feature\">▶ <strong>Gothic black coffin lying in the center</strong> → Dark whispers mutter in your head as you approach. Those with Arcane or Religious knowledge may recognize that the coffin is hexed → If touched, your head snaps back and your eyes flicker, seeing through the <strong>Count’s</strong> eyes as he ( [[/r 1d4]] )...</p><table border=\"1\" style=\"width:100%\"><thead><tr><th>d4</th><th>Through the Count’s Eyes</th></tr></thead><tbody><tr><td>1</td><td>Glides down the stairwell, into the <strong>Catacombs</strong> (p.12), right behind you</td></tr><tr><td>2</td><td>Plays the organ in the <strong>Organ Room</strong> (p.19). Suddenly stops, stands, and turns to a mirror. You see yourself in the reflection just before the mirror cracks &amp; the <strong>Stress Level</strong> rises by <strong>1</strong></td></tr><tr><td>3</td><td>Sitting in a lounge, high in a tower looking out a window. Pours a decanter of green liquid, drinks, <strong>Constitution Save</strong> or take <strong>5d6</strong> poison damage</td></tr><tr><td>4</td><td>Tangled with his brides &amp; a terrified maiden in a large bedroom, taking turns feeding on her (<em>next Escalating Encounter, nothing happens</em>)</td></tr></tbody></table><p>The coffin opens after the vision. → Inside is a <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (an unopened letter from a dying family member) &amp; a black onyx <strong>@UUID[Compendium.ccc-vagabond.items.Item.Q4adoZACO3BM0Z6B]{signet ring}</strong> (p.16).</p><p class=\"feature\">▶ <strong>Three standing coffins nestled in three alcoves</strong> → All empty at first glance.</p><p class=\"sub\">The first is inlined with silk and smells of sickly perfume → Contains a <strong>dagger</strong> threaded into the cushion.</p><p class=\"sub\">The second is covered in spiders &amp; cobwebs → A shirt of <strong>@UUID[Compendium.vagabond.armor.Item.T5aaqoo4V8KZIVCZ]{chain mail}</strong> is buried in the cobwebs.</p><p class=\"sub\">The third is draped in all manner of unholy symbols → An upside-down cross is actually a <strong>@UUID[Compendium.vagabond.weapons.Item.EV0r8Rk2N9vFsDTH]{morningstar mace}</strong>.</p><p><em>(If any of the <strong>Count’s brides</strong>—Dorothy, Sister Geraldine, or Christina—have been defeated, their bodies sleep here until the next Midnight, vunerable to a potential stake to the heart)</em></p></div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "modifiedTime": 1789313124871,
+        "createdTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.y4M8k2P9o1L3n5Q7"
+    },
+    {
+      "_id": "j9L2k4N6m8P0q1R3",
+      "name": "Audience Hall",
+      "sort": 850000,
+      "type": "text",
+      "text": {
+        "content": "<div class=\"ccc-adventure\"><p>The <strong>Castle’s</strong> throne room. Moth-eaten curtains. Tattered aisle runner. Deathly silence.</p><p class=\"feature\">▶ <strong>Cloaked figure gliding down a hallway away from you</strong> → The cloaked figure from the <strong>Torture Chamber</strong> (p.11), if met before. Leads to <strong>@UUID[.j3k4L5m6N7o8P9q0]{King’s Balcony}</strong> (p.23).</p><p class=\"feature\">▶ <strong>Gothic throne</strong> → A shield hangs on the wall above the throne. A goblet of fresh <strong>blood</strong> sits on the armrest. <strong>@UUID[Compendium.ccc-vagabond.items.Item.wcGu3WPYX2Q2Jdco]{The Count’s Tome}</strong> lies on the throne → Those with arcane backgrounds notice a magical ward carved on the cover. → If opened, the book covers the area in magical darkness, with only the words inscribed inside providing enough yellowed light to read from. A <strong>@UUID[Compendium.ccc-vagabond.items.Item.448nYHIVFvbz6aD5]{key}</strong> (p.27) falls out from the first few pages when opened.</p><p class=\"feature\">▶ <strong>Large hanging portrait above a dresser</strong> → a painting of two noblemen standing side by side. Long claw marks streak over the younger noble (If met before, the younger noble looks like the <strong>ghost</strong> in <strong>The Brother’s Tomb</strong> (p.13)).</p><p class=\"feature\">▶ Inside the dresser is a <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (a toy you stole &amp; got away with).</p><p class=\"feature\">▶ <strong>Slender threshold leading to small, dark corridors</strong> → Muffled sounds of footsteps → Leads to <strong>@UUID[.Z9a0B1c2D3e4F5g6]{Servant’s Quarters}</strong>.</p><blockquote><p><strong>The Count’s Tome:</strong> a black charred book of dark secrets. Envelops the area in magical darkness when opened.</p><p class=\"sub\">The following spells can be cast from this tome regardless of class, rolling an <strong>Intelligence Check</strong> against the current <strong>Stress Level</strong> unless the PC uses a different stat for casting spells. The book must be opened to cast:<br><strong>Alter Self<br>Feather Fall<br>Invisibility<br>Mage Armor</strong></p><p class=\"sub\">You can spend your turn reading the remaining glowing words in the tome to learn of the <strong>Count’s</strong> downfall into madness after killing his brother, Sergei, for stealing away his wife the <strong>Countess</strong> while the <strong>Count</strong> was away at war.</p></blockquote></div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.j9L2k4N6m8P0q1R3"
+    },
+    {
+      "_id": "w8N2p4R6t0V1x3Z5",
+      "name": "Reception Hall",
+      "sort": 975000,
+      "type": "text",
+      "text": {
+        "content": "<div class=\"ccc-adventure\"><p>Classical music from a gramophone reverberates within this oppulent dining hall. Decroations for a wedding party cover the room. The candlelight here trembles and flickers. Several people are here.</p><p class=\"feature\">▶ <strong>A sharply dressed waiter approaching you</strong> → Offers <strong>champagne</strong> on his tray. “I’ll take your gifts for the happy couple now.” → Each PC can give an item of their choice to the butler as a wedding present. Some items offered might require more explaining than others → Offered gifts are taken to the <strong>corner table</strong>. If any PCs refuse, the candlelights shudder and go notably dimmer &amp; the music begins to warp.</p><p class=\"feature\">▶ <strong>Dancing bridesmaids in the corner</strong> → 4 young girls in faded pastel dresses &amp; flower crowns. “Dance with us!” they ask. → Refusing dims the lights. If accepted, each dancing PC must make a <strong>Dexterity Saving Throw</strong> as they spin with the girls or be teleported to (1d4):</p><table border=\"1\" style=\"width:100%\"><thead><tr><th>d4</th><th>Twirled off to...</th></tr></thead><tbody><tr><td>1</td><td><strong>Catacombs</strong> (p.12) @UUID[.k2N4p6Q8r0T1v3X5]{Catacombs}</td></tr><tr><td>2</td><td><strong>Organ Room</strong> (p.19 @UUID[.8s9D0f1G2h3J4k5L]{Organ Room}</td></tr><tr><td>3</td><td><strong>Rooftops</strong> (p.31) @UUID[.p5R8zL3wK2mN1j9V]{Rooftops}</td></tr><tr><td>4</td><td><strong>Hidden Belfry</strong> (p.28) @UUID[.PlHggferw348Io98]{Hidden Belfry}</td></tr></tbody></table><p class=\"feature\">▶ <strong>Enlongated dining table in center</strong> → Fine dining placements. 4-tiered wedding cake with a <strong>@UUID[Compendium.ccc-vagabond.items.Item.KrgCx9JmOoZpdiuK]{bride}</strong> &amp; groom cake topper (p.16). Rhythmic banging from behind the cake → At the end of the table, the groom is repeatedly slamming his head on the table between words. “Shes. Been. Waiting. For. You.” Disturbing him dims the lights. → The wedding cake from the groom’s angle has been cut straight down all 4 tiers. <strong>Blood</strong>, bone, and sinew mixed with icing slowly sloshes down off the table, Raising the <strong>Stress Level</strong> by <strong>1</strong>.</p><p class=\"feature\">▶ <strong>A small table in the corner full of gifts</strong> → Small round table with wrapped gifts in a pile. A brass gramophone plays old music → attempting to stop the music chances songs, progressively more eerie.</p><p class=\"sub\">Opening the gifts lowers the lights if noticed by the waiter or the bridesmaids. Inside each gift is (1d4, no repeats):</p><table border=\"1\" style=\"width:100%\"><thead><tr><th>d4</th><th>Wedding Presents</th></tr></thead><tbody><tr><td>1</td><td>A severed head mouthing “help” raises the <strong>Stress Level</strong> by <strong>1</strong>.</td></tr><tr><td>2</td><td>A jar full of ash . “Gram-Gram” inscribed on the side.</td></tr><tr><td>3</td><td><strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (a dead pet’s broken collar)</td></tr><tr><td>4</td><td><strong>@UUID[Compendium.ccc-vagabond.items.Item.9jDKwVEVB09Xi0Rm]{Treasure}</strong> (a solid gold codpiece)</td></tr></tbody></table><p class=\"feature\">▶ <strong>A brass candlestick floats near a stairway</strong> → Leads up to <strong>@UUID[.h5J7k9L2n4P6r8T0]{Tower Lounge}</strong> (p.30)</p><p class=\"feature\">▶ <strong>Strong smell of alcohol down the hall</strong> → Leads to <strong>@UUID[.R1s2T3u4V5w6X7y8]{King’s Bedchamber}</strong> (p.26)</p><p class=\"feature\">▶ <strong>An abandoned corridor ending with double doors</strong> → Doors are chained and padlocked (<strong>key</strong> on @UUID[.j9L2k4N6m8P0q1R3]{Audience Hall}) on this side → Leads to <strong>@UUID[.StudyPage0000001]{Yesteryear’s Study}</strong> (p. 27)</p><h3>Should the Lights Go Out...</h3><p>After 3 offences in the <strong>Reception Hall</strong>, all the lights snuff out. The rhythmic banging from the groom continues but grows louder from a nearby door. → The door bursts open, the <strong>@UUID[Compendium.ccc-vagabond.actors.Actor.2pFeDv0kSxIS8vKa]{Ghast Bride}</strong> (20 HP) crawls toward you, her head bisected vertically, splaying jagged teeth and a lolling tongue as she cries out, “DANCE WITH ME!” &amp; attacks, raising the <strong>Stress Level</strong> by <strong>1</strong>. The waiter, groom, and bridesmaides join her as <strong>@UUID[Compendium.vagabond.bestiary.Actor.s62GZ293jOYSyOzO]{ghouls}</strong> (HP 10).</p></div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.w8N2p4R6t0V1x3Z5"
+    },
+    {
+      "_id": "h5J7k9L2n4P6r8T0",
+      "name": "Tower Lounge",
+      "sort": 12500001,
+      "type": "text",
+      "text": {
+        "content": "<div class=\"ccc-adventure\"><p>Curved walls indicate you’re in a large tower. An open doorway along the spiral stairs reveal a room full of large rugs and plush chairs, making this otherwise cold tower interior a modest lounging area.</p><p class=\"feature\">▶ <strong>Large grandfather clock</strong> → Someone in tattered butler garb tinkers behind the clock → a skeleton butler name Gerard. Asks for help to fix the clock, as it requires too many hands to adjust everything at once. → If helped, he crawls behind the clock &amp; shouts instructions.</p><p class=\"sub\">Point at one player each time and say the instructions quickly. That player has three seconds to repeat it verbatim. The PCs can only mess up once, causig Gerard to start all over again. If an error is made a second time, the grandfather clocks whirrs and gongs repeatedly, making enough <strong>noise</strong> for an <strong>@UUID[Compendium.ccc-vagabond.tables.RollTable.MvoOpzm7SXwx5XLS]{Escalating Encounter}</strong> check. → If successful, Gerard thanks them &amp; sets the time—which is actually thirty minues back from the actual time, giving the PCs more time to escape the <strong>Castle</strong> before Midnight. He asks the PCs if it’s the correct time before wandering off.</p><table border=\"1\" style=\"width:100%\"><thead><tr><th>d4</th><th>Gerard’s Instructions</th></tr></thead><tbody><tr><td>1</td><td>“Scratch my scapula real quick”</td></tr><tr><td>2</td><td>“Adjust this pendulum, Spin that pinwheel, &amp; align the regulator”</td></tr><tr><td>3</td><td>“Grease this escape wheel, Free that hammer assembly, Tighten the other ratchet, &amp; Wind the balance wheel”</td></tr><tr><td>4</td><td>“Lock this rack hook, Reverse that suspension spring, Shake the second chime flirt, Loosen the main spring, &amp; Clean my cannon pinion”</td></tr></tbody></table><p class=\"feature\">▶ <strong>A portrait of the Count hanging on the wall</strong> → Quite realistic, adding <strong>1</strong> to the <strong>Stress Level</strong> as long as it’s looking at you. Two pots of black and red paint &amp; a brush sit on a nearby table. → The red paint is actually <strong>blood</strong>. A PC who decides to paint something on the portait of the <strong>Count</strong> must make a <strong>Dexterity or Charisma</strong> check. → If failed, your brushstrokes cause the portait of the count to reach out and attempt to <strong>bite</strong> you, progressing your <strong>Vampirism</strong> (p.5) if bitten. If successful, whatever you painted on the portrait will be on the real <strong>Count</strong> unknown to him, causing the <strong>Stress Level</strong> while in the <strong>Count’s presence</strong> to only increase by <strong>1</strong> instead of <strong>2</strong>.</p><p class=\"feature\">▶ <strong>Tall, opened window panes</strong> → <strong>@UUID[Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt]{Personal Trinket}</strong> (a love letter you never sent) sits on the windowsill getting wet. A giant bird’s nest rests on the roof in the distance. → Leads to <strong>@UUID[.p5R8zL3wK2mN1j9V]{Rooftops}</strong> (p.31)</p><p class=\"feature\">▶ <strong>A doorway leading outside</strong> → a narrow bridge crosses over into another tower → Leads up to the <strong>Tower Peak</strong> (p.33), or down to the <strong>@UUID[.Y7utgbd409olkJ98]{Hall of Heroes}</strong> (p.29) or <strong>@UUID[.k2N4p6Q8r0T1v3X5]{Catacombs}</strong> (p.12)</p><p class=\"feature\">▶ <strong>A dull rhythmic pulsing from the stairs above you</strong> → Leads up to the <strong>@UUID[.a2B4c6D8e0F1g3H5]{Beating Heart}</strong> (p.32)</p><p class=\"feature\">▶ <strong>Echoes of classical music from below</strong> → Stairs down lead to <strong>@UUID[.w8N2p4R6t0V1x3Z5]{Reception Hall}</strong> (p.25)</p></div>",
+        "format": 1
+      },
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.367",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.4",
+        "lastModifiedBy": "F8lCaC2xBa4wgj43",
+        "createdTime": 1789313124871,
+        "modifiedTime": 1789313124871,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!5hxSdESonso8NMsW.h5J7k9L2n4P6r8T0"
+    }
+  ],
+  "folder": null,
+  "categories": [],
+  "flags": {
+    "core": {
+      "locked": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.4",
+    "createdTime": 1789313124871,
+    "modifiedTime": 1789313124871,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "sort": 0,
+  "_key": "!journal!5hxSdESonso8NMsW"
+}

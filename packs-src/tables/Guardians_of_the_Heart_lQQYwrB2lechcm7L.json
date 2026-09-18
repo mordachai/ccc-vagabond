@@ -1,0 +1,196 @@
+{
+  "name": "Guardians of the Heart",
+  "_id": "lQQYwrB2lechcm7L",
+  "img": "icons/skills/wounds/anatomy-organ-heart-red.webp",
+  "description": "<p>Each time the heart is attacked there is a 4 in 6 chance that the citizens of the Castle come to the rescue. If the <strong>Count</strong> or the <strong>Brides</strong> appear and are destroyed they will be vulnerable to an stake through the heart on their coffins in @UUID[Macro.tMKqPJZB6CvE4d0T]{04-Count's Tomb} until next sunset.<br><br>The <strong>Animated Armor</strong> rebuilds itself in <strong>Cd4</strong> if not obliterate in some way.</p>",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "_id": "CKuGxFp8Q0NCXuwE",
+      "name": "The Heart beats fast, something is near...",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788623656866,
+        "modifiedTime": 1788623656866,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!lQQYwrB2lechcm7L.CKuGxFp8Q0NCXuwE"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "_id": "bWvPXAUn1At5z5fC",
+      "name": "Living Armors",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>[[/r 1d4]] @UUID[Compendium.vagabond.bestiary.Actor.0PP2iH12NZJB7VoH]{Animated Armor}</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788623656866,
+        "modifiedTime": 1788623656866,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!lQQYwrB2lechcm7L.bWvPXAUn1At5z5fC"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "_id": "Y5LWlEFokurvweq8",
+      "name": "They are almost here!",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Muffled steps can be heard coming from the stairs below</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788623656866,
+        "modifiedTime": 1788623656866,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!lQQYwrB2lechcm7L.Y5LWlEFokurvweq8"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "_id": "cJ1T0zJ66mbwzvqz",
+      "name": "The Brides",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>@UUID[Compendium.ccc-vagabond.actors.Actor.gND0vJkWrZhDWnx4]{Christina - The Seductress}</p><p>@UUID[Compendium.ccc-vagabond.actors.Actor.HgNzvHjeUNAIFOeo]{Dorothy - Spider Queen}</p><p>@UUID[Compendium.ccc-vagabond.actors.Actor.DqMKib6BuoxcVEHU]{Sister Geraldine - Fallen Nun}</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788623656866,
+        "modifiedTime": 1788623656866,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!lQQYwrB2lechcm7L.cJ1T0zJ66mbwzvqz"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "_id": "epuY3BsaplKUFWEZ",
+      "name": "Skeletons and Wraiths",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>[[/r 1d6]] @UUID[Compendium.vagabond.bestiary.Actor.56Wb96lj19hGzOB9]{Skeleton, Blazing Bones}</p><p>[[/r 1d4]] @UUID[Compendium.vagabond.bestiary.Actor.m8Q6WWcR8LGOFJde]{Wraith}</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788623656866,
+        "modifiedTime": 1788623656866,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!lQQYwrB2lechcm7L.epuY3BsaplKUFWEZ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "_id": "pPnd2V6ZROGP8oYQ",
+      "name": "The Count",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>@UUID[Compendium.ccc-vagabond.actors.Actor.ktK31zX5tpdontdV]{The Count}</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788623656866,
+        "modifiedTime": 1788623656866,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!lQQYwrB2lechcm7L.pPnd2V6ZROGP8oYQ"
+    }
+  ],
+  "replacement": false,
+  "displayRoll": false,
+  "folder": null,
+  "flags": {
+    "gm-only-tables": {
+      "gmOnly": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788623656866,
+    "modifiedTime": 1788623656866,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d6",
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "sort": 0,
+  "_key": "!tables!lQQYwrB2lechcm7L"
+}

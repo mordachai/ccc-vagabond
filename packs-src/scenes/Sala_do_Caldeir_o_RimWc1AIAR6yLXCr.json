@@ -1,0 +1,901 @@
+{
+  "name": "Sala do Caldeirão",
+  "navigation": false,
+  "navOrder": 0,
+  "width": 1920,
+  "height": 1080,
+  "padding": 0,
+  "shiftX": 0,
+  "shiftY": 0,
+  "initial": {
+    "x": 1141,
+    "y": 546,
+    "scale": 0.796
+  },
+  "initialLevel": "defaultLevel0000",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 1,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "transition": {
+    "type": "wind",
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "name": "Chapéu de Bruxa",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "icons/equipment/head/hat-pointed-leather-purple.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 1600,
+      "y": 700,
+      "elevation": 0,
+      "delta": {
+        "_id": "2qxBZaDIWF3FcxpC",
+        "name": "Chapéu de Bruxa",
+        "system": {},
+        "items": [
+          {
+            "name": "Chapéu de Bruxa",
+            "type": "equipment",
+            "_id": "X7slrwnroZSs5GIR",
+            "img": "icons/equipment/head/hat-pointed-leather-purple.webp",
+            "system": {
+              "description": "<p>Um chapéu de bruxa que faz você parecer \"bruxesco\". Outras bruxas vão inicialmente presumir que você é uma bruxa.</p>",
+              "equipmentType": "gear",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 0,
+                "copper": 0
+              },
+              "baseSlots": 0,
+              "gridPosition": 0,
+              "containerId": null,
+              "metal": "none",
+              "damageType": "-",
+              "damageAmount": "",
+              "canExplode": false,
+              "explodeValues": "",
+              "properties": [],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d6",
+              "damageTypeOneHand": "-",
+              "damageTwoHands": "d8",
+              "damageTypeTwoHands": "-",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "",
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "requiresBound": false,
+              "bound": false,
+              "isSupply": false,
+              "isBeverage": false,
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "itemFx": {
+                "enabled": false,
+                "animType": "auto",
+                "hitFile": "",
+                "hitScale": 1,
+                "hitOffsetX": 0,
+                "hitDuration": 800,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "handsRequired": 0,
+              "isTrinket": true,
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "critThresholdMod": [],
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "altSkills": []
+            },
+            "effects": [],
+            "folder": "Vb6vzOADy0j4yqJF",
+            "sort": 200000,
+            "flags": {
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Witch Hat",
+                "originalPayload": {
+                  "name": "Witch Hat",
+                  "description": "<p>A witch's hat that makes you look \"witchy\". Other witches will initially assume that you are a witch.</p>",
+                  "gearCategory": "",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "compendiumSource": "Compendium.ccc-vagabond.items.Item.8FMxoxKn4PhAhimY",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736507986,
+              "modifiedTime": 1789736507986,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "ownership": {
+              "default": 0,
+              "SCvf5oKTLP13uXbE": 3,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "_key": "!scenes.tokens.delta.items!RimWc1AIAR6yLXCr.2qxBZaDIWF3FcxpC.2qxBZaDIWF3FcxpC.X7slrwnroZSs5GIR"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!RimWc1AIAR6yLXCr.2qxBZaDIWF3FcxpC.2qxBZaDIWF3FcxpC"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "2qxBZaDIWF3FcxpC",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!RimWc1AIAR6yLXCr.2qxBZaDIWF3FcxpC"
+    },
+    {
+      "name": "Poção, Mana I",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "icons/consumables/potions/bottle-round-label-cork-blue.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 1400,
+      "y": 300,
+      "elevation": 0,
+      "delta": {
+        "_id": "n9BGob18UR9nyKmu",
+        "name": "Poção, Mana I",
+        "system": {},
+        "items": [
+          {
+            "folder": "Vb6vzOADy0j4yqJF",
+            "name": "Poção, Mana I",
+            "type": "equipment",
+            "img": "icons/consumables/potions/bottle-round-label-cork-blue.webp",
+            "system": {
+              "description": "<p><span class=\"fontstyle0\">Quem consome recupera Mana igual a um número de rolagens de d6 determinado pelo Grau da Poção, mais um modificador igual ao seu Grau (d6+1). Ao recuperar Mana com uma dessas poções, só poderá fazê-lo novamente após um Descanso.</span></p>",
+              "equipmentType": "alchemical",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 7,
+                "silver": 50,
+                "copper": 0
+              },
+              "baseSlots": 1,
+              "metal": "none",
+              "damageType": "recharge",
+              "damageAmount": "d6+1",
+              "properties": [],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d6",
+              "damageTwoHands": "d8",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "",
+              "alchemicalType": "potion",
+              "lore": "",
+              "requiresBound": false,
+              "bound": false,
+              "gridPosition": 0,
+              "containerId": null,
+              "canExplode": false,
+              "explodeValues": "",
+              "damageTypeOneHand": "-",
+              "damageTypeTwoHands": "-",
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "itemFx": {
+                "enabled": false,
+                "animType": "auto",
+                "hitFile": "",
+                "hitScale": 1,
+                "hitOffsetX": 0,
+                "hitDuration": 800,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "handsRequired": 0,
+              "isTrinket": false,
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "critThresholdMod": [],
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "altSkills": []
+            },
+            "effects": [],
+            "flags": {
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Potion, Mana I",
+                "originalPayload": {
+                  "name": "Potion, Mana I",
+                  "description": "<p><span class=\"fontstyle0\">The consumer regains Mana equal to a number of d6 rolls determined by the Potion's Rank, plus a modifier equal to its Rank (d6+1). Once it regains Mana with one of these potions, it must regain Mana from a Rest to do so again.</span></p>",
+                  "gearCategory": "",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "compendiumSource": "Compendium.vagabond.alchemical-items.Item.yfpgw74DoD2mLn79",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736507986,
+              "modifiedTime": 1789736507986,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "_id": "uRiyw5eX2tMY6Vam",
+            "sort": 25000,
+            "ownership": {
+              "default": 0,
+              "SCvf5oKTLP13uXbE": 3,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "_key": "!scenes.tokens.delta.items!RimWc1AIAR6yLXCr.n9BGob18UR9nyKmu.n9BGob18UR9nyKmu.uRiyw5eX2tMY6Vam"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!RimWc1AIAR6yLXCr.n9BGob18UR9nyKmu.n9BGob18UR9nyKmu"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "n9BGob18UR9nyKmu",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!RimWc1AIAR6yLXCr.n9BGob18UR9nyKmu"
+    }
+  ],
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!RimWc1AIAR6yLXCr.defaultLevel0000"
+    }
+  ],
+  "lights": [
+    {
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "color": "#8ce147",
+        "coloration": 1,
+        "attenuation": 1,
+        "luminosity": 0.6,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0.15,
+        "animation": {
+          "type": "energy",
+          "speed": 2,
+          "intensity": 6,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "bright": 28.75,
+        "dim": 57.5
+      },
+      "name": "Luz Ambiente",
+      "_id": "ojwJcplXgLuiRZga",
+      "x": 650,
+      "y": 550,
+      "rotation": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!RimWc1AIAR6yLXCr.ojwJcplXgLuiRZga"
+    },
+    {
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "color": "#81e1ee",
+        "coloration": 1,
+        "attenuation": 1,
+        "luminosity": 0.7,
+        "saturation": 0,
+        "contrast": 0.6,
+        "shadows": 0,
+        "animation": {
+          "type": "torch",
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "bright": 11.25,
+        "dim": 22.5
+      },
+      "name": "raios",
+      "_id": "axAI8O53LJGBTvuk",
+      "x": 1100,
+      "y": 100,
+      "rotation": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.lights!RimWc1AIAR6yLXCr.axAI8O53LJGBTvuk"
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [
+    {
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/scenes/07.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "x": 960,
+      "y": 540,
+      "width": 1920,
+      "height": 1080,
+      "sort": 0,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "alpha": 1,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "click-adventure": {
+          "managed": true
+        }
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": true,
+      "name": "",
+      "_id": "KUvN0XMTXjZN0FM8",
+      "_key": "!scenes.tiles!RimWc1AIAR6yLXCr.KUvN0XMTXjZN0FM8"
+    }
+  ],
+  "walls": [],
+  "playlist": "GL0GQojdoI9EMB2K",
+  "playlistSound": "YMvPQx54vBSJKA18",
+  "journal": "5hxSdESonso8NMsW",
+  "journalEntryPage": "7H8i9J0k1L2m3N4o",
+  "weather": "",
+  "flags": {
+    "click-adventure": {
+      "isAdventureScene": true
+    },
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": true
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false,
+        "forceInitialView": true
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "avDock": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "autoInside",
+      "forceInitialView": false
+    }
+  },
+  "navName": "Sons borbulhantes",
+  "folder": "dJ0CoOw4VmJYuaRx",
+  "_id": "RimWc1AIAR6yLXCr",
+  "active": false,
+  "thumb": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736507986,
+    "modifiedTime": 1789736507986,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!scenes!RimWc1AIAR6yLXCr",
+  "templates": []
+}

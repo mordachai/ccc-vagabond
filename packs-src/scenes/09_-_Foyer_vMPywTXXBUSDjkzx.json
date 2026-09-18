@@ -1,0 +1,738 @@
+{
+  "folder": "ut1PWKVNcWuz8Ky2",
+  "name": "09 - Foyer",
+  "_id": "vMPywTXXBUSDjkzx",
+  "active": false,
+  "navigation": false,
+  "navOrder": 0,
+  "thumb": "worlds/o-conde-o-castelo-e-a-maldicao/assets/scenes/thumb-d2pJh0DBKtggX3f_nwhLqg.webp",
+  "width": 1151,
+  "height": 2048,
+  "padding": 0.1,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "grid": {
+    "type": 1,
+    "size": 75,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 0
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "name": "Armadura Animada",
+      "displayName": 20,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Animated%20Armor/AnimatedArmor%20(1).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1.25,
+        "scaleY": 1.25,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "art-for-vagabond": {
+          "portraitScale": 0.74
+        },
+        "token-hud-wildcard": {
+          "default": ""
+        },
+        "proximity-voice-chat": {
+          "userlist": "",
+          "radius": null,
+          "radius_type": 0
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "ChJDBBlNg0tQ8M5k",
+      "hidden": true,
+      "sort": 0,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "gL54x2mtgQ55EIeN",
+      "delta": null,
+      "x": 450,
+      "y": 825,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!vMPywTXXBUSDjkzx.gL54x2mtgQ55EIeN"
+    }
+  ],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        413,
+        188,
+        413,
+        366
+      ],
+      "_id": "LfE4wRlpKckV08mN",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.LfE4wRlpKckV08mN"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        413,
+        366,
+        516,
+        403
+      ],
+      "_id": "iQIM01Dz9pWdxedX",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.iQIM01Dz9pWdxedX"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        516,
+        403,
+        591,
+        450
+      ],
+      "_id": "oTmlrngKmPgqDHWA",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.oTmlrngKmPgqDHWA"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        591,
+        450,
+        600,
+        506
+      ],
+      "_id": "eKUHh4z6i4RcaFp1",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.eKUHh4z6i4RcaFp1"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        600,
+        506,
+        581,
+        581
+      ],
+      "_id": "dQn5tQerViqGWQXq",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.dQn5tQerViqGWQXq"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        581,
+        581,
+        534,
+        638
+      ],
+      "_id": "thbmCymMyCFaz9GR",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.thbmCymMyCFaz9GR"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        534,
+        638,
+        506,
+        713
+      ],
+      "_id": "zW6jStCxqjMEBBZC",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.zW6jStCxqjMEBBZC"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        506,
+        713,
+        506,
+        788
+      ],
+      "_id": "CUPApwTvm9jFxjGI",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.CUPApwTvm9jFxjGI"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        966,
+        188,
+        956,
+        375
+      ],
+      "_id": "kU3B2iPonoRkoMcD",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.kU3B2iPonoRkoMcD"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        956,
+        375,
+        881,
+        403
+      ],
+      "_id": "W1rU6eK2faEINt9U",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.W1rU6eK2faEINt9U"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        881,
+        403,
+        806,
+        450
+      ],
+      "_id": "AsGhUU8JplhIbVUR",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.AsGhUU8JplhIbVUR"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        806,
+        450,
+        806,
+        525
+      ],
+      "_id": "w4By9JutPxwv8Wi4",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.w4By9JutPxwv8Wi4"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        806,
+        525,
+        834,
+        591
+      ],
+      "_id": "IU3mkCFQv7I3u1uF",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.IU3mkCFQv7I3u1uF"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        834,
+        591,
+        891,
+        694
+      ],
+      "_id": "HcgoL9f9sW57Xbw8",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.HcgoL9f9sW57Xbw8"
+    },
+    {
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "c": [
+        891,
+        694,
+        891,
+        806
+      ],
+      "_id": "U9SsPhIay42XX3bU",
+      "_key": "!scenes.walls!vMPywTXXBUSDjkzx.U9SsPhIay42XX3bU"
+    }
+  ],
+  "playlist": "BLVLYYjSkqgW8VVn",
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "flags": {
+    "background-volume": {
+      "volume": 1
+    },
+    "proximity-voice-chat": {
+      "radius": null,
+      "radius_type": 0,
+      "disabled": false
+    },
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": true
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "avDock": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "autoInside",
+      "forceInitialView": true
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736504830,
+    "modifiedTime": 1789736504878,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43"
+  },
+  "navName": "",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "09 - Foyer",
+      "background": {
+        "color": "#000000",
+        "src": "modules/ccc-vagabond/assets/battlemaps/09-Foyer.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!vMPywTXXBUSDjkzx.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "_key": "!scenes!vMPywTXXBUSDjkzx",
+  "templates": []
+}

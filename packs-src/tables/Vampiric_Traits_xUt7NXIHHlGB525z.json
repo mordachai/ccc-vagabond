@@ -1,0 +1,192 @@
+{
+  "name": "Vampiric Traits",
+  "_id": "xUt7NXIHHlGB525z",
+  "img": "icons/magic/death/mouth-bite-fangs-vampire.webp",
+  "description": "<p>The PCs have been with a unique form of Vampirism. It manifests as an intrusive hunger at first, but can be suppressed in its early stage. Giving into such vices however could provide unique benefits—but at what cost?</p><hr><p>When PCs first see blood, fresh or old, describe how their mouths begin to water. If</p><p>a PC decides to consume , that PC gains the following:</p><ul><li><p>@UUID[Compendium.ccc-vagabond.tables.RollTable.xUt7NXIHHlGB525z]{Vampiric Traits}</p></li><li>@UUID[Compendium.ccc-vagabond.tables.RollTable.pWJuz5dFNRRimHrW]{Vampiric Weaknesses}, both rolled randomly.</li><li>@UUID[Compendium.ccc-vagabond.items.Item.Vd128sVZFSxzQUGY]{Vampiric Resistance} an estra rolled [[/r 1d8]] added to HP / Max HP.</li><li>Lower <strong>Stress Level by 1.</strong></li></ul>",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "_id": "sdFp8Ml8jEQKRPJ8",
+      "name": "Claws",
+      "img": "icons/creatures/claws/claw-talons-glowing-orange.webp",
+      "description": "<p>Retractable Claws. 1d6 Slashing @UUID[Compendium.ccc-vagabond.items.Item.YgikESYZoFtJCl4d]{Claws}</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618191440,
+        "modifiedTime": 1788618191440,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!xUt7NXIHHlGB525z.sdFp8Ml8jEQKRPJ8"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "_id": "Sta9gLUBycNrLSIh",
+      "name": "Charm",
+      "img": "icons/magic/life/heart-shadow-red.webp",
+      "description": "<p><strong>Charm</strong> a creature you can see. Roll <strong>Will</strong>. Roll again in the next turn to <strong>Command</strong> charmed creature to do one unharmful action. @UUID[Compendium.ccc-vagabond.items.Item.fOZocDyt2VAMWG5L]{Charm}</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618191440,
+        "modifiedTime": 1788618191440,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!xUt7NXIHHlGB525z.Sta9gLUBycNrLSIh"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "_id": "fP1ZLgcd4iTr1q9W",
+      "name": "Ultrasonic Scream",
+      "img": "icons/magic/sonic/scream-wail-shout-teal.webp",
+      "description": "<p><span class=\"fontstyle0\">Ultrasonic scream (2d6 Physical). Roll Performance. Makes <strong>noise</strong>, can’t harm other vampires</span>. @UUID[Compendium.ccc-vagabond.items.Item.2B4CzhIa7kO1hitn]{Ultrasonic Scream}<br style=\"font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:normal;orphans:2;text-align:-webkit-auto;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-size-adjust:auto;-webkit-text-stroke-width:0px\"></p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618191440,
+        "modifiedTime": 1788618191440,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!xUt7NXIHHlGB525z.fP1ZLgcd4iTr1q9W"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "_id": "REZTeT96r9WuiySF",
+      "name": "Spider Walk",
+      "img": "icons/creatures/invertebrates/spider-pink-purple.webp",
+      "description": "<p>Climb on the walls and ceiling as Spiderclimb @UUID[Compendium.ccc-vagabond.items.Item.7MyMaA5cmHhXadBX]{Spider Walk}</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618191440,
+        "modifiedTime": 1788618191440,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!xUt7NXIHHlGB525z.REZTeT96r9WuiySF"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "_id": "gc59ObDj3qxl4bpC",
+      "name": "Bat",
+      "img": "icons/creatures/mammals/bat-movement-flying-purple.webp",
+      "description": "<p><span class=\"fontstyle0\">Turn into a bat with 1 HP (once per area)</span> @UUID[Compendium.ccc-vagabond.items.Item.5B4hGSmbwQ7H9oK2]{Bat}<br style=\"font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:normal;orphans:2;text-align:-webkit-auto;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-size-adjust:auto;-webkit-text-stroke-width:0px\"></p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618191440,
+        "modifiedTime": 1788618191440,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!xUt7NXIHHlGB525z.gc59ObDj3qxl4bpC"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "_id": "4rc7W1vZ7HJxAyzq",
+      "name": "Blood Power",
+      "img": "icons/skills/wounds/blood-cells-vessel-red.webp",
+      "description": "<p><span class=\"fontstyle0\">Give yourself [[/r d4]] damage to give yourself Favor on the next Check </span>@UUID[Compendium.ccc-vagabond.items.Item.MEBa9W00fAH2ZdJP]{Blood Power}</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "vagabond",
+        "systemVersion": "5.37.1",
+        "lastModifiedBy": "SCvf5oKTLP13uXbE",
+        "createdTime": 1788618191440,
+        "modifiedTime": 1788618191440,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!xUt7NXIHHlGB525z.4rc7W1vZ7HJxAyzq"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788618191440,
+    "modifiedTime": 1788618194324,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d6",
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "sort": 300000,
+  "_key": "!tables!xUt7NXIHHlGB525z"
+}

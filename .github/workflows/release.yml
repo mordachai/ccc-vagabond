@@ -48,6 +48,18 @@ jobs:
             echo "exists=false" >> $GITHUB_OUTPUT
           fi
 
+      - name: Set up Node
+        if: steps.check_version.outputs.changed == 'true' && steps.check_tag.outputs.exists == 'false'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build compendium packs from source
+        if: steps.check_version.outputs.changed == 'true' && steps.check_tag.outputs.exists == 'false'
+        run: |
+          npm ci
+          npm run pack
+
       - name: Create module package
         if: steps.check_version.outputs.changed == 'true' && steps.check_tag.outputs.exists == 'false'
         run: |

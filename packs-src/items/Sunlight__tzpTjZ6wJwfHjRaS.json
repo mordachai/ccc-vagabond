@@ -1,0 +1,47 @@
+{
+  "folder": "jSm5lEZONzuT5Lh6",
+  "name": "Sunlight ☠️",
+  "type": "perk",
+  "_id": "tzpTjZ6wJwfHjRaS",
+  "img": "icons/magic/light/explosion-star-glow-orange.webp",
+  "system": {
+    "description": "<p>Hindered in all d20 rolls while in the presence of sunlight (Mother’s Icon &amp; Sun Sword)</p>",
+    "prerequisites": {
+      "stats": [],
+      "trainedSkills": [],
+      "spells": [],
+      "statOrGroups": [],
+      "trainedSkillOrGroups": [],
+      "spellOrGroups": [],
+      "hasAnySpell": false,
+      "resources": [],
+      "resourceOrGroups": []
+    },
+    "choiceConfig": {
+      "type": "none",
+      "selected": "",
+      "targetField": "",
+      "effectMode": 5,
+      "effectValue": "1"
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556795101,
+    "modifiedTime": 1788556795101,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "_key": "!items!tzpTjZ6wJwfHjRaS"
+}

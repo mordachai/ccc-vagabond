@@ -1,0 +1,355 @@
+{
+  "name": "The Count",
+  "type": "npc",
+  "img": "modules/ccc-vagabond/assets/tokens/Count.webp",
+  "system": {
+    "health": {
+      "value": 45,
+      "max": 36,
+      "bonus": [
+        "0"
+      ]
+    },
+    "fatigue": 0,
+    "biography": "",
+    "threatLevel": 6.7,
+    "size": "medium",
+    "beingType": "Undead",
+    "speedTypes": [
+      "fly"
+    ],
+    "hd": 10,
+    "morale": 12,
+    "appearing": "d4",
+    "speed": 35,
+    "senses": "Darksight, Telepathy",
+    "armor": 4,
+    "armorDescription": "as (+1) Plate",
+    "locked": true,
+    "immunities": [
+      "cold",
+      "poison",
+      "physical"
+    ],
+    "weaknesses": [
+      "silver"
+    ],
+    "statusImmunities": [
+      "charmed",
+      "fatigued",
+      "paralyzed",
+      "sickened"
+    ],
+    "zone": "midline",
+    "description": "(Shapechanger) Blood-sucking, intelligent undead who bear the curse of vampirism.",
+    "actions": [
+      {
+        "name": "Enthrall",
+        "note": "Cast, all Beings that can see it | Will",
+        "recharge": "Cd6",
+        "attackType": "castRanged",
+        "flatDamage": "",
+        "rollDamage": "",
+        "damageType": "-",
+        "extraInfo": "Target is Charmed (Cd6) and must do all it can to defend this Being. A Target that passes the Save is immune to this for 1 Day.",
+        "rechargeCountdownId": null,
+        "weaponId": "",
+        "weaponPrevName": "",
+        "weaponPrevFlatDamage": "",
+        "weaponPrevRollDamage": "",
+        "causedStatuses": [],
+        "critCausedStatuses": [],
+        "macro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        },
+        "hitMacro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        }
+      },
+      {
+        "name": "Multi-Attack",
+        "note": "",
+        "recharge": "",
+        "attackType": "melee",
+        "flatDamage": "",
+        "rollDamage": "",
+        "damageType": "-",
+        "extraInfo": "2xClaws and 1xBite",
+        "rechargeCountdownId": null,
+        "weaponId": "",
+        "weaponPrevName": "",
+        "weaponPrevFlatDamage": "",
+        "weaponPrevRollDamage": "",
+        "causedStatuses": [],
+        "critCausedStatuses": [],
+        "macro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        },
+        "hitMacro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        }
+      },
+      {
+        "name": "Bite",
+        "note": "Melee Attack",
+        "recharge": "",
+        "attackType": "melee",
+        "flatDamage": "7",
+        "rollDamage": "2d6",
+        "damageType": "-",
+        "extraInfo": "and this Being is healed for the damage dealt. A Being that takes damage from this attack must pass [Endure] or be Cursed with Vampirism.",
+        "rechargeCountdownId": null,
+        "weaponId": "",
+        "weaponPrevName": "",
+        "weaponPrevFlatDamage": "",
+        "weaponPrevRollDamage": "",
+        "causedStatuses": [],
+        "critCausedStatuses": [],
+        "macro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        },
+        "hitMacro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        }
+      },
+      {
+        "name": "Claw",
+        "note": "Melee Attack",
+        "recharge": "",
+        "attackType": "melee",
+        "flatDamage": "7",
+        "rollDamage": "3d4",
+        "damageType": "-",
+        "extraInfo": "",
+        "rechargeCountdownId": null,
+        "weaponId": "",
+        "weaponPrevName": "",
+        "weaponPrevFlatDamage": "",
+        "weaponPrevRollDamage": "",
+        "causedStatuses": [],
+        "critCausedStatuses": [],
+        "macro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        },
+        "hitMacro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Magic Ward II",
+        "description": "Cast Checks that include it as a Target have a d6 penalty."
+      },
+      {
+        "name": "Shapeshift",
+        "description": "It can use its Action to change into a bat, owl, rat, or wolf. It typically does so to retreat."
+      },
+      {
+        "name": "Sunlight Hypersensitivity",
+        "description": "It is Burning (d8) while illuminated by Sunlight."
+      },
+      {
+        "name": "Vampiric",
+        "description": "It regenerates 3 HP at the start of its Turn unless it is in Sunlight. If it is killed, it reforms in its resting place after 1 Day unless either: A wooden stake is stabbed through its heart; It dies in Sunlight or while doused in holy water; It consumes garlic."
+      }
+    ],
+    "universalDamageBonus": [
+      "0"
+    ],
+    "universalDamageDice": [
+      ""
+    ],
+    "universalWeaponDamageBonus": [
+      "0"
+    ],
+    "universalWeaponDamageDice": [
+      ""
+    ],
+    "universalSpellDamageBonus": [
+      "0"
+    ],
+    "universalSpellDamageDice": [
+      ""
+    ],
+    "universalAlchemicalDamageBonus": [
+      "0"
+    ],
+    "universalAlchemicalDamageDice": [
+      ""
+    ],
+    "fatigueBonus": [],
+    "speedValues": {
+      "climb": 0,
+      "cling": 0,
+      "fly": 0,
+      "phase": 0,
+      "swim": 0
+    },
+    "reflexCritBonus": [],
+    "endureCritBonus": [],
+    "bonusPerDamageDieDoubleVsBeingTypes": [],
+    "saveVsStatusBonuses": [],
+    "bonusPerDamageDie": [],
+    "weaponBonusPerDamageDie": [],
+    "spellBonusPerDamageDie": [],
+    "alchemicalBonusPerDamageDie": [],
+    "willCritBonus": [],
+    "favorHinder": "none",
+    "incomingAttacksModifier": "none",
+    "outgoingSavesModifier": "none",
+    "incomingHealingModifier": 0,
+    "autoFailStats": [],
+    "autoFailAllRolls": false
+  },
+  "prototypeToken": {
+    "name": "The Count",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/ccc-vagabond/assets/tokens/Count_token*.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1.2,
+      "scaleY": 1.2,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": "#ff2e2e",
+        "background": "#8f0000"
+      },
+      "effects": 15,
+      "subject": {
+        "scale": 0.96,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "token-hud-wildcard": {
+        "default": ""
+      }
+    },
+    "randomImg": true,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [],
+  "effects": [],
+  "folder": "kge8KEhueO5BwXlH",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Compendium.vagabond.bestiary.Actor.nVvh3rM6agI6zwek",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556989431,
+    "modifiedTime": 1788556989435,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "_id": "ktK31zX5tpdontdV",
+  "sort": 107813,
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "_key": "!actors!ktK31zX5tpdontdV"
+}

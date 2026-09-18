@@ -1,0 +1,2759 @@
+{
+  "name": "Câmara de Tortura",
+  "navigation": false,
+  "navOrder": 0,
+  "width": 1920,
+  "height": 1080,
+  "padding": 0,
+  "shiftX": 0,
+  "shiftY": 0,
+  "initial": {
+    "x": 1141,
+    "y": 546,
+    "scale": 0.796
+  },
+  "initialLevel": "defaultLevel0000",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 1,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "transition": {
+    "type": "wind",
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "name": "Martelo Leve",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "icons/weapons/hammers/hammer-war-rounding.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 1482,
+      "y": 855,
+      "elevation": 0,
+      "delta": {
+        "_id": "zkZXs1wofYHDxsQA",
+        "name": "Martelo Leve",
+        "system": {},
+        "items": [
+          {
+            "name": "Martelo Leve",
+            "type": "equipment",
+            "img": "icons/weapons/hammers/hammer-war-rounding.webp",
+            "system": {
+              "description": "",
+              "equipmentType": "weapon",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 10,
+                "copper": 0
+              },
+              "baseSlots": 1,
+              "metal": "none",
+              "damageType": "-",
+              "damageAmount": "",
+              "properties": [
+                "Vicious",
+                "Thrown"
+              ],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d4",
+              "damageTwoHands": "d4",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "itemFx": {
+                "enabled": true,
+                "hitFile": "modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/Group02/MeleeAttack02_Hammer01*",
+                "hitDuration": 1000,
+                "hitOffsetX": -100,
+                "animType": "auto",
+                "hitScale": 1,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "damageTypeOneHand": "blunt",
+              "handsRequired": 0,
+              "isTrinket": false,
+              "requiresBound": false,
+              "bound": false,
+              "gridPosition": 0,
+              "containerId": null,
+              "canExplode": false,
+              "explodeValues": "",
+              "altSkills": [],
+              "damageTypeTwoHands": "-",
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "critThresholdMod": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              }
+            },
+            "effects": [],
+            "folder": null,
+            "flags": {
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Light hammer",
+                "originalPayload": {
+                  "name": "Light hammer",
+                  "description": "",
+                  "gearCategory": "",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "compendiumSource": "Compendium.vagabond.weapons.Item.06MiqNq5OgMBPrDO",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736507927,
+              "modifiedTime": 1789736507927,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "ownership": {
+              "default": 0,
+              "vJkLjvlErdx6ZHoC": 3,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "_id": "YmIqLjEtp4LGShhs",
+            "sort": 1300000,
+            "_key": "!scenes.tokens.delta.items!V8Dq2MhIYy1Z7liZ.zkZXs1wofYHDxsQA.zkZXs1wofYHDxsQA.YmIqLjEtp4LGShhs"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!V8Dq2MhIYy1Z7liZ.zkZXs1wofYHDxsQA.zkZXs1wofYHDxsQA"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "zkZXs1wofYHDxsQA",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!V8Dq2MhIYy1Z7liZ.zkZXs1wofYHDxsQA"
+    },
+    {
+      "name": "Adaga",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "icons/weapons/daggers/dagger-curved-guard-black.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 1424,
+      "y": 704,
+      "elevation": 0,
+      "delta": {
+        "_id": "SamJAol4mJGp2in4",
+        "name": "Adaga",
+        "system": {},
+        "items": [
+          {
+            "name": "Adaga",
+            "type": "equipment",
+            "img": "icons/weapons/daggers/dagger-curved-guard-black.webp",
+            "system": {
+              "description": "",
+              "equipmentType": "weapon",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 10,
+                "copper": 0
+              },
+              "baseSlots": 1,
+              "metal": "none",
+              "damageType": "-",
+              "damageAmount": "",
+              "properties": [
+                "Keen",
+                "Thrown"
+              ],
+              "weaponSkill": "melee",
+              "altSkills": [
+                "finesse"
+              ],
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d4",
+              "damageTwoHands": "d4",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "itemFx": {
+                "hitFile": "modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/Dagger02_01_Regular_White_800x600.webm",
+                "hitDuration": 1000,
+                "enabled": true,
+                "hitOffsetX": 100,
+                "animType": "auto",
+                "hitScale": 1,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "damageTypeOneHand": "slashing",
+              "handsRequired": 0,
+              "isTrinket": false,
+              "requiresBound": false,
+              "bound": false,
+              "gridPosition": 0,
+              "containerId": null,
+              "canExplode": false,
+              "explodeValues": "",
+              "damageTypeTwoHands": "-",
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "critThresholdMod": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              }
+            },
+            "effects": [],
+            "folder": null,
+            "flags": {
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Dagger",
+                "originalPayload": {
+                  "name": "Dagger",
+                  "description": "",
+                  "gearCategory": "",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "compendiumSource": "Compendium.vagabond.weapons.Item.HwX2SFNKg7DPXSma",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736507927,
+              "modifiedTime": 1789736507927,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "ownership": {
+              "default": 0,
+              "vJkLjvlErdx6ZHoC": 3,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "_id": "yWAI3rmkO2WfFgZ6",
+            "sort": 2700000,
+            "_key": "!scenes.tokens.delta.items!V8Dq2MhIYy1Z7liZ.SamJAol4mJGp2in4.SamJAol4mJGp2in4.yWAI3rmkO2WfFgZ6"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!V8Dq2MhIYy1Z7liZ.SamJAol4mJGp2in4.SamJAol4mJGp2in4"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "SamJAol4mJGp2in4",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!V8Dq2MhIYy1Z7liZ.SamJAol4mJGp2in4"
+    },
+    {
+      "name": "Cachimbo",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "/icons/sundries/misc/pipe-bone.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 600,
+      "y": 800,
+      "elevation": 0,
+      "delta": {
+        "_id": "AG4R3CmEEnLdFBho",
+        "name": "Cachimbo",
+        "system": {},
+        "items": [
+          {
+            "name": "Cachimbo",
+            "type": "equipment",
+            "img": "/icons/sundries/misc/pipe-bone.webp",
+            "system": {
+              "equipmentType": "gear",
+              "locked": true,
+              "equipped": false,
+              "handsRequired": 1,
+              "isTrinket": true,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 50,
+                "copper": 0
+              },
+              "requiresBound": false,
+              "bound": false,
+              "baseSlots": 1,
+              "gridPosition": 0,
+              "containerId": null,
+              "metal": "none",
+              "damageType": "-",
+              "damageAmount": "",
+              "canExplode": false,
+              "explodeValues": "",
+              "properties": [],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d6",
+              "damageTypeOneHand": "-",
+              "damageTwoHands": "d8",
+              "damageTypeTwoHands": "-",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "itemFx": {
+                "enabled": false,
+                "animType": "auto",
+                "hitFile": "",
+                "hitScale": 1,
+                "hitOffsetX": 0,
+                "hitDuration": 800,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "description": "<p><span class=\"fontstyle0\">Usado por Conjuradores para canalizar magia Arcana.</span></p>",
+              "gearCategory": "Trinket - Arcano",
+              "altSkills": [],
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "critThresholdMod": []
+            },
+            "effects": [],
+            "folder": "q8ZS7GPJFOjb3o0K",
+            "ownership": {
+              "default": 0,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "flags": {
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Smoking pipe",
+                "originalPayload": {
+                  "name": "Smoking pipe",
+                  "description": "<p><span class=\"fontstyle0\">Used by Casters to channel Arcane magic.</span></p>",
+                  "gearCategory": "Trinket - Arcane",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "lastModifiedBy": "F8lCaC2xBa4wgj43",
+              "compendiumSource": "Compendium.vagabond.gear.Item.EKGCkRpz5ODnMFKQ",
+              "duplicateSource": null,
+              "exportSource": null,
+              "createdTime": 1789736507927,
+              "modifiedTime": 1789736507927
+            },
+            "sort": 0,
+            "_id": "DZNAJDAM9lXgQc0N",
+            "_key": "!scenes.tokens.delta.items!V8Dq2MhIYy1Z7liZ.AG4R3CmEEnLdFBho.AG4R3CmEEnLdFBho.DZNAJDAM9lXgQc0N"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!V8Dq2MhIYy1Z7liZ.AG4R3CmEEnLdFBho.AG4R3CmEEnLdFBho"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "AG4R3CmEEnLdFBho",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!V8Dq2MhIYy1Z7liZ.AG4R3CmEEnLdFBho"
+    },
+    {
+      "name": "Armadura Leve",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "icons/equipment/chest/breastplate-quilted-brown.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 1067,
+      "y": 887,
+      "elevation": 0,
+      "delta": {
+        "_id": "9RKB0YM0GRslU7Qh",
+        "name": "Armadura Leve",
+        "system": {},
+        "items": [
+          {
+            "name": "Armadura Leve",
+            "type": "equipment",
+            "img": "icons/equipment/chest/breastplate-quilted-brown.webp",
+            "system": {
+              "description": "<p><span class=\"fontstyle0\">Couro, pele, acolchoada.</span></p><h4><span class=\"fontstyle0\">Equipar Armadura</span></h4><p><span class=\"fontstyle2\">Equipar ou desequipar uma Armadura requer uma Cena (10 minutos) para ser concluído.</span> </p>",
+              "equipmentType": "armor",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 50,
+                "copper": 0
+              },
+              "baseSlots": 2,
+              "metal": "common",
+              "damageType": "-",
+              "damageAmount": "",
+              "properties": [],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d6",
+              "damageTwoHands": "d8",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "handsRequired": 0,
+              "isTrinket": false,
+              "requiresBound": false,
+              "bound": false,
+              "gridPosition": 0,
+              "containerId": null,
+              "canExplode": false,
+              "explodeValues": "",
+              "altSkills": [],
+              "damageTypeOneHand": "-",
+              "damageTypeTwoHands": "-",
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "critThresholdMod": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "itemFx": {
+                "enabled": false,
+                "animType": "auto",
+                "hitFile": "",
+                "hitScale": 1,
+                "hitOffsetX": 0,
+                "hitDuration": 800,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              }
+            },
+            "effects": [],
+            "folder": null,
+            "flags": {
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Light Armor",
+                "originalPayload": {
+                  "name": "Light Armor",
+                  "description": "<p><span class=\"fontstyle0\">Leather, hide, padded.</span></p><h4><span class=\"fontstyle0\">Equipping Armor</span></h4><p><span class=\"fontstyle2\">Equipping or unequipping Armor requires a Scene (10 minutes) to complete.</span> </p>",
+                  "gearCategory": "",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "compendiumSource": "Compendium.vagabond.armor.Item.K6gCgMFAMIPLJO0L",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736507927,
+              "modifiedTime": 1789736507927,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "_id": "X5HpIMKtbtzmbP0B",
+            "ownership": {
+              "default": 0,
+              "vJkLjvlErdx6ZHoC": 3,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "sort": 0,
+            "_key": "!scenes.tokens.delta.items!V8Dq2MhIYy1Z7liZ.9RKB0YM0GRslU7Qh.9RKB0YM0GRslU7Qh.X5HpIMKtbtzmbP0B"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!V8Dq2MhIYy1Z7liZ.9RKB0YM0GRslU7Qh.9RKB0YM0GRslU7Qh"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "9RKB0YM0GRslU7Qh",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!V8Dq2MhIYy1Z7liZ.9RKB0YM0GRslU7Qh"
+    },
+    {
+      "name": "Armadura Leve",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "icons/equipment/chest/breastplate-quilted-brown.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 378,
+      "y": 975,
+      "elevation": 0,
+      "delta": {
+        "_id": "xKCTRKo079WKQBs7",
+        "name": "Armadura Leve",
+        "system": {},
+        "items": [
+          {
+            "name": "Armadura Leve",
+            "type": "equipment",
+            "img": "icons/equipment/chest/breastplate-quilted-brown.webp",
+            "system": {
+              "description": "<p><span class=\"fontstyle0\">Couro, pele, acolchoada.</span></p><h4><span class=\"fontstyle0\">Equipar Armadura</span></h4><p><span class=\"fontstyle2\">Equipar ou desequipar uma Armadura requer uma Cena (10 minutos) para ser concluído.</span> </p>",
+              "equipmentType": "armor",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 50,
+                "copper": 0
+              },
+              "baseSlots": 2,
+              "metal": "common",
+              "damageType": "-",
+              "damageAmount": "",
+              "properties": [],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d6",
+              "damageTwoHands": "d8",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "handsRequired": 0,
+              "isTrinket": false,
+              "requiresBound": false,
+              "bound": false,
+              "gridPosition": 0,
+              "containerId": null,
+              "canExplode": false,
+              "explodeValues": "",
+              "altSkills": [],
+              "damageTypeOneHand": "-",
+              "damageTypeTwoHands": "-",
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "critThresholdMod": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "itemFx": {
+                "enabled": false,
+                "animType": "auto",
+                "hitFile": "",
+                "hitScale": 1,
+                "hitOffsetX": 0,
+                "hitDuration": 800,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              }
+            },
+            "effects": [],
+            "folder": null,
+            "flags": {
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Light Armor",
+                "originalPayload": {
+                  "name": "Light Armor",
+                  "description": "<p><span class=\"fontstyle0\">Leather, hide, padded.</span></p><h4><span class=\"fontstyle0\">Equipping Armor</span></h4><p><span class=\"fontstyle2\">Equipping or unequipping Armor requires a Scene (10 minutes) to complete.</span> </p>",
+                  "gearCategory": "",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "compendiumSource": "Compendium.vagabond.armor.Item.K6gCgMFAMIPLJO0L",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736507927,
+              "modifiedTime": 1789736507927,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "_id": "WmKPrqQHPOvDCBoy",
+            "ownership": {
+              "default": 0,
+              "vJkLjvlErdx6ZHoC": 3,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "sort": 0,
+            "_key": "!scenes.tokens.delta.items!V8Dq2MhIYy1Z7liZ.xKCTRKo079WKQBs7.xKCTRKo079WKQBs7.WmKPrqQHPOvDCBoy"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!V8Dq2MhIYy1Z7liZ.xKCTRKo079WKQBs7.xKCTRKo079WKQBs7"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "xKCTRKo079WKQBs7",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!V8Dq2MhIYy1Z7liZ.xKCTRKo079WKQBs7"
+    },
+    {
+      "name": "Memento Pessoal",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "icons/commodities/treasure/talisman-embossed-rune-red.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 1212,
+      "y": 914,
+      "elevation": 0,
+      "delta": {
+        "_id": "XYs7usxdhTf408p6",
+        "name": "Memento Pessoal",
+        "system": {},
+        "items": [
+          {
+            "name": "Memento Pessoal",
+            "type": "equipment",
+            "_id": "4gGFBNgGoJcYuLck",
+            "img": "icons/commodities/treasure/talisman-embossed-rune-red.webp",
+            "system": {
+              "description": "<ul><li><p>Adiciona +1D6 PV ao Personagem (não pode ser compartilhado)</p></li><li><p>Cura PV ao Máximo</p></li><li><p>Reduz o <strong>Nível de Estresse em 1</strong></p></li></ul>",
+              "equipmentType": "gear",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 0,
+                "copper": 0
+              },
+              "baseSlots": 0,
+              "gridPosition": 0,
+              "containerId": null,
+              "metal": "none",
+              "damageType": "-",
+              "damageAmount": "",
+              "canExplode": false,
+              "explodeValues": "",
+              "properties": [],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d6",
+              "damageTypeOneHand": "-",
+              "damageTwoHands": "d8",
+              "damageTypeTwoHands": "-",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "",
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "requiresBound": false,
+              "bound": false,
+              "isSupply": false,
+              "isBeverage": false,
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "itemFx": {
+                "enabled": false,
+                "animType": "auto",
+                "hitFile": "",
+                "hitScale": 1,
+                "hitOffsetX": 0,
+                "hitDuration": 800,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "handsRequired": 0,
+              "isTrinket": false,
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "critThresholdMod": [],
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "altSkills": []
+            },
+            "effects": [
+              {
+                "name": "+1D6HP",
+                "origin": "Item.oW2PZPS5fisprdHt",
+                "img": "icons/svg/aura.svg",
+                "_id": "GWnXWB7Zfw6pH6zE",
+                "type": "base",
+                "system": {
+                  "changes": [
+                    {
+                      "key": "system.health.bonus",
+                      "value": 0,
+                      "priority": null,
+                      "type": "add",
+                      "phase": "initial"
+                    }
+                  ]
+                },
+                "disabled": false,
+                "duration": {
+                  "value": null,
+                  "units": "seconds",
+                  "expiry": null,
+                  "expired": false
+                },
+                "description": "",
+                "tint": "#ffffff",
+                "transfer": true,
+                "statuses": [],
+                "sort": 0,
+                "flags": {
+                  "vagabond": {
+                    "applicationMode": "permanent"
+                  }
+                },
+                "_stats": {
+                  "compendiumSource": null,
+                  "duplicateSource": null,
+                  "exportSource": null,
+                  "coreVersion": "14.368",
+                  "systemId": "vagabond",
+                  "systemVersion": "5.38.3",
+                  "lastModifiedBy": "F8lCaC2xBa4wgj43",
+                  "createdTime": 1789736507927,
+                  "modifiedTime": 1789736507927
+                },
+                "start": null,
+                "showIcon": 1,
+                "folder": null,
+                "_key": "!scenes.tokens.delta.items.effects!V8Dq2MhIYy1Z7liZ.XYs7usxdhTf408p6.XYs7usxdhTf408p6.4gGFBNgGoJcYuLck.GWnXWB7Zfw6pH6zE"
+              }
+            ],
+            "folder": "QJe9WztwmDZJpe04",
+            "sort": 112500,
+            "flags": {
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Personal Trinket",
+                "originalPayload": {
+                  "name": "Personal Trinket",
+                  "description": "<ul><li><p>Adds +1D6 HP to Character (cannot be shared)</p></li><li><p>Heals HP to Max</p></li><li><p>Reduces <strong>Stress Level by 1</strong></p></li></ul>",
+                  "effects": {
+                    "+1D6HP": {
+                      "name": "+1D6HP",
+                      "description": "",
+                      "changes": {
+                        "system": {
+                          "health": {
+                            "bonus": 0
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "gearCategory": "",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "compendiumSource": "Compendium.ccc-vagabond.items.Item.oW2PZPS5fisprdHt",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736507927,
+              "modifiedTime": 1789736507927,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "ownership": {
+              "default": 0,
+              "SCvf5oKTLP13uXbE": 3,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "_key": "!scenes.tokens.delta.items!V8Dq2MhIYy1Z7liZ.XYs7usxdhTf408p6.XYs7usxdhTf408p6.4gGFBNgGoJcYuLck"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!V8Dq2MhIYy1Z7liZ.XYs7usxdhTf408p6.XYs7usxdhTf408p6"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "XYs7usxdhTf408p6",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!V8Dq2MhIYy1Z7liZ.XYs7usxdhTf408p6"
+    },
+    {
+      "name": "Gancho de escalada",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "icons/sundries/survival/climbing-anchor-steel-grey.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 300,
+      "y": 700,
+      "elevation": 0,
+      "delta": {
+        "_id": "pMJyAjs9PwcAo0ID",
+        "name": "Gancho de escalada",
+        "system": {},
+        "items": [
+          {
+            "name": "Gancho de escalada",
+            "type": "equipment",
+            "img": "icons/sundries/survival/climbing-anchor-steel-grey.webp",
+            "system": {
+              "description": "",
+              "equipmentType": "gear",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 10,
+                "copper": 0
+              },
+              "baseSlots": 1,
+              "metal": "none",
+              "damageType": "-",
+              "damageAmount": "",
+              "canExplode": false,
+              "explodeValues": "",
+              "properties": [],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d6",
+              "damageTwoHands": "d8",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "Ar Livre",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "handsRequired": 0,
+              "isTrinket": false,
+              "requiresBound": false,
+              "bound": false,
+              "gridPosition": 0,
+              "containerId": null,
+              "altSkills": [],
+              "damageTypeOneHand": "-",
+              "damageTypeTwoHands": "-",
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "critThresholdMod": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "itemFx": {
+                "enabled": false,
+                "animType": "auto",
+                "hitFile": "",
+                "hitScale": 1,
+                "hitOffsetX": 0,
+                "hitDuration": 800,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              }
+            },
+            "effects": [],
+            "flags": {
+              "core": {},
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Grappling hook",
+                "originalPayload": {
+                  "name": "Grappling hook",
+                  "description": "",
+                  "gearCategory": "Outdoors",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "compendiumSource": "Item.1iNmkzvPCQAb5lgY",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736507927,
+              "modifiedTime": 1789736507927,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "_id": "2gSB9ullrXAWcvDc",
+            "folder": "JWxsOwy6496521vG",
+            "sort": 200000,
+            "ownership": {
+              "default": 0,
+              "13p65OEadZSZVLRk": 3,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "_key": "!scenes.tokens.delta.items!V8Dq2MhIYy1Z7liZ.pMJyAjs9PwcAo0ID.pMJyAjs9PwcAo0ID.2gSB9ullrXAWcvDc"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            }
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!V8Dq2MhIYy1Z7liZ.pMJyAjs9PwcAo0ID.pMJyAjs9PwcAo0ID"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "pMJyAjs9PwcAo0ID",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!V8Dq2MhIYy1Z7liZ.pMJyAjs9PwcAo0ID"
+    },
+    {
+      "name": "Corda 3m",
+      "displayName": 50,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "depth": 1,
+      "texture": {
+        "src": "icons/sundries/survival/rope-coiled-tan.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 0.75,
+        "scaleY": 0.75,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "item-piles": {
+          "version": "3.3.4",
+          "data": {
+            "enabled": true,
+            "type": "pile",
+            "deleteWhenEmpty": true,
+            "displayOne": true,
+            "showItemName": true,
+            "overrideSingleItemScale": true,
+            "singleItemScale": 0.75
+          }
+        },
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "actorId": "23bBKSIcOnuBYnPM",
+      "x": 200,
+      "y": 800,
+      "elevation": 0,
+      "delta": {
+        "_id": "7rE5okvUQz2GHwjY",
+        "name": "Corda (50 pés)",
+        "system": {},
+        "items": [
+          {
+            "name": "Corda 3m",
+            "type": "equipment",
+            "img": "icons/sundries/survival/rope-coiled-tan.webp",
+            "system": {
+              "description": "",
+              "equipmentType": "gear",
+              "locked": true,
+              "equipped": false,
+              "quantity": 1,
+              "baseCost": {
+                "gold": 0,
+                "silver": 10,
+                "copper": 0
+              },
+              "baseSlots": 1,
+              "metal": "none",
+              "damageType": "-",
+              "damageAmount": "",
+              "canExplode": false,
+              "explodeValues": "",
+              "properties": [],
+              "weaponSkill": "melee",
+              "range": "close",
+              "grip": "1H",
+              "damageOneHand": "d6",
+              "damageTwoHands": "d8",
+              "equipmentState": "unequipped",
+              "armorType": "light",
+              "immunities": [],
+              "gearCategory": "Ar Livre",
+              "alchemicalType": "concoction",
+              "lore": "",
+              "handsRequired": 0,
+              "isTrinket": false,
+              "requiresBound": false,
+              "bound": false,
+              "gridPosition": 0,
+              "containerId": null,
+              "altSkills": [],
+              "damageTypeOneHand": "-",
+              "damageTypeTwoHands": "-",
+              "isSupply": false,
+              "isBeverage": false,
+              "isConsumable": false,
+              "linkedConsumable": "",
+              "uses": {
+                "max": 0,
+                "value": 0
+              },
+              "passiveCausedStatuses": [],
+              "causedStatuses": [],
+              "critCausedStatuses": [],
+              "critThresholdMod": [],
+              "blockedStatuses": [],
+              "resistedStatuses": [],
+              "coating": {
+                "sourceName": "",
+                "charges": 0,
+                "causedStatuses": []
+              },
+              "imbuedSpell": {
+                "active": false,
+                "sourceActorUuid": "",
+                "sourceActorName": "",
+                "spellUuid": "",
+                "spellName": "",
+                "spellImg": "",
+                "damageTypeKey": "",
+                "dieSize": 0,
+                "damageDice": 0,
+                "deferredMana": 0,
+                "deferredPayment": false,
+                "manaSkillKey": ""
+              },
+              "itemFx": {
+                "enabled": false,
+                "animType": "auto",
+                "hitFile": "",
+                "hitScale": 1,
+                "hitOffsetX": 0,
+                "hitDuration": 800,
+                "hitSound": "",
+                "missFile": "",
+                "missScale": 1,
+                "missDuration": 600,
+                "missSound": "",
+                "soundVolume": 0.6
+              },
+              "macro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              },
+              "hitMacro": {
+                "enabled": false,
+                "uuid": "",
+                "command": "",
+                "label": "",
+                "runAsGM": false
+              }
+            },
+            "effects": [],
+            "flags": {
+              "core": {},
+              "babele": {
+                "translated": true,
+                "hasTranslation": true,
+                "originalName": "Rope (50 feet)",
+                "originalPayload": {
+                  "name": "Rope (50 feet)",
+                  "description": "",
+                  "gearCategory": "Outdoors",
+                  "lore": ""
+                },
+                "lang": "pt-BR"
+              }
+            },
+            "_stats": {
+              "compendiumSource": "Item.8x6o3sDPt4VhUaXr",
+              "duplicateSource": null,
+              "exportSource": null,
+              "coreVersion": "14.368",
+              "systemId": "vagabond",
+              "systemVersion": "5.38.3",
+              "createdTime": 1789736507927,
+              "modifiedTime": 1789736507927,
+              "lastModifiedBy": "F8lCaC2xBa4wgj43"
+            },
+            "_id": "PouCPEgqjvuigOMY",
+            "folder": "JWxsOwy6496521vG",
+            "sort": 1400000,
+            "ownership": {
+              "default": 0,
+              "13p65OEadZSZVLRk": 3,
+              "F8lCaC2xBa4wgj43": 3
+            },
+            "_key": "!scenes.tokens.delta.items!V8Dq2MhIYy1Z7liZ.7rE5okvUQz2GHwjY.7rE5okvUQz2GHwjY.PouCPEgqjvuigOMY"
+          }
+        ],
+        "effects": [],
+        "flags": {
+          "item-piles": {
+            "data": {
+              "enabled": true,
+              "type": "pile",
+              "deleteWhenEmpty": true,
+              "displayOne": true,
+              "showItemName": true,
+              "overrideSingleItemScale": true,
+              "singleItemScale": 0.75
+            },
+            "version": "3.3.4",
+            "sharing": {}
+          }
+        },
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!V8Dq2MhIYy1Z7liZ.7rE5okvUQz2GHwjY.7rE5okvUQz2GHwjY"
+      },
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "7rE5okvUQz2GHwjY",
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!V8Dq2MhIYy1Z7liZ.7rE5okvUQz2GHwjY"
+    },
+    {
+      "name": "Zombie",
+      "displayName": 20,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/too-many-tokens-dnd/Zombie/ZombieElfMale%20(4).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "health"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {
+        "tactical-map": {
+          "tacticalTokenPositions": {
+            "undefined": {
+              "x": 0.5,
+              "y": 0.5,
+              "rotation": 0,
+              "scale": 1,
+              "elevation": 0,
+              "hidden": false
+            }
+          }
+        }
+      },
+      "depth": 1,
+      "actorId": "C7HP2VD5S2xy1dGY",
+      "hidden": true,
+      "sort": 1,
+      "shape": 4,
+      "level": "defaultLevel0000",
+      "_id": "mW0OHJqmtXQWVSb0",
+      "delta": null,
+      "x": 879,
+      "y": 904,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!V8Dq2MhIYy1Z7liZ.mW0OHJqmtXQWVSb0"
+    }
+  ],
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "color": "#000000",
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!V8Dq2MhIYy1Z7liZ.defaultLevel0000"
+    }
+  ],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [
+    {
+      "texture": {
+        "src": "modules/ccc-vagabond/assets/scenes/01.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "x": 960,
+      "y": 540,
+      "width": 1920,
+      "height": 1080,
+      "sort": 0,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "alpha": 1,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "occlusion": {
+        "modes": [],
+        "alpha": 0
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "click-adventure": {
+          "managed": true
+        }
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": true,
+      "name": "",
+      "_id": "vM2fvLGGCFPPjKaI",
+      "_key": "!scenes.tiles!V8Dq2MhIYy1Z7liZ.vM2fvLGGCFPPjKaI"
+    }
+  ],
+  "walls": [],
+  "playlist": "GL0GQojdoI9EMB2K",
+  "playlistSound": "MW4DEGob4BMK1AJS",
+  "journal": "5hxSdESonso8NMsW",
+  "journalEntryPage": "RkpnhygmJ5PHuGr0",
+  "weather": "",
+  "flags": {
+    "click-adventure": {
+      "isAdventureScene": true
+    },
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": true
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false,
+        "forceInitialView": true
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "avDock": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "autoInside",
+      "forceInitialView": false
+    }
+  },
+  "navName": "Sons de tortura e gritos",
+  "folder": "dJ0CoOw4VmJYuaRx",
+  "_id": "V8Dq2MhIYy1Z7liZ",
+  "active": true,
+  "thumb": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "F8lCaC2xBa4wgj43": 3
+  },
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "vagabond",
+    "systemVersion": "5.38.3",
+    "createdTime": 1789736507927,
+    "modifiedTime": 1789736507927,
+    "lastModifiedBy": "F8lCaC2xBa4wgj43",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!scenes!V8Dq2MhIYy1Z7liZ",
+  "templates": []
+}

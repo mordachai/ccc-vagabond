@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": null,
+  "name": "Castle Citizens",
+  "color": "#800075",
+  "sorting": "a",
+  "_id": "kge8KEhueO5BwXlH",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Folder.kge8KEhueO5BwXlH",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788556989410,
+    "modifiedTime": 1788556989451,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "_key": "!folders!kge8KEhueO5BwXlH"
+}

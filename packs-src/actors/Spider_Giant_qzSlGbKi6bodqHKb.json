@@ -1,0 +1,271 @@
+{
+  "name": "Spider, Giant",
+  "type": "npc",
+  "img": "modules/too-many-tokens-dnd/Giant Spider/GiantSpider (1).webp",
+  "system": {
+    "health": {
+      "value": 27,
+      "max": 27,
+      "bonus": [
+        "0"
+      ]
+    },
+    "fatigue": 0,
+    "biography": "",
+    "threatLevel": 2,
+    "size": "large",
+    "beingType": "Beasts",
+    "speedTypes": [
+      "climb",
+      "cling"
+    ],
+    "hd": 6,
+    "morale": 8,
+    "appearing": "d3",
+    "speed": 35,
+    "senses": "Darksight",
+    "armor": 1,
+    "armorDescription": "as Leather",
+    "locked": true,
+    "immunities": [],
+    "weaknesses": [],
+    "statusImmunities": [],
+    "zone": "backline",
+    "description": "Oversized arachnids that can spin and shoot webs.",
+    "actions": [
+      {
+        "name": "Web Shot",
+        "note": "Ranged Attack",
+        "recharge": "Cd4",
+        "attackType": "ranged",
+        "flatDamage": "",
+        "rollDamage": "",
+        "extraInfo": "Restrained by Webs.",
+        "damageType": "-",
+        "rechargeCountdownId": null,
+        "weaponId": "",
+        "weaponPrevName": "",
+        "weaponPrevFlatDamage": "",
+        "weaponPrevRollDamage": "",
+        "causedStatuses": [],
+        "critCausedStatuses": [],
+        "macro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        },
+        "hitMacro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        }
+      },
+      {
+        "name": "Bite",
+        "note": "Melee Attack",
+        "attackType": "melee",
+        "flatDamage": "4",
+        "rollDamage": "1d8",
+        "extraInfo": "and pass [Endure] against Sickened or take another 4 (d8) damage and be Sickened (Cd8, Paralyzed).",
+        "recharge": "",
+        "damageType": "-",
+        "rechargeCountdownId": null,
+        "weaponId": "",
+        "weaponPrevName": "",
+        "weaponPrevFlatDamage": "",
+        "weaponPrevRollDamage": "",
+        "causedStatuses": [],
+        "critCausedStatuses": [],
+        "macro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        },
+        "hitMacro": {
+          "enabled": false,
+          "uuid": "",
+          "command": "",
+          "label": "",
+          "runAsGM": false
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Webs",
+        "description": "Its web is an Object with 4 HP and Armor: 1."
+      },
+      {
+        "name": "Web Walker",
+        "description": "It can sense any Being on the same web as it as if by Blindsight, and is not impeded by web as Difficult Terrain."
+      }
+    ],
+    "universalDamageBonus": [
+      "0"
+    ],
+    "universalDamageDice": [
+      ""
+    ],
+    "universalWeaponDamageBonus": [
+      "0"
+    ],
+    "universalWeaponDamageDice": [
+      ""
+    ],
+    "universalSpellDamageBonus": [
+      "0"
+    ],
+    "universalSpellDamageDice": [
+      ""
+    ],
+    "universalAlchemicalDamageBonus": [
+      "0"
+    ],
+    "universalAlchemicalDamageDice": [
+      ""
+    ],
+    "fatigueBonus": [],
+    "speedValues": {
+      "climb": 0,
+      "cling": 0,
+      "fly": 0,
+      "phase": 0,
+      "swim": 0
+    },
+    "reflexCritBonus": [],
+    "endureCritBonus": [],
+    "bonusPerDamageDieDoubleVsBeingTypes": [],
+    "saveVsStatusBonuses": [],
+    "bonusPerDamageDie": [],
+    "weaponBonusPerDamageDie": [],
+    "spellBonusPerDamageDie": [],
+    "alchemicalBonusPerDamageDie": [],
+    "willCritBonus": [],
+    "favorHinder": "none",
+    "incomingAttacksModifier": "none",
+    "outgoingSavesModifier": "none",
+    "incomingHealingModifier": 0,
+    "autoFailStats": [],
+    "autoFailAllRolls": false
+  },
+  "prototypeToken": {
+    "name": "Spider, Giant",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "modules/too-many-tokens-dnd/Giant Spider/*",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": true,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 2
+  },
+  "items": [],
+  "effects": [],
+  "folder": "0xBVwuXoPi4oMgVG",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Compendium.vagabond.bestiary.Actor.KYnkN1KyQ0P1HXgJ",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "vagabond",
+    "systemVersion": "5.37.1",
+    "createdTime": 1788623249885,
+    "modifiedTime": 1788623249888,
+    "lastModifiedBy": "SCvf5oKTLP13uXbE"
+  },
+  "_id": "qzSlGbKi6bodqHKb",
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "SCvf5oKTLP13uXbE": 3
+  },
+  "_key": "!actors!qzSlGbKi6bodqHKb"
+}
